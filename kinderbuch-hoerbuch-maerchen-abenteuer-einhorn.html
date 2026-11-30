@@ -243,7 +243,7 @@ window.addEventListener('load', function() {
 <!-- ===== STICKY ANKER-NAVIGATION ===== -->
 <style>
   main.container { scroll-padding-top: 55px; }
-  #hoerproben, #kaufen, #stimmen, #quiz { scroll-margin-top: 130px; }
+  #hoerproben, #geschenk, #kaufen, #stimmen, #quiz { scroll-margin-top: 130px; }
   #sticky-nav a:hover { background: var(--accent-gold) !important; color: var(--primary-dark) !important; }
 </style>
 <nav id="sticky-nav" style="
@@ -261,6 +261,7 @@ window.addEventListener('load', function() {
     box-shadow: 0 3px 10px rgba(0,0,0,0.4);
 ">
     <a href="#hoerproben" class="quick-link">🎵 Hörprobe</a>
+    <a href="#geschenk" class="quick-link">🎁 Geschenk</a>
     <a href="#kaufen" class="quick-link">🛒 Kaufen</a>
     <a href="#stimmen" class="quick-link">🌟 Stimmen</a>
     <a href="#quiz" class="quick-link">🏆 Quiz</a>
@@ -334,25 +335,30 @@ window.addEventListener('load', function() {
 
 <section class="flow-section flow-b">
 
-<!-- ===== 5. PRIMÄRER CTA: KAUFOPTIONEN ===== -->
+<!-- ===== 5. PRIMÄRER CTA: KAUFOPTIONEN (CINEASTISCH ZUERST, GRATIS) ===== -->
+<p id="geschenk">Um noch mehr <strong>Familien</strong> zu erreichen, habe ich mich entschieden, das <strong>Premium-Hörspiel</strong> für eine begrenzte Zeit <strong>kostenlos</strong> anzubieten, um den kleinen Träumerinnen eine <strong>unvergessliche Reise mit Ayana zu schenken.</strong></p>
+<br>
+
+
 <div id="kaufen" class="kauf-optionen">
     <div class="preis-card" style="border: 2px solid var(--accent-gold); background: rgba(212, 175, 55, 0.1); padding-top: 22px; position: relative;">
         <span style="position:absolute;top:-25px;left:50%;transform:translateX(-50%);background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',serif;font-size:1.13rem;font-weight:bold;padding:4px 18px;border-radius:20px;white-space:nowrap;">Beliebt bei Kindern</span>
         <h4>Hörspiel Cineastisch</h4>
         <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎬 Gesamtlänge: ca. 26 Min. · Kino für die Ohren</p>
-        <span class="betrag">9.90 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c235d7c0-933a-40b0-9b45-42ed09f46692?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+		<span class="betrag" style="text-decoration: line-through; opacity: 0.6; display: block; margin: 0; line-height: 1.2; font-size: 1.2em;">9.90 Euro</span>
+		<span class="betrag" style="display: block; margin-top: -4px;">kostenlos</span>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c235d7c0-933a-40b0-9b45-42ed09f46692?embed=1" class="lemonsqueezy-button-gratis" data-buch="ayana">Jetzt downloaden</a>
     </div>
     <div class="preis-card">
         <h4>Hörbuch Standard</h4>
         <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎧 Gesamtlänge: ca. 26 Min.</p>
         <span class="betrag">7.00 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/864d61b8-d709-4137-921c-ecf434b10e71?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/864d61b8-d709-4137-921c-ecf434b10e71?embed=1" data-buch="ayana" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
         <h4>E-Book (EPUB/PDF)</h4>
         <span class="betrag">4.50 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c095cbc0-8188-40c4-98bb-8705f9752dc5?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c095cbc0-8188-40c4-98bb-8705f9752dc5?embed=1" data-buch="ayana" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
         <h4>Personalisierte Version</h4>
@@ -587,12 +593,10 @@ function sendPersonalizedMail() {
 </div>
 
 <div class="flow-section block-col">
-<!-- ===== 10. YOUTUBE ===== -->
+<!-- ===== 10. SOCIAL MEDIA ===== -->
 <div style="text-align: center; margin-top: 0px;">
-    <p class="quiz-text">🎞️ <strong>Besuche auch unseren<br>YouTube-Kanal</strong></p>
-    <a href="https://www.youtube.com/@J.D.Silberschweif" target="_blank" class="youtube-link" rel="noopener noreferrer">
-        <img width="1705" height="573" loading="lazy" src="YouTube.png" alt="J. D. Silberschweif YouTube Kanal" class="youtube-img">
-    </a>
+    <p class="quiz-text">📱 <strong>Folge mir auf<br>Social Media</strong></p>
+    <div class="social-links" data-social></div>
 </div>
 </div>
 </div>
@@ -709,6 +713,7 @@ function sendPersonalizedMail() {
                 <a href="agb.html">AGB</a>
                 <a href="kontakt.html">Kontakt</a>
             </nav>
+            <div class="social-links social-links--footer" data-social></div>
         </div>
     </footer>
 
@@ -1031,5 +1036,6 @@ setTimeout(cusdisUebersetzen, 3000);
 })();
 </script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

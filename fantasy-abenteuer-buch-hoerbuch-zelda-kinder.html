@@ -404,18 +404,18 @@ window.addEventListener('load', function() {
         <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎬 Gesamtlänge: 2 Std. 26 Min.</br>Kino für die Ohren</p>
 		<span class="betrag" style="text-decoration: line-through; opacity: 0.6; display: block; margin: 0; line-height: 1.2; font-size: 1.2em;">15.00 Euro</span>
 		<span class="betrag" style="display: block; margin-top: -4px;">kostenlos</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" class="lemonsqueezy-button-gratis">Jetzt downloaden</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">Jetzt downloaden</a>
     </div>
     <div class="preis-card">
         <h4>Hörbuch Standard</h4>
         <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎧 Gesamtlänge: 2 Std. 26 Min.</p>
         <span class="betrag">9.50 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c061b04e-a95b-432d-bc94-7341d74de0b7?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c061b04e-a95b-432d-bc94-7341d74de0b7?embed=1" data-buch="alexan" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
         <h4>E-Book (EPUB/PDF)</h4>
         <span class="betrag">4.50 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/46f6134b-abba-4e54-986d-0175b3228da9?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/46f6134b-abba-4e54-986d-0175b3228da9?embed=1" data-buch="alexan" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
         <h4>Personalisierte Version</h4>
@@ -637,10 +637,8 @@ function sendPersonalizedMail() {
 </div>
 
 <div style="text-align: center; margin-top: 24px;">
-    <p class="quiz-text">🎞️ <strong>Besuche auch unseren<br>YouTube-Kanal</strong></p>
-    <a href="https://www.youtube.com/@J.D.Silberschweif" target="_blank" class="youtube-link" rel="noopener noreferrer">
-        <img width="1705" height="573" loading="lazy" src="YouTube.png" alt="J. D. Silberschweif YouTube Kanal" class="youtube-img">
-    </a>
+    <p class="quiz-text">📱 <strong>Folge mir auf<br>Social Media</strong></p>
+    <div class="social-links" data-social></div>
 </div>
 
 </div>
@@ -877,9 +875,11 @@ function sendPersonalizedMail() {
                 <a href="agb.html">AGB</a>
                 <a href="kontakt.html">Kontakt</a>
             </nav>
+            <div class="social-links social-links--footer" data-social></div>
         </div>
     </footer>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js"></script>
 </body>
 <script>
 // ===== PRODUKT-CAROUSEL (modernisiert: Punkte, Bildunterschrift, Wischen, Tastatur) =====

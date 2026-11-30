@@ -335,18 +335,18 @@ window.addEventListener('load', function() {
         <h4>Hörspiel Cineastisch</h4>
         <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎬 Gesamtlänge: ca. 34 Min. · Kino für die Ohren</p>
         <span class="betrag">9.90 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/3c43bd87-50b2-475d-a73f-85275847d606?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/3c43bd87-50b2-475d-a73f-85275847d606?embed=1" data-buch="ayana2" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
 		<h4>Hörbuch Standard</h4>
         <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎧 Gesamtlänge: ca. 34 Min.</p>
         <span class="betrag">7.00 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/aeab4765-77c2-4ba0-ab89-939a54da3fe3?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/aeab4765-77c2-4ba0-ab89-939a54da3fe3?embed=1" data-buch="ayana2" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
         <h4>E-Book (EPUB/PDF)</h4>
         <span class="betrag">4.50 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/76d0ebac-7eb8-4075-aa3d-f51be7af00c3?embed=1" class="lemonsqueezy-button">Jetzt Kaufen</a>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/76d0ebac-7eb8-4075-aa3d-f51be7af00c3?embed=1" data-buch="ayana2" class="lemonsqueezy-button">Jetzt Kaufen</a>
     </div>
     <div class="preis-card">
         <h4>Personalisierte Version</h4>
@@ -476,15 +476,14 @@ function sendPersonalizedMail() {
 <!-- ===== DOPPELTER LESESPASS – BAND 1 ===== -->
     <h3>📚 Doppelter Lesespass!</h3>
     <p>Entdecke auch <a href="kinderbuch-hoerbuch-maerchen-abenteuer-einhorn.html"><strong>„Ayanas Abenteuer im Zauberwald"</strong></a> (Band 1): ein magisches Märchen mit Prinzessin, Einhorn, Schmetterlingsdrache und einer eitlen Hexe. Zwei Heldenreisen, doppelt so viel Abenteuer, Mut und Herzenswärme.</p>
+    <p><a href="kinderbuch-hoerbuch-maerchen-abenteuer-einhorn.html#geschenk"><strong>🎧 Das Kino-Hörspiel zu Band 1 gibt es gratis!</strong></a></p>
 </div>
 
 <div class="flow-section block-col">
-<!-- ===== YOUTUBE ===== -->
+<!-- ===== SOCIAL MEDIA ===== -->
 <div style="text-align: center; margin-top: 0px;">
-    <p class="quiz-text">🎞️ <strong>Besuche auch unseren<br>YouTube-Kanal</strong></p>
-    <a href="https://www.youtube.com/@J.D.Silberschweif" target="_blank" class="youtube-link" rel="noopener noreferrer">
-        <img width="1705" height="573" loading="lazy" src="YouTube.png" alt="J. D. Silberschweif YouTube Kanal" class="youtube-img">
-    </a>
+    <p class="quiz-text">📱 <strong>Folge mir auf<br>Social Media</strong></p>
+    <div class="social-links" data-social></div>
 </div>
 </div>
 </div>
@@ -600,6 +599,7 @@ function sendPersonalizedMail() {
                 <a href="agb.html">AGB</a>
                 <a href="kontakt.html">Kontakt</a>
             </nav>
+            <div class="social-links social-links--footer" data-social></div>
         </div>
     </footer>
 
@@ -922,5 +922,6 @@ setTimeout(cusdisUebersetzen, 3000);
 })();
 </script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

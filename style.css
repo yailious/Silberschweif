@@ -2922,3 +2922,105 @@ main.container.produkt-flaeche { padding-bottom: 0; margin-bottom: 0; }
 
 
 
+
+
+/* ============================================================
+   =====  SOCIAL MEDIA & GRATIS-HINWEIS (Ergänzung 2026-11)  ====
+   ============================================================ */
+
+/* --- Social-Icons (werden von site.js in [data-social] eingesetzt) --- */
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 14px 0 0;
+  min-height: 46px; /* kein Springen, bevor das Script die Icons einsetzt */
+}
+a.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-gold);
+  background: transparent;
+  color: var(--primary-dark);
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  touch-action: manipulation;
+}
+a.social-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  display: block;
+}
+a.social-icon:hover,
+a.social-icon:focus-visible {
+  background: var(--accent-gold);
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Footer: goldene Icons auf dunklem Lila */
+.social-links--footer {
+  margin: 18px 0 0;
+  min-height: 40px;
+}
+.social-links--footer a.social-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--accent-gold);
+  border-color: rgba(212, 175, 55, 0.6);
+  border-bottom-width: 2px;
+}
+.social-links--footer a.social-icon svg {
+  width: 19px;
+  height: 19px;
+}
+.social-links--footer a.social-icon:hover,
+.social-links--footer a.social-icon:focus-visible {
+  background: var(--accent-gold);
+  color: var(--primary-dark);
+  border-color: var(--accent-gold);
+}
+
+/* --- Startseite: kompakter Hinweis auf die Gratis-Hörspiele --- */
+.hero-gratis {
+  margin: 0 0 1.2rem;
+}
+.hero-gratis-text {
+  font-family: 'Montserrat', serif;
+  font-size: 0.85rem;
+  color: var(--parchment);
+  opacity: 0.9;
+  margin: 0 0 0.6rem;
+}
+.hero-gratis-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+a.hero-gratis-btn {
+  display: inline-block;
+  font-family: 'Montserrat', serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--accent-gold) !important;
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.7);
+  border-radius: 999px;
+  padding: 8px 16px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+  touch-action: manipulation;
+}
+a.hero-gratis-btn:hover,
+a.hero-gratis-btn:focus-visible {
+  background: var(--accent-gold);
+  color: var(--primary-dark) !important;
+}
