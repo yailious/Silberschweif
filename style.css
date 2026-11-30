@@ -3033,3 +3033,8 @@ a.hero-gratis-btn:focus-visible {
   .hero-label-sep { display: none; }
   .hero-label-name { display: block; }
 }
+
+/* --- Blog-Titel: Emoji nur als Dekoration (nicht im Titeltext für Google) --- */
+.blog-titel[data-icon]::before {
+  content: attr(data-icon) "\00a0";
+}
