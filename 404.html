@@ -3,6 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* Tippfehler in Social-Media-Links abfangen und richtig weiterleiten:
+   /utm_source=x&...        -> /?utm_source=x&...   (fehlendes "?")
+   /&utm_source=x           -> /?utm_source=x       ("&" statt "?")
+   /seite.html&utm_source=x -> /seite.html?utm_source=x
+   /seite.html/             -> /seite.html          (Schraegstrich zu viel)
+   Herkunft (UTM) bleibt dabei erhalten. */
+(function () {
+  try {
+    var pfad = decodeURIComponent(location.pathname);
+    var rest = location.search ? '&' + location.search.slice(1) : '';
+    var ziel = null;
+    var a = pfad.match(/^\/([^\/]*?\.html)?[\/&?]?((?:utm_[a-z]+|fbclid|gclid|igshid|ttclid)=.*)$/i);
+    if (a) {
+      ziel = '/' + (a[1] || '') + '?' + a[2] + rest;
+    } else {
+      var b = pfad.match(/^(\/[^\/]+\.html)\/+$/i);
+      if (b) ziel = b[1] + location.search;
+    }
+    if (ziel) location.replace(ziel + location.hash);
+  } catch (e) { /* bei Fehlern normale 404-Seite zeigen */ }
+})();
+</script>
     <title>404 - Seite nicht gefunden | J. D. Silberschweif</title>
     <meta name="description" content="Diese Seite existiert nicht - aber keine Sorge, der Weg zurück ist nicht weit!">
 <link rel="preload" href="BannerSilberschweif.jpg" as="image" fetchpriority="high">

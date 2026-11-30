@@ -3024,3 +3024,12 @@ a.hero-gratis-btn:focus-visible {
   background: var(--accent-gold);
   color: var(--primary-dark) !important;
 }
+
+/* --- Startseite: Name im Hero-Label nie trennen; am Handy eigene Zeile --- */
+.hero-label-name {
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .hero-label-sep { display: none; }
+  .hero-label-name { display: block; }
+}
