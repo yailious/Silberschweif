@@ -98,10 +98,29 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest(LEMON) : null;
     if (!a) return;
+    var gratis = a.classList.contains('lemonsqueezy-button-gratis');
     ereignis('geschenk_klick', {
       buch: a.getAttribute('data-buch') || 'unbekannt',
       quelle: quelle,
-      typ: a.classList.contains('lemonsqueezy-button-gratis') ? 'gratis' : 'kauf'
+      typ: gratis ? 'gratis' : 'kauf'
     });
+
+    /* ===== 5. GRATIS-BUTTONS ALS POPUP ÖFFNEN =====
+       lemon.js öffnet das Popup nur für .lemonsqueezy-button. Die Gratis-Buttons
+       haben eine eigene Klasse (eigenes Design), deshalb hier selbst öffnen. */
+    if (gratis) {
+      e.preventDefault();
+      var LS = window.LemonSqueezy;
+      if (LS && LS.Url && typeof LS.Url.Open === 'function') {
+        LS.Url.Open(a.href);
+      } else {
+        // lemon.js nicht geladen: normale Checkout-Seite ohne Popup-Modus
+        try {
+          var u = new URL(a.href);
+          u.searchParams.delete('embed');
+          window.location.href = u.toString();
+        } catch (err) { window.location.href = a.href; }
+      }
+    }
   }, true);
 })();
