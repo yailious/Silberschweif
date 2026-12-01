@@ -114,4 +114,71 @@
       }
     }
   }, true);
+
+  /* ===== 6. KLICK AUF EXTERNE BUCHSHOPS MELDEN =====
+     Erkennung über den Hostnamen, damit neue Links automatisch erfasst werden.
+     Lemon Squeezy läuft nur über geschenk_klick (oben), nie doppelt.
+     Die Navigation wird nicht blockiert: Das Event geht vor dem Öffnen raus. */
+  var SHOPS = [
+    ['amazon', /(^|\.)amazon\./],
+    ['bod', /(^|\.)bod\./],
+    ['orellfuessli', /(^|\.)orellfuessli\./],
+    ['thalia', /(^|\.)thalia\./],
+    ['exlibris', /(^|\.)exlibris\./],
+    // weitere Buchshops → 'andere'
+    ['andere', /(^|\.)(weltbild|hugendubel|buecher|books|buch7|osiander|lehmanns|morawa|ebook|kobo|tolino|buchhaus|buchhandlung|genialokal|mayersche|libri)\.|^books\.apple\.com$|^play\.google\.com$/]
+  ];
+
+  function shopVon(host) {
+    host = host.toLowerCase();
+    for (var i = 0; i < SHOPS.length; i++) {
+      if (SHOPS[i][1].test(host)) return SHOPS[i][0];
+    }
+    return null; // kein Buchshop (z. B. Spotify, WhatsApp)
+  }
+
+  function buchVon(a) {
+    var b = a.getAttribute('data-buch');
+    if (!b) {
+      var halter = a.closest('[data-buch]');
+      if (halter) b = halter.getAttribute('data-buch');
+    }
+    if (b) return b;
+    var pfad = window.location.pathname.toLowerCase();
+    if (/piraten|meerjungfrau/.test(pfad)) return 'ayana2';
+    if (/einhorn|prinzessin/.test(pfad)) return 'ayana';
+    if (/zelda|alexan/.test(pfad)) return 'alexan';
+    return 'unbekannt';
+  }
+
+  function versionVon(a) {
+    var v = a.getAttribute('data-version');
+    if (v) return v;
+    var t = ((a.textContent || '') + ' ' + a.href).toLowerCase();
+    if (/e-?book|epub|kindle/.test(t)) return 'ebook';
+    if (/hardcover|gebunden|festeinband/.test(t)) return 'hardcover';
+    if (/taschenbuch|paperback/.test(t)) return 'taschenbuch';
+    if (/illustriert/.test(t)) return 'illustriert';
+    return 'unbekannt';
+  }
+
+  function shopKlick(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return; // nur Mittelklick
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.matches(LEMON)) return;
+    var host;
+    try { host = new URL(a.href, window.location.href).hostname; } catch (err) { return; }
+    var shop = shopVon(host);
+    if (!shop) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'shop_klick',
+      buch: buchVon(a),
+      shop: shop,
+      version: versionVon(a),
+      quelle: quelle
+    });
+  }
+  document.addEventListener('click', shopKlick, true);
+  document.addEventListener('auxclick', shopKlick, true);
 })();
