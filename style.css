@@ -3041,3 +3041,11 @@ a.hero-gratis-btn:focus-visible {
 
 /* Beispiel-Prompt im Blog */
 .blog-content blockquote.blog-prompt{margin:18px 0;padding:14px 18px;border-left:4px solid #c9a14a;background:rgba(201,161,74,.10);border-radius:6px;font-style:italic;line-height:1.6;}
+
+/* Startseite: Cover und Buchtitel verlinkt mit Hover-Effekt */
+a.book-cover-link{display:inline-block;border-radius:10px;}
+a.book-cover-link .book-cover-static{transition:transform .35s ease, box-shadow .35s ease;}
+a.book-cover-link:hover .book-cover-static{transform:scale(1.06) translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.35),0 0 28px rgba(212,175,55,.75);}
+a.book-title-link{color:inherit;text-decoration:none;}
+a.book-title-link:hover,a.book-title-link:focus-visible{text-decoration:underline;text-underline-offset:4px;}
+@media (prefers-reduced-motion: reduce){a.book-cover-link .book-cover-static{transition:none;}a.book-cover-link:hover .book-cover-static{transform:none;}}
