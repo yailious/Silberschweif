@@ -125,6 +125,9 @@
     ['orellfuessli', /(^|\.)orellfuessli\./],
     ['thalia', /(^|\.)thalia\./],
     ['exlibris', /(^|\.)exlibris\./],
+    // Hörbuch / Video
+    ['spotify', /(^|\.)spotify\.com$/],
+    ['youtube', /(^|\.)(youtube\.com|youtu\.be)$/],
     // weitere Buchshops → 'andere'
     ['andere', /(^|\.)(weltbild|hugendubel|buecher|books|buch7|osiander|lehmanns|morawa|ebook|kobo|tolino|buchhaus|buchhandlung|genialokal|mayersche|libri)\.|^books\.apple\.com$|^play\.google\.com$/]
   ];
@@ -151,7 +154,9 @@
     return 'unbekannt';
   }
 
-  function versionVon(a) {
+  function versionVon(a, shop) {
+    if (shop === 'spotify') return 'hoerbuch';
+    if (shop === 'youtube') return 'youtube';
     // am Link selbst oder an einem umgebenden Element (z. B. BoD-Widget)
     var halter = a.closest('[data-version]');
     if (halter) return halter.getAttribute('data-version');
@@ -176,7 +181,7 @@
       event: 'shop_klick',
       buch: buchVon(a),
       shop: shop,
-      version: versionVon(a),
+      version: versionVon(a, shop),
       quelle: quelle
     });
   }
