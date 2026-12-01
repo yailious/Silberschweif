@@ -82,27 +82,17 @@
   });
 
   /* ===== 4. KLICK AUF LEMON-SQUEEZY MELDEN =====
-     GA4 läuft über den Google Tag Manager. Gibt es eine gtag()-Funktion,
-     wird sie genutzt, sonst geht das Ereignis in den dataLayer (GTM). */
-  function ereignis(name, daten) {
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', name, daten);
-    } else {
-      window.dataLayer = window.dataLayer || [];
-      var eintrag = { event: name };
-      for (var k in daten) { eintrag[k] = daten[k]; }
-      window.dataLayer.push(eintrag);
-    }
-  }
-
+     GA4 läuft über den Google Tag Manager: Das Ereignis geht immer in den
+     dataLayer, gtag() wird bewusst nicht verwendet. */
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest(LEMON) : null;
     if (!a) return;
     var gratis = a.classList.contains('lemonsqueezy-button-gratis');
-    ereignis('geschenk_klick', {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'geschenk_klick',
       buch: a.getAttribute('data-buch') || 'unbekannt',
-      quelle: quelle,
-      typ: gratis ? 'gratis' : 'kauf'
+      quelle: quelle
     });
 
     /* ===== 5. GRATIS-BUTTONS ALS POPUP ÖFFNEN =====
