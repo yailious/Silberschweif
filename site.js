@@ -92,7 +92,8 @@
     window.dataLayer.push({
       event: 'geschenk_klick',
       buch: a.getAttribute('data-buch') || 'unbekannt',
-      quelle: quelle
+      quelle: quelle,
+      typ: gratis ? 'gratis' : 'kauf'
     });
 
     /* ===== 5. GRATIS-BUTTONS ALS POPUP ÖFFNEN =====
