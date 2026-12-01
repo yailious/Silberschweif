@@ -152,8 +152,9 @@
   }
 
   function versionVon(a) {
-    var v = a.getAttribute('data-version');
-    if (v) return v;
+    // am Link selbst oder an einem umgebenden Element (z. B. BoD-Widget)
+    var halter = a.closest('[data-version]');
+    if (halter) return halter.getAttribute('data-version');
     var t = ((a.textContent || '') + ' ' + a.href).toLowerCase();
     if (/e-?book|epub|kindle/.test(t)) return 'ebook';
     if (/hardcover|gebunden|festeinband/.test(t)) return 'hardcover';
