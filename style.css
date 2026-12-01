@@ -3038,3 +3038,6 @@ a.hero-gratis-btn:focus-visible {
 .blog-titel[data-icon]::before {
   content: attr(data-icon) "\00a0";
 }
+
+/* Beispiel-Prompt im Blog */
+.blog-content blockquote.blog-prompt{margin:18px 0;padding:14px 18px;border-left:4px solid #c9a14a;background:rgba(201,161,74,.10);border-radius:6px;font-style:italic;line-height:1.6;}
