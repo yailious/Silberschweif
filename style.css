@@ -534,6 +534,9 @@ audio {
 .hoerbuch-video {
     width: 100%;
     max-width: 600px;
+    aspect-ratio: 16 / 9;    /* festes Format, auch mit quadratischem Vorschaubild */
+    object-fit: contain;
+    background: #000;
     display: block;
     margin: 20px auto;
     border-radius: 8px;
