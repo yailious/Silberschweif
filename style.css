@@ -3069,3 +3069,27 @@ a.book-title-link:hover,a.book-title-link:focus-visible{text-decoration:underlin
 /* Blog: FAQ-Gruppen und Einzelfragen */
 .blog-content h3.faq-gruppe{font-family:'Cinzel',serif;color:var(--accent-gold);font-size:1.2rem;margin:32px 0 12px;padding-bottom:6px;border-bottom:1px solid rgba(212,175,55,.45);}
 .blog-content h4{font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:bold;margin:20px 0 8px;}
+
+/* Produktseite: Schnelllinks, Zielgruppenliste */
+.schnelllinks{text-align:center !important;font-weight:600;margin:18px 0;}
+.zielgruppen-liste{padding-left:20px;margin:10px 0 20px;}
+.zielgruppen-liste li{margin-bottom:10px;line-height:1.6;}
+
+/* Produktseite: Leseprobe als Buchseiten aus dem PDF */
+.leseprobe-seiten{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0;}
+.leseprobe-seiten a{display:block;}
+.leseprobe-seiten img{width:100%;height:auto;display:block;background:#fff;border:1px solid rgba(212,175,55,.5);border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:transform .25s ease,box-shadow .25s ease;}
+.leseprobe-seiten a:hover img{transform:translateY(-3px);box-shadow:0 8px 22px rgba(212,175,55,.35);}
+@media (max-width:640px){.leseprobe-seiten{grid-template-columns:1fr;}}
+@media (prefers-reduced-motion:reduce){.leseprobe-seiten img{transition:none;}.leseprobe-seiten a:hover img{transform:none;}}
+
+/* Aufklappbare Bereiche (Leseprobe-Text, FAQ) */
+details.aufklapp{border:1px solid rgba(212,175,55,.5);border-radius:8px;background:rgba(255,255,255,.55);margin:10px 0;padding:0 16px;}
+details.aufklapp > summary{cursor:pointer;list-style:none;padding:14px 28px 14px 0;position:relative;font-family:'Montserrat',sans-serif;font-weight:700;}
+details.aufklapp > summary::-webkit-details-marker{display:none;}
+details.aufklapp > summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--accent-gold);line-height:1;}
+details.aufklapp[open] > summary::after{content:"–";}
+details.aufklapp > summary h4{display:inline;margin:0;font-size:1rem;font-weight:700;}
+details.aufklapp > summary:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px;border-radius:4px;}
+details.aufklapp[open]{padding-bottom:6px;}
+details.aufklapp h4{margin:6px 0 10px;}
