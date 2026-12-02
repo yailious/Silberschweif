@@ -3093,3 +3093,21 @@ details.aufklapp > summary h4{display:inline;margin:0;font-size:1rem;font-weight
 details.aufklapp > summary:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px;border-radius:4px;}
 details.aufklapp[open]{padding-bottom:6px;}
 details.aufklapp h4{margin:6px 0 10px;}
+
+/* Produktseite: weitere Kaufmöglichkeiten (Amazon, Spotify) im Kaufbereich */
+.kauf-extern{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0 10px;}
+.kauf-extern-item{border:1px solid rgba(212,175,55,.55);border-radius:12px;background:rgba(255,255,255,.55);padding:16px 14px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:10px;}
+.kauf-extern-item p{margin:0;text-align:center !important;}
+.kauf-extern-item img{display:block;}
+@media (max-width:640px){.kauf-extern{grid-template-columns:1fr;}}
+
+/* Produktseite: Kauf-Knopf im Einstieg und schwebender Kauf-Knopf */
+.kauf-knopf-zeile{text-align:center !important;margin:22px 0 6px;}
+a.kauf-knopf,a.kauf-schwebend{display:inline-block;background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',sans-serif;font-weight:700;border-radius:30px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .2s ease,box-shadow .2s ease;}
+a.kauf-knopf{padding:12px 28px;font-size:1.05rem;}
+a.kauf-knopf:hover,a.kauf-schwebend:hover{color:var(--primary-dark);transform:translateY(-2px);box-shadow:0 6px 18px rgba(212,175,55,.55);}
+a.kauf-schwebend{position:fixed;right:18px;bottom:18px;z-index:90;padding:12px 20px;font-size:1rem;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,visibility .25s;}
+a.kauf-schwebend.sichtbar{opacity:1;visibility:visible;transform:none;}
+a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(--primary-dark);outline-offset:3px;}
+@media (max-width:640px){a.kauf-schwebend{right:12px;padding:11px 18px;font-size:.95rem;}}
+@media (prefers-reduced-motion:reduce){a.kauf-knopf,a.kauf-schwebend{transition:none;}}
