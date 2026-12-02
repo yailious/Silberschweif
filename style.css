@@ -3111,3 +3111,5 @@ a.kauf-schwebend.sichtbar{opacity:1;visibility:visible;transform:none;}
 a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(--primary-dark);outline-offset:3px;}
 @media (max-width:640px){a.kauf-schwebend{right:12px;padding:11px 18px;font-size:.95rem;}}
 @media (prefers-reduced-motion:reduce){a.kauf-knopf,a.kauf-schwebend{transition:none;}}
+.kauf-extern.kauf-extern-3{grid-template-columns:repeat(3,1fr);}
+@media (max-width:820px){.kauf-extern.kauf-extern-3{grid-template-columns:1fr;}}
