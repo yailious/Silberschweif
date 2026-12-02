@@ -197,6 +197,15 @@ window.addEventListener('load', function() {
                     <p>
                         Auch andere Klänge haben eine Aufgabe. Das Lachen der Hexe gibt ihrer Szene Spannung, ein magischer Ton begleitet die Prinzessin, und Waldgeräusche geben dem Zauberwald eine eigene Atmosphäre. Zum Schluss habe ich ein Schlaflied gewählt. Nach dem Abenteuer mit Prinzessin und Einhorn wollte ich den Kindern einen ruhigen Ausklang geben.
                     </p>
+
+                    <p>
+                        <strong>Bist du neugierig, wie der Zauberwald klingt? Dann hör dir die Hörprobe aus Kapitel 2 «Verloren und neue Freunde» an, aus dem cineastischen Märchenhörspiel mit Musik und Waldgeräuschen.</strong>
+                    </p>
+
+                    <audio controls preload="metadata">
+                        <source src="Ayana1Cine2.mp3" type="audio/mpeg">
+                        Dein Browser unterstützt das Audio-Element nicht.
+                    </audio>
                 </section>
 
                 <section>
@@ -317,6 +326,66 @@ window.addEventListener('load', function() {
             <div class="social-links social-links--footer" data-social></div>
         </div>
     </footer>
+
+<script>
+(function(){
+  function fmtTime(s){ if(!isFinite(s) || s < 0) s = 0; var m = Math.floor(s/60), sec = Math.floor(s%60); return m + ":" + (sec < 10 ? "0" : "") + sec; }
+  var ICON_PLAY  = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+  var ICON_PAUSE = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+
+  // ---------- EIGENER AUDIO-PLAYER ----------
+  function enhanceAudio(){
+    Array.prototype.forEach.call(document.querySelectorAll("audio"), function(audio){
+      if (audio.dataset.cp) return; audio.dataset.cp = "1";
+      audio.removeAttribute("controls");
+      var wrap = document.createElement("div"); wrap.className = "cplayer";
+      audio.parentNode.insertBefore(wrap, audio); wrap.appendChild(audio);
+
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "cplayer-btn"; btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label", "Abspielen");
+      var body = document.createElement("div"); body.className = "cplayer-body";
+      var bar = document.createElement("div"); bar.className = "cplayer-bar";
+      var buffered = document.createElement("div"); buffered.className = "cplayer-buffered";
+      var played = document.createElement("div"); played.className = "cplayer-played";
+      var knob = document.createElement("div"); knob.className = "cplayer-knob";
+      bar.appendChild(buffered); bar.appendChild(played); bar.appendChild(knob);
+      var meta = document.createElement("div"); meta.className = "cplayer-meta";
+      var time = document.createElement("span"); time.className = "cplayer-time"; time.textContent = "0:00 / 0:00";
+      var right = document.createElement("div"); right.className = "cplayer-right";
+      var rate = document.createElement("button"); rate.type = "button"; rate.className = "cplayer-rate"; rate.textContent = "1×"; rate.setAttribute("aria-label", "Wiedergabe-Geschwindigkeit");
+      var mute = document.createElement("button"); mute.type = "button"; mute.className = "cplayer-mute"; mute.innerHTML = "🔊"; mute.setAttribute("aria-label", "Ton stummschalten");
+      right.appendChild(rate); right.appendChild(mute);
+      meta.appendChild(time); meta.appendChild(right);
+      body.appendChild(bar); body.appendChild(meta);
+      wrap.appendChild(btn); wrap.appendChild(body);
+
+      function updProg(){ var p = audio.duration ? (audio.currentTime/audio.duration*100) : 0; played.style.width = p + "%"; knob.style.left = p + "%"; }
+      function updBuf(){ try { if (audio.buffered.length){ var e = audio.buffered.end(audio.buffered.length-1); var p = audio.duration ? (e/audio.duration*100) : 0; buffered.style.width = p + "%"; } } catch(_){} }
+      function updTime(){ time.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration); }
+      function seek(x){ var r = bar.getBoundingClientRect(); var ratio = Math.min(1, Math.max(0, (x-r.left)/r.width)); if (audio.duration) audio.currentTime = ratio*audio.duration; }
+
+      btn.addEventListener("click", function(){ if (audio.paused) audio.play(); else audio.pause(); });
+      audio.addEventListener("play",  function(){ btn.innerHTML = ICON_PAUSE; btn.setAttribute("aria-label","Pause"); });
+      audio.addEventListener("pause", function(){ btn.innerHTML = ICON_PLAY;  btn.setAttribute("aria-label","Abspielen"); });
+      audio.addEventListener("loadedmetadata", updTime);
+      audio.addEventListener("timeupdate", function(){ updProg(); updTime(); });
+      audio.addEventListener("progress", updBuf);
+      audio.addEventListener("ended", function(){ played.style.width = "0%"; knob.style.left = "0%"; });
+
+      var drag = false;
+      bar.addEventListener("mousedown", function(e){ drag = true; seek(e.clientX); });
+      document.addEventListener("mousemove", function(e){ if (drag) seek(e.clientX); });
+      document.addEventListener("mouseup", function(){ drag = false; });
+      bar.addEventListener("click", function(e){ seek(e.clientX); });
+      bar.addEventListener("touchstart", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      bar.addEventListener("touchmove", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      rate.addEventListener("click", function(){ var r = [1,1.25,1.5,0.75]; var i = (r.indexOf(audio.playbackRate)+1)%r.length; if (i < 0) i = 0; audio.playbackRate = r[i]; rate.textContent = r[i] + "×"; });
+      mute.addEventListener("click", function(){ audio.muted = !audio.muted; mute.innerHTML = audio.muted ? "🔇" : "🔊"; });
+    });
+  }
+
+  enhanceAudio();
+})();
+</script>
 
 <script src="site.js?v=20261206"></script>
 </body>
