@@ -570,17 +570,19 @@ window.addEventListener('load', function() {
 <!-- ===== ANTOLIN & LEPION ===== -->
     <h3>🎓 Antolin- &amp; Lepion-Punkte sammeln</h3>
     <p>Für die Schule oder zu Hause gibt es den <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=277418" target="_blank" rel="noopener noreferrer">Antolin-Eintrag ab Klasse 5</a>. Wer nach dem Lesen weiterrätseln will, findet auf der Autorenseite auch das <a href="Quiz_Alexan1.html">Mystiko-Quiz</a>. Bei Lepion findet ihr ALEXAN über den Suchbegriff „Mystiko“.</p>
-    <div class="antolin-box" style="text-align: center;">
+    <div class="antolin-box lese-logos">
         <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=277418" target="_blank" rel="noopener noreferrer">
             <img width="160" height="80" loading="lazy" src="Antolin.png" alt="Antolin Logo – Leseförderung für Fantasy Kinderbuch">
         </a>
+        <!-- Lepion hat keinen direkten Buch-Link: Das Formular öffnet das Suchergebnis mit ALEXAN -->
+        <form class="lepion-suche" method="post" action="https://www.lepion.de/lepion/buchsuche.php" target="_blank" rel="noopener">
+            <input type="hidden" name="von" value="5">
+            <input type="hidden" name="Suchbegriff" value="Mystiko">
+            <button type="submit" name="B1" value="suchen" title="ALEXAN bei Lepion">
+                <img width="160" height="80" loading="lazy" src="Lepion.png" alt="ALEXAN bei Lepion finden">
+            </button>
+        </form>
     </div>
-    <form class="lepion-suche" method="post" action="https://www.lepion.de/lepion/buchsuche.php" target="_blank" rel="noopener">
-        <input type="hidden" name="von" value="5">
-        <input type="hidden" name="Suchbegriff" value="Mystiko">
-        <button type="submit" name="B1" value="suchen">ALEXAN bei Lepion finden</button>
-    </form>
-    <p class="schnelllinks"><a href="https://www.lepion.de/lepion/buchsuche.php" target="_blank" rel="noopener noreferrer">Zur Lepion-Buchsuche</a></p>
 
 </section>
 
@@ -804,31 +806,17 @@ function sendPersonalizedMail() {
     <strong>Werde zum Wegbegleiter der ALEXAN-Saga!</strong> „Mystiko" ist für mich mehr als nur eine Geschichte. Es ist ein Herzensprojekt. Wenn du meine Arbeit als freier Autor unmittelbar unterstützen und den Ausbau der epischen ALEXAN-Saga fördern möchtest, ist die Bestellung direkt bei <strong>BoD (Books on Demand)</strong> der wertvollste Weg. Dort erhältst du die <strong>Premium-Taschenbuch-Edition:</strong> Ein hochwertiges Sammlerstück mit allen <strong>23 prachtvollen, halbseitigen Illustrationen</strong>, die Mystiko zum Leben erwecken. Da BoD mein direkter Partner und Verlag ist, fließt deine Unterstützung ohne Umwege in die Entstehung der nächsten Abenteuer.
 </div>
 
-<div class="kauf-extern kauf-extern-3">
-    <div class="kauf-extern-item">
-        <p>📘 <strong>Illustriertes Taschenbuch</strong> direkt vom Verlag, <strong>BoD Deutschland</strong></p>
+<div class="shop-logos">
+    <h4>📚 ALEXAN im Buchhandel kaufen</h4>
+    <div class="shop-logos-reihe">
         <a data-version="illustriert" href="https://buchshop.bod.de/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="BoDde.png" alt="ALEXAN Fantasy Kinderbuch bei BoD.de kaufen"></a>
-    </div>
-    <div class="kauf-extern-item">
-        <p>📘 <strong>Illustriertes Taschenbuch</strong> direkt vom Verlag, <strong>BoD Schweiz</strong></p>
         <a data-version="illustriert" href="https://buchshop.bod.ch/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="BoDch.png" alt="ALEXAN Fantasy Kinderbuch bei BoD.ch kaufen"></a>
-    </div>
-    <div class="kauf-extern-item">
-        <p>📦 <a data-version="hardcover" href="https://www.amazon.de/dp/B0G38YT9WK" target="_blank" rel="noopener noreferrer">Hardcover</a>, <a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer">Spar-Taschenbuch</a> und <a data-version="ebook" href="https://www.amazon.de/dp/B0F3D1L97K" target="_blank" rel="noopener noreferrer">Kindle</a> bei <strong>Amazon</strong></p>
         <a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Amazon.png" alt="ALEXAN Fantasy Kinderbuch wie Zelda bei Amazon kaufen"></a>
-    </div>
-    <div class="kauf-extern-item">
-        <p>📚 <strong>Illustriertes Taschenbuch</strong> bei <strong>Thalia</strong></p>
         <a data-version="illustriert" href="https://www.thalia.de/shop/home/artikeldetails/A1078112947" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Thalia.png" alt="ALEXAN bei Thalia kaufen"></a>
-    </div>
-    <div class="kauf-extern-item">
-        <p>📚 <strong>Illustriertes Taschenbuch</strong> bei <strong>Orell Füssli</strong></p>
         <a data-version="illustriert" href="https://www.orellfuessli.ch/shop/home/artikeldetails/A1078112947" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Orellfuessli.png" alt="ALEXAN bei Orell Füssli kaufen"></a>
-    </div>
-    <div class="kauf-extern-item">
-        <p>📚 <strong>Illustriertes Taschenbuch</strong> bei <strong>Ex Libris</strong></p>
         <a data-version="illustriert" href="https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/j-d-silberschweif/alexan-das-geheimnis-von-mystiko/id/9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="ExLibris.png" alt="ALEXAN bei Ex Libris kaufen"></a>
     </div>
+    <p>Bei BoD, Thalia, Orell Füssli und Ex Libris gibt es das <strong>illustrierte Taschenbuch</strong>, bei Amazon <a data-version="hardcover" href="https://www.amazon.de/dp/B0G38YT9WK" target="_blank" rel="noopener noreferrer">Hardcover</a>, <a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer">Spar-Taschenbuch</a> und <a data-version="ebook" href="https://www.amazon.de/dp/B0F3D1L97K" target="_blank" rel="noopener noreferrer">Kindle</a>.</p>
 </div>
 
 </section>
