@@ -3147,7 +3147,10 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 @media (prefers-reduced-motion:reduce){.reihe-cover img{transition:none;}.reihe-cover:hover img{transform:none;}}
 
 /* Alexan-Produktseite: Antolin- und Lepion-Logo nebeneinander */
-.lese-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 24px;}
+.lese-logos{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:24px;}
+.lese-logos>*{flex:0 1 160px;min-width:0;}
+.lese-logos img{width:100%;margin-top:0;}
+@media (max-width:480px){.lese-logos{gap:14px;}}
 .lepion-suche{margin:0;background:none;border:0;padding:0;box-shadow:none;width:auto;max-width:none;}
 .lepion-suche button{display:block;background:none;border:0;padding:0;margin:0;box-shadow:none;cursor:pointer;border-radius:12px;}
 .lese-logos a,.lese-logos img{display:block;}
