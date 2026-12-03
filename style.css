@@ -3152,3 +3152,23 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 .lepion-suche{text-align:center;margin:14px 0 4px;background:none;border:0;padding:0;box-shadow:none;}
 .lepion-suche button{background:var(--primary-dark);color:var(--accent-gold);font-family:'Montserrat',sans-serif;font-weight:700;font-size:1rem;border:1px solid var(--accent-gold);border-radius:30px;padding:11px 24px;cursor:pointer;transition:background .2s ease,color .2s ease;}
 .lepion-suche button:hover,.lepion-suche button:focus-visible{background:var(--accent-gold);color:var(--primary-dark);}
+
+/* Produktseiten: Sticky-Nav ohne seitlichen Überstand, auf dem Handy kompakt (3 pro Zeile) */
+@media (max-width: 1060px) {
+    #sticky-nav { margin-left: 0 !important; margin-right: 0 !important; }
+}
+@media (max-width: 600px) {
+    #sticky-nav { padding: 8px !important; gap: 6px !important; }
+    #sticky-nav a.quick-link {
+        flex: 1 0 30%;
+        justify-content: center;
+        box-sizing: border-box;
+        padding: 7px 4px;
+        font-size: 0.8rem;
+        gap: 4px;
+    }
+}
+/* Lange Wörter in der H1 (z. B. "Kinder-/Märchenbuch") dürfen auf dem Handy nicht überstehen */
+@media (max-width: 500px) {
+    .produkt-flaeche .intro-text h1 { font-size: clamp(1.3rem, 6.8vw, 2rem); line-height: 1.4; overflow-wrap: break-word; }
+}

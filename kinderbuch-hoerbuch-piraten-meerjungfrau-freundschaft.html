@@ -419,7 +419,7 @@ window.addEventListener('load', function() {
 <!-- ===== STICKY ANKER-NAVIGATION ===== -->
 <style>
   main.container { scroll-padding-top: 55px; }
-  #leseprobe, #hoerproben, #kaufen, #stimmen, #quiz, #buchillustrationen, #faq { scroll-margin-top: 130px; }
+  #leseprobe, #hoerproben, #kaufen, #stimmen, #quiz, #buchillustrationen, #faq { scroll-margin-top: calc(var(--nav-hoehe, 113px) + 17px); }
   #sticky-nav a:hover { background: var(--accent-gold) !important; color: var(--primary-dark) !important; }
 </style>
 <nav id="sticky-nav" style="
@@ -1182,9 +1182,14 @@ setTimeout(cusdisUebersetzen, 3000);
     var nav = document.getElementById("sticky-nav"); if (!nav) return;
     var links = Array.prototype.slice.call(nav.querySelectorAll("a"));
     var map = links.map(function(a){ return { a: a, el: document.querySelector(a.getAttribute("href")) }; }).filter(function(o){ return o.el; });
+    // Sprungabstand immer an die echte Höhe der Leiste anpassen (ein-, zwei- oder dreizeilig)
+    function navHoehe(){ document.documentElement.style.setProperty("--nav-hoehe", nav.offsetHeight + "px"); }
+    navHoehe();
+    if ("ResizeObserver" in window) new ResizeObserver(navHoehe).observe(nav);
+    else window.addEventListener("resize", navHoehe);
     function onScroll(){
-      var curr = null;
-      map.forEach(function(o){ if (o.el.getBoundingClientRect().top <= 140) curr = o; });
+      var curr = null, letzte = -Infinity, grenze = nav.offsetHeight + 27;
+      map.forEach(function(o){ var t = o.el.getBoundingClientRect().top; if (t <= grenze && t > letzte) { letzte = t; curr = o; } });
       links.forEach(function(a){ a.classList.remove("nav-active"); });
       if (curr) curr.a.classList.add("nav-active");
     }
