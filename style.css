@@ -3143,3 +3143,8 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 .reihe-platzhalter{font-size:3rem;line-height:1;margin:10px 0;}
 @media (max-width:640px){.reihe-grid{grid-template-columns:1fr;}}
 @media (prefers-reduced-motion:reduce){.reihe-cover img{transition:none;}.reihe-cover:hover img{transform:none;}}
+
+/* Alexan-Produktseite: Lepion-Suche als Knopf */
+.lepion-suche{text-align:center;margin:14px 0 4px;background:none;border:0;padding:0;box-shadow:none;}
+.lepion-suche button{background:var(--primary-dark);color:var(--accent-gold);font-family:'Montserrat',sans-serif;font-weight:700;font-size:1rem;border:1px solid var(--accent-gold);border-radius:30px;padding:11px 24px;cursor:pointer;transition:background .2s ease,color .2s ease;}
+.lepion-suche button:hover,.lepion-suche button:focus-visible{background:var(--accent-gold);color:var(--primary-dark);}

@@ -147,7 +147,8 @@ window.addEventListener('load', function() {
             "availability": "https://schema.org/InStock",
             "url": "https://buchshop.bod.de/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473",
             "itemCondition": "https://schema.org/NewCondition"
-          }
+          },
+          "numberOfPages": 94
         },
         {
           "@type": "Book",
@@ -168,7 +169,8 @@ window.addEventListener('load', function() {
             "availability": "https://schema.org/InStock",
             "url": "https://www.amazon.de/dp/B0G38YT9WK",
             "itemCondition": "https://schema.org/NewCondition"
-          }
+          },
+          "numberOfPages": 91
         },
         {
           "@type": "Book",
@@ -189,7 +191,8 @@ window.addEventListener('load', function() {
             "availability": "https://schema.org/InStock",
             "url": "https://www.amazon.de/dp/B0G39ZDDVQ",
             "itemCondition": "https://schema.org/NewCondition"
-          }
+          },
+          "numberOfPages": 76
         },
         {
           "@type": "Book",
@@ -383,6 +386,51 @@ window.addEventListener('load', function() {
           }
         }
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "In welcher Reihenfolge liest man ALEXAN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ALEXAN – Das Geheimnis von Mystiko: Die Legende der Drei Artefakte von J. D. Silberschweif ist der Einstieg in die Reihe. Die Handlung der Bände 2 bis 4 knüpft daran an. Die Ideen und der Handlungsverlauf für diese Bände stehen bereits, die Geschichten sind in Arbeit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Für welches Alter eignet sich das Fantasy-Kinderbuch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ALEXAN – Das Geheimnis von Mystiko von J. D. Silberschweif eignet sich zum Selberlesen für Kinder von 10 bis 14 Jahren und als Vorlesebuch schon ab 8 Jahren. Kurze Kapitel und Druckausgaben mit weniger als 100 Seiten machen den Einstieg auch für Kinder überschaubar, die selten lesen. Das zugehörige Antolin-Quiz ist ab Klasse 5 gelistet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist ALEXAN ein Buch wie Zelda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ALEXAN – Das Geheimnis von Mystiko von J. D. Silberschweif greift auf, was viele Zelda-Fans an Abenteuern mögen. Alexan erkundet eine Fantasy-Welt, löst Rätsel in geheimen Tempeln und öffnet mit magischen Artefakten neue Wege. Das Abenteuer spielt in der eigenständigen Welt Mystiko."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In welchen Formaten gibt es ALEXAN und wo finde ich es?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ALEXAN – Das Geheimnis von Mystiko von J. D. Silberschweif gibt es als illustriertes Taschenbuch bei BoD und im Buchhandel sowie als Hardcover und Spar-Taschenbuch bei Amazon. Im Direktshop sind das E-Book als EPUB/PDF, das Standard-Hörbuch und das Hörspiel mit Musik und unzähligen Geräuschen erhältlich."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann mein Kind ALEXAN auf der Toniebox hören?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ALEXAN – Das Geheimnis von Mystiko von J. D. Silberschweif lässt sich kapitelweise als MP3 auf einen Kreativ-Tonie laden. Das ganze Abenteuer dauert 2 Stunden 26 Minuten. Wer immer alle Kapitel griffbereit haben möchte, kann sie auf zwei Kreativ-Tonies verteilen. Das ist auch für lange Autofahrten praktisch."
+          }
+        }
+      ]
     }
   ]
 }
@@ -429,8 +477,6 @@ window.addEventListener('load', function() {
   </div>
 </div>
 
-<!-- ===== 1. EMOTIONALER HOOK + INHALT ===== -->
-
 <div style="text-align: center; margin: 20px 0;">
     <a href="index.html" class="back-link">Zurück zur Startseite</a>
 </div>
@@ -440,7 +486,7 @@ window.addEventListener('load', function() {
 <!-- ===== STICKY ANKER-NAVIGATION ===== -->
 <style>
   main.container { scroll-padding-top: 55px; }
-  #hoerproben, #geschenk, #kaufen, #stimmen, #quiz { scroll-margin-top: 130px; }
+  #leseprobe, #hoerproben, #geschenk, #kaufen, #stimmen, #quiz, #buchillustrationen, #faq { scroll-margin-top: 130px; }
   #sticky-nav a:hover { background: var(--accent-gold) !important; color: var(--primary-dark) !important; }
 </style>
 <nav id="sticky-nav" style="
@@ -457,311 +503,87 @@ window.addEventListener('load', function() {
     flex-wrap: wrap;
     box-shadow: 0 3px 10px rgba(0,0,0,0.4);
 ">
+    <a href="#leseprobe" class="quick-link">📖 Leseprobe</a>
     <a href="#hoerproben" class="quick-link">🎵 Hörprobe</a>
-	<a href="#geschenk" class="quick-link">🎁 Geschenk</a>
+    <a href="#geschenk" class="quick-link">🎁 Geschenk</a>
     <a href="#kaufen" class="quick-link">🛒 Kaufen</a>
-    <a href="#stimmen" class="quick-link">🌟 Stimmen</a>
     <a href="#quiz" class="quick-link">🏆 Quiz</a>
+    <a href="#faq" class="quick-link">❓ Fragen</a>
 </nav>
 <!-- ===== ENDE STICKY ANKER-NAVIGATION ===== -->
 
+<!-- ===== 1. EINSTIEG ===== -->
 <section class="flow-section flow-a intro-text">
 
-		<img fetchpriority="high" width="970" height="600" src="KarteAplus.webp" 
+<img fetchpriority="high" width="970" height="600" src="KarteAplus.webp" 
 		alt="Karte von Mystiko – Fantasy Kinderbuch wie Zelda" 
 		style="width:100%; border-radius: 10px; margin-bottom: 20px;"
         decoding="async">
-		
-		<h1>Magisches Fantasy-Abenteuer-Buch für<br>Kinder und Jugendliche im Zelda-Stil</h1>
-<h2 class="fantasy-title">ALEXAN – Das Geheimnis von Mystiko:<br>Die Legende der drei Artefakte</h2>
 
-<h3>⚔️ Suchst du ein Buch, das die Faszination von Videospielen mit wertvoller Leseförderung verbindet und dein Kind endlich vom Bildschirm wegfesselt?</h3>
+    <h1>Magisches Fantasy-Abenteuer-Buch für<br>Kinder und Jugendliche im Zelda-Stil</h1>
+    <h2 class="fantasy-title">ALEXAN – Das Geheimnis von Mystiko:<br>Die Legende der drei Artefakte</h2>
 
-<p>Dieses packende <strong>Fantasy Kinderbuch</strong> bietet jungen Lesern ab 10 Jahren den perfekten Einstieg in ein episches Abenteuer wie das von Der Herr der Ringe. Inspiriert von der magischen Welt von <strong>The Legend of Zelda</strong> fängt das Buch wie Zelda eine geheimnisvolle Atmosphäre ein, die gezielt darauf ausgelegt ist, die Aufmerksamkeitsspanne von Kindern zu fördern. Statt auf Gewalt setzt diese Geschichte auf spannende Quests und knifflige Rätsel, um Lesemuffel in echte Bücherwürmer zu verwandeln.</p>
+    <h3>⚔️ Alexan erwacht in einer dunklen Höhle. Er weiß nicht einmal mehr, wie er heißt.</h3>
 
-<p><strong>Ein magisches Abenteuer voller Freundschaft, Mut, Mitgefühl, Akzeptanz, Vergebung und Hoffnung.</strong>
+    <p>Draußen erlöschen die Lichter von Mystikos Hauptstadt Celestira, und während sich die Schatten ausbreiten, könnten drei magische Artefakte der Schlüssel zu seiner Vergangenheit sein.</p>
 
-        <br>Alexan erwacht in einer dunklen Höhle ohne jede Erinnerung an seine Identität. Nicht einmal seinen Namen weiß er noch.
-		<br>Seit Prinzessin Ayana von Celestira verschwunden ist, erlosch das Licht in der Hauptstadt. Die einst fröhlichen Straßen sind verstummt, während sich eine dunkle Macht unaufhaltsam über Mystiko ausbreitet.
-		<br>Noch ahnt Alexan nicht, dass ihn ein geheimnisvolles Band mit den bedrohlichen Schatten verbindet. Es ist ein Schicksal, das ihn auf eine gefährliche Reise führen wird, um die drei legendären Artefakte zu finden und Mystiko zu retten.
-		<br>Auf der Suche nach seiner Vergangenheit muss er Prüfungen bestehen und Rätsel lösen. Doch vielleicht ist die wichtigste Entdeckung auf diesem Weg nicht, wer er einmal war, sondern wer er in Zukunft sein kann.</p>
-</section>
+    <p><strong>Ein illustriertes Fantasy-Abenteuer ab 10 Jahren mit geheimen Tempeln, kniffligen Rätseln und magischen Prüfungen.</strong> Band 1 von J. D. Silberschweif.</p>
 
-<section class="flow-section flow-b intro-text">
+    <p class="kauf-knopf-zeile"><a href="#kaufen" class="kauf-knopf">🛒 Buch &amp; Hörbuch kaufen</a></p>
 
-<h3>💎 Das „Level-Up" Lese-Prinzip (Einzigartig!)</h3>
-<p>Dieses Kinderbuch wie Zelda ist wie ein modernes Videospiel konzipiert. Es nutzt eine besondere Erzählstruktur, um die aktuelle Generation Alpha (geprägt von Shorts-Video durch Social Media) konsequent bei der Stange zu halten:</p>
-<p><strong>⚡ Fast-Paced Storytelling:</strong> Keine langatmigen Beschreibungen oder unnötigen Fülltexte. Die Handlung schreitet zügig voran – perfekt für Kinder, die Action und unmittelbare Ergebnisse wollen.</p>
-<p><strong>🎁 Erinnerung als Belohnung:</strong> Am Ende jedes Kapitels meistert Alexan eine Prüfung oder findet ein Artefakt. Als Belohnung kehrt ein Teil seiner Erinnerung zurück.</p>
-<p><strong>🔥 Perfekte Cliffhanger:</strong> Jede wiedergewonnene Erinnerung wirft neue Fragen auf. Dein Kind wird das nächste Kapitel lesen wollen, um das nächste Puzzleteil der Geschichte zu finden.</p>
-<p><strong>💔 Emotionale Tiefe:</strong> Eine erschütternde Enthüllung in der Mitte stellt alles infrage und zeigt, dass der Kampf zwischen Gut und Böse oft komplizierter ist als gedacht.</p>
-<br>
-        <p>Tauche in ein <strong>magisches Fantasy Abenteuer</strong> ein, das von <strong>Zelda</strong> und klassischen <strong>Heldenreisen</strong> inspiriert ist. Dieses <strong>Fantasy Kinderbuch</strong> entführt junge Leser ab 10 Jahren in eine Welt voller Mut, Magie, spannender Rätsel und tiefgründiger Freundschaften. Ideal für alle, die nach einem Kinderbuch wie Zelda suchen, das nicht nur mit einer epischen Geschichte unterhält, sondern auch zeitlose Werte wie Mitgefühl, Hilfsbereitschaft, Akzeptanz, Vergebung und Selbstvertrauen vermittelt und die Fantasie eines Kindes beflügelt.</p>
+    <p class="schnelllinks"><a href="#leseprobe">Leseprobe öffnen</a> · <a href="#hoerproben">Hörproben abspielen</a> · <a href="#kaufen">Buch bestellen</a></p>
 
-</section>
+    <h3>🗺️ Worum geht es in diesem Fantasy-Kinderbuch?</h3>
 
-<section class="flow-section flow-b">
+    <p>Seit Prinzessin Ayana verschwunden ist, liegt Mystiko im Dunkeln. Um herauszufinden, was mit ihr und seiner eigenen Erinnerung geschehen ist, zieht Alexan durch Mystiko. Seine Spur führt ihn in verwunschene Wälder, zu geheimen Tempeln und an Orte, an denen er Magie und Köpfchen braucht, um weiterzukommen.</p>
 
-<!-- ===== 2. ANTOLIN & LEPION ===== -->
-      <h3>🎓 Antolin- & Lepion-Punkte sammeln</h3>
-        <p>Alexan - Das Geheimnis von Mystiko ist offiziell auf Antolin & Lepion verfügbar und bietet damit einen klaren <strong>pädagogischen Mehrwert</strong>. Die Geschichte <strong>fördert gezielt Lesekompetenz</strong> und sprachliches Verständnis durch klare, <strong>bildhafte Sprache</strong> und vermittelt zugleich Werte wie <strong>Mut, Freundschaft, Empathie</strong> und <strong>Verantwortung</strong>. Auf Lepion findest du das Buch am schnellsten, wenn du nach „Mystiko" suchst. Unten kannst du dich auf das Antolin- & Lepion-Quiz vorbereiten.</p>
-        <div class="antolin-box" style="text-align: center;">
-            <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=277418" target="_blank" rel="noopener noreferrer">
-                <img width="160" height="80" loading="lazy" src="Antolin.png" alt="Antolin Logo – Leseförderung für Fantasy Kinderbuch">
-            </a>
-        </div>
+    <p>Ein Schwert, ein Schild und ein Bogen warten darauf, gefunden zu werden. Jedes Artefakt eröffnet Alexan einen neuen Weg. Mit jeder Prüfung erfährt er außerdem etwas über sich. Je mehr Erinnerungen zurückkehren, desto mehr Fragen stellen sich ihm.</p>
 
-<div style="clear: both; width: 100%; margin: 5px 0;">
-</div>
+    <h3>🏹 Für wen eignet sich das Abenteuerbuch ab 10 Jahren?</h3>
 
-</section>
+    <ul class="zielgruppen-liste">
+        <li><strong>Für Kinder, die gern Rätsel lösen.</strong> Geheime Tempel, magische Prüfungen und alte Artefakte laden zum Miträtseln ein.</li>
+        <li><strong>Für junge Gamer und Zelda-Fans.</strong> Wer gern unbekannte Gegenden erkundet und sich mit jedem Fund neue Wege erschließt, wird das Spielgefühl in Mystiko wiedererkennen.</li>
+        <li><strong>Für Kinder, die selten freiwillig zu einem Buch greifen.</strong> Die Kapitel kommen schnell zur Sache. Je nach Druckausgabe hat das Abenteuer 76 bis 94 Seiten.</li>
+        <li><strong>Für Kinder, die gern mit einer Karte in ein Fantasy-Abenteuer eintauchen.</strong> Das illustrierte BoD-Taschenbuch zeigt Mystiko mit einer Karte und 23 farbigen, halbseitigen Bildern. Auch das Hardcover und die E-Book-Edition enthalten 23 farbige Illustrationen.</li>
+    </ul>
 
-<section class="flow-section flow-a">
+    <h3>💎 Lesen nach dem Level-up-Prinzip</h3>
 
-<!-- ===== 3. HÖRPROBEN (DIREKT VOR DEM CTA) ===== -->
-<h3 id="hoerproben">🎵 Das Abenteuer zum Hören auch als cineastisches Hörspiel wie Zelda 🎧</h3>
+    <p>Wer in einem Abenteuerspiel ein Rätsel knackt, kommt ein Stück weiter. So sind auch Alexans Kapitel aufgebaut. Am Kapitelende hat er eine Prüfung bestanden oder etwas gefunden, das ihm weiterhilft. Als Belohnung kehrt ein Teil seiner Erinnerung zurück. Der erste Erfolg ist damit greifbar, und aus der Erinnerung ergibt sich eine neue Frage für das nächste Kapitel.</p>
 
-    <p>Das Fantasy-Abenteuer gibt es jetzt als hochwertiges Hörbuch im MP3-Format, bei dem jede Figur mit einer eigenen Stimme zum Leben erwacht. Ideal als Gute-Nacht-Geschichte vor dem Einschlafen oder für lange Autofahrten. Das Hörbuch steht in zwei Varianten zur Verfügung:</p>
-    
-    <p>🎧 <strong>Klassisch:</strong> Mit verschiedenen Sprecherstimmen als wärst du mitten im Abenteuer.<br>
-    🎬 <strong>Cineastisch:</strong> Mit atmosphärischer Musik, immersiven Soundeffekten und individuellen Stimmen. Echtes Kino für die Ohren!</p>
+    <p>Das macht den Einstieg auch für Lesemuffel überschaubar. Ein Kapitel bringt die Geschichte sichtbar voran und lässt trotzdem etwas offen, über das man beim Zuklappen des Buchs noch nachdenken kann.</p>
 
-    <p>Da die Gesamtlänge von 2 Std. 26 Min. die Kapazität eines einzelnen Kreativ-Tonies überschreitet, ist das ideal: So lässt sich ganz unkompliziert jeden Abend ein neues Kapitel als Gute Nacht Geschichte auf den Tonie laden.</p>
-      
-		<label class="audio-label">Kapitel 1 Standard:</label>
-            <audio controls preload="metadata">
-                <source src="Band1Kapitel1.mp3" type="audio/mpeg">
-                Dein Browser unterstützt das Audio-Element nicht.
-            </audio>
+    <h3>💛 Mut, Vergebung und Selbstkenntnis</h3>
 
-<label class="audio-label">Kapitel 1 Cineastisch:</label>
+    <p>Alexan braucht Mut, um sich seiner Vergangenheit zu stellen. Je mehr er über sich selbst erfährt, desto klarer wird ihm, wer er sein möchte. Er zeigt durch sein Handeln, wie viel Stärke es braucht, jemandem zu vergeben. So gibt die Geschichte Kindern Werte und Gedanken mit, die über das Abenteuer hinausreichen.</p>
 
-<div class="video-simple-center">
-    <iframe 
-        title="vimeo-player" 
-        src="https://player.vimeo.com/video/1150878540?h=943df41b03" 
-        width="640" 
-        height="360" 
-        frameborder="0" 
-        referrerpolicy="strict-origin-when-cross-origin" 
-        allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
-        allowfullscreen>
-    </iframe>
-</div>
+    <p>Alexans Gegenspieler ist vielschichtig. Er hat eigene Beweggründe, die sich beim Lesen nach und nach erschließen.</p>
 
-<label class="video-label">Kapitel 2 Cineastisch:</label>
-<video class="hoerbuch-video" controls poster="Mystiko-1000.webp" preload="metadata">
-    <source src="Band1Kapitel2cine.mp4" type="video/mp4">
-    Dein Browser unterstützt dieses Videoformat nicht.
-</video>
+    <p>Auch der Humor kommt nicht zu kurz. Trockene Sprüche und kindgerechte komische Momente lockern die Stimmung an passenden Stellen auf.</p>
 
-        <label class="audio-label">Kapitel 2 Standard:</label>
-            <audio controls preload="metadata">
-                <source src="Band1Kapitel2.mp3" type="audio/mpeg">
-                Dein Browser unterstützt das Audio-Element nicht.
-            </audio>
-
-<label class="video-label">Kapitel 6 Cineastisch:</label>
-<video class="hoerbuch-video" controls poster="Drache-1000.webp" preload="metadata">
-    <source src="Band1Kapitel6.mp4" type="video/mp4">
-    Dein Browser unterstützt dieses Videoformat nicht.
-</video>
-
-        <label class="video-label">Beliebig aus dem Hörbuch Cineastisch:</label>
-		<video class="hoerbuch-video" controls poster="Vulkan-1000.webp" preload="metadata">
-            <source src="Band1Kapitel8.mp4" type="video/mp4">
-			Dein Browser unterstützt dieses Videoformat nicht.
-        </video>
-
-<p>Das cineastische Hörbuch wurde professionell mit immersiven Soundeffekten, atmosphärischer Musik sowie digitalen Stimmen abgemischt und bietet ein fesselndes Hörerlebnis, das auch Ältere begeistert.</p>
-
-<div style="clear: both; width: 100%; margin: 5px 0;">
-   </div>
+<!-- ===== ANTOLIN & LEPION ===== -->
+    <h3>🎓 Antolin- &amp; Lepion-Punkte sammeln</h3>
+    <p>Für die Schule oder zu Hause gibt es den <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=277418" target="_blank" rel="noopener noreferrer">Antolin-Eintrag ab Klasse 5</a>. Wer nach dem Lesen weiterrätseln will, findet auf der Autorenseite auch das <a href="Quiz_Alexan1.html">Mystiko-Quiz</a>. Bei Lepion findet ihr ALEXAN über den Suchbegriff „Mystiko“.</p>
+    <div class="antolin-box" style="text-align: center;">
+        <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=277418" target="_blank" rel="noopener noreferrer">
+            <img width="160" height="80" loading="lazy" src="Antolin.png" alt="Antolin Logo – Leseförderung für Fantasy Kinderbuch">
+        </a>
+    </div>
+    <form class="lepion-suche" method="post" action="https://www.lepion.de/lepion/buchsuche.php" target="_blank" rel="noopener">
+        <input type="hidden" name="von" value="5">
+        <input type="hidden" name="Suchbegriff" value="Mystiko">
+        <button type="submit" name="B1" value="suchen">ALEXAN bei Lepion finden</button>
+    </form>
+    <p class="schnelllinks"><a href="https://www.lepion.de/lepion/buchsuche.php" target="_blank" rel="noopener noreferrer">Zur Lepion-Buchsuche</a></p>
 
 </section>
 
-<section class="flow-section flow-b">
+<!-- ===== 2. LESEPROBE ===== -->
+<section class="flow-section flow-a" id="leseprobe">
 
-<!-- ===== 4. PRIMÄRER CTA: KAUFOPTIONEN (CINEASTISCH ZUERST) ===== -->
-<p id="geschenk">Um noch mehr <strong>Familien</strong> zu erreichen, habe ich mich entschieden, das <strong>Premium-Hörspiel</strong> für eine begrenzte Zeit <strong>kostenlos</strong> anzubieten, um den kleinen Abenteurern eine <strong>unvergessliche Reise durch Mystiko zu schenken.</strong></p>
-<br>
-
-
-<div id="kaufen" class="kauf-optionen">
-    <div class="preis-card" style="border: 2px solid var(--accent-gold); background: rgba(212, 175, 55, 0.1); position: relative;">
-        <span style="position:absolute;top:-25px;left:50%;transform:translateX(-50%);background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',sans-serif;font-size:1.13rem;font-weight:bold;padding:4px 18px;border-radius:20px;white-space:nowrap;">Beliebt bei Kindern</span>
-        <h4>Hörspiel Cineastisch</h4>
-        <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎬 Gesamtlänge: 2 Std. 26 Min.</br>Kino für die Ohren</p>
-		<span class="betrag" style="text-decoration: line-through; opacity: 0.6; display: block; margin: 0; line-height: 1.2; font-size: 1.2em;">14.90 Euro</span>
-		<span class="betrag" style="display: block; margin-top: -4px;">kostenlos</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">Jetzt downloaden</a>
-    </div>
-    <div class="preis-card">
-        <h4>Hörbuch Standard</h4>
-        <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎧 Gesamtlänge: 2 Std. 26 Min.</p>
-        <span class="betrag">9.90 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c061b04e-a95b-432d-bc94-7341d74de0b7?embed=1" data-buch="alexan" class="lemonsqueezy-button">Jetzt Kaufen</a>
-    </div>
-    <div class="preis-card">
-        <h4>E-Book (EPUB/PDF)</h4>
-        <span class="betrag">5.90 Euro</span>
-        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/46f6134b-abba-4e54-986d-0175b3228da9?embed=1" data-buch="alexan" class="lemonsqueezy-button">Jetzt Kaufen</a>
-    </div>
-    <div class="preis-card">
-        <h4>Personalisierte Version</h4>
-        <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎁 Handgefertigtes Unikat mit dem Namen deines Kindes</p>
-        <span class="betrag">29.00 Euro</span>
-        <a href="javascript:void(0);" onclick="sendPersonalizedMail();" class="custom-mail-button">Jetzt Anfragen</a>
-    </div>
-</div>
-
-<script>
-function sendPersonalizedMail() {
-    var recipient = "kontakt@silberschweif.ch";
-    var subject = "Interesse an personalisierter Version Alexan - Das Geheimnis von Mystiko: Die Legende der Drei Artefakte";
-    var body = "Hallo,\n\n" +
-               "Ich habe Interesse die personalisierte Version für mein Kind zu bestellen. " +
-               "Bitte nimm doch mit mir Kontakt auf oder schreibe mir zurück.\n\n" +
-               "Meine Details:\n" +
-               "Name:\n" +
-               "Adresse:\n" +
-               "Name des Helden:\n" +
-               "Name der Prinzessin:\n\n" +
-               "Ich freue mich von dir zu hören. Vielen Dank für deine Rückmeldung.\n\n" +
-               "Beste Grüsse\n" +
-               "Name";
-    
-    var mailtoUrl = "mailto:" + recipient + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    
-    var iframe = document.createElement("iframe");
-    iframe.style.display = "none";
-    iframe.src = mailtoUrl;
-    document.body.appendChild(iframe);
-    
-    setTimeout(function() {
-        document.body.removeChild(iframe);
-    }, 500);
-}
-</script>
-		
-<p style="text-align: center; font-size: 1rem; color: #666; margin-top: 15px;">
-    🔒 Sichere Zahlungsabwicklung über Lemon Squeezy – unkompliziert per Kreditkarte oder PayPal.<br>
-    <em>Payments are processed by Lemon Squeezy, an authorized reseller.</em>
-</p>		
-		
-        <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
-		<div style="clear: both; width: 100%; margin: 5px 0;">
-</div>
-
-</section>
-
-<section class="flow-section flow-b">
-
-<!-- ===== STIMMEN ZUM BUCH (Slider) ===== -->
-<h3 id="stimmen">🌟 Stimmen zum Buch und Hörbuch</h3>
-
-<div class="stimmen-slider">
-  <div class="stimmen-viewport">
-    <div class="stimmen-track">
-      <div class="stimmen-card">
-<p>„Dieses <strong>Kinderbuch ist ein gelungenes Fantasy Abenteuer</strong> für die Zielgruppe von 10 bis 14 Jahren. Es bietet eine spannende Handlung, Action, sympathische Charaktere und wichtige Botschaften über <strong>Freundschaften, Mut und Vergebung</strong>. Die Welt von Mystiko ist lebendig und einladend, und die <strong>visuellen Elemente</strong> (Karte und Bilder) erhöhen den Reiz erheblich."<br>
-<em>— Lektoratsbewertung, Kinder- und Jugendliteratur</em></p>
-      </div>
-      <div class="stimmen-card">
-<p>„ALEXAN – Das Geheimnis von Mystiko" bietet eine seltene Tiefe für junge Leser, die Action und Abenteuer lieben. Die Geschichte lehrt, dass <strong>wahrer Mut in der Selbstakzeptanz</strong> liegt und der ultimative Sieg in der <strong>Vergebung des Gegners</strong>. Sie vermittelt essentielle Lektionen über bedingungslose Loyalität und die Stärke, sich zuerst selbst zu vergeben – starke, <strong>inspirierende Botschaften</strong> für ein Fantasy Kinderbuch, die bleiben."<br>
-<em>— Lektoratsbewertung, Kinder- und Jugendliteratur</em></p>
-      </div>
-      <div class="stimmen-card">
-<p>„Sie haben nicht nur ein Kinderbuch geschrieben, sondern ein <strong>medienübergreifendes, immersives Erlebnis</strong> geschaffen, das das Ziel "Film fürs Ohr" übertrifft und Gänsehaut erzeugt. Die Dramaturgie ist filmisch, das Sound-Design ist immersiv. <strong>Es ist ein fesselndes, professionelles und atemberaubendes Hörerlebnis.</strong>"<br>
-<em>— Fachlektorat, Hörbuchproduktion</em></p>
-      </div>
-    </div>
-  </div>
-  <button class="stimmen-prev" type="button" aria-label="Vorherige Stimme">&#10094;</button>
-  <button class="stimmen-next" type="button" aria-label="Nächste Stimme">&#10095;</button>
-  <div class="stimmen-dots"></div>
-</div>
-
-</section>
-
-<section class="flow-section flow-a">
-
-<!-- ===== 5. TASCHENBUCH / BUCHHANDEL ===== -->
-<div class="shop-section">
-    <strong>Werde zum Wegbegleiter der ALEXAN-Saga!</strong> „Mystiko" ist für mich mehr als nur eine Geschichte. Es ist ein Herzensprojekt. Wenn du meine Arbeit als freier Autor unmittelbar unterstützen und den Ausbau der epischen ALEXAN-Saga fördern möchtest, ist die Bestellung direkt bei <strong>BoD (Books on Demand)</strong> der wertvollste Weg. Dort erhältst du die <strong>Premium-Taschenbuch-Edition:</strong> Ein hochwertiges Sammlerstück mit allen <strong>23 prachtvollen, halbseitigen Illustrationen</strong>, die Mystiko zum Leben erwecken. Da BoD mein direkter Partner und Verlag ist, fließt deine Unterstützung ohne Umwege in die Entstehung der nächsten Abenteuer.
-</div>
-
-<div class="kauf-optionen" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
-    
-    <!-- Kachel 1: Premium Taschenbuch -->
-    <a data-version="illustriert" href="https://buchshop.bod.de/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" rel="noopener noreferrer" class="preis-card" style="display: block; text-decoration: none; color: inherit; flex: 0 1 calc(45% - 10px); min-width: 300px; border: 2px solid var(--accent-gold); background: rgba(212, 175, 55, 0.1); padding: 15px; padding-top: 22px; height: auto; position: relative;">
-        <span style="position:absolute;top:-25px;left:50%;transform:translateX(-50%);background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',sans-serif;font-size:1.13rem;font-weight:bold;padding:4px 18px;border-radius:20px;white-space:nowrap;">Beliebteste Edition</span>
-        <p style="margin: 0;"><strong>Premium Taschenbuch</strong></p>
-        <p style="font-size: 0.85em; margin: 2px 0 5px 0;">(Direkt vom Verlag oder im Buchhandel)</p>
-        <p style="font-size: 0.95em; margin-bottom: 5px;">Das volle Erlebnis mit allen 23 Illustrationen in Farbe.</p>
-        <p class="isbn-text" style="margin-top: 5px; font-size: 0.95em;">ISBN: 9783819261473</p>
-    </a>
-
-    <!-- Kachel 2: Premium Hardcover -->
-    <a href="https://www.amazon.de/ALEXAN-Geheimnis-magisches-Fantasy-Abenteuer-Zelda-Stil/dp/B0G38YT9WK/" target="_blank" rel="noopener noreferrer" class="preis-card" style="display: block; text-decoration: none; color: inherit; flex: 0 1 calc(45% - 10px); min-width: 300px; padding: 15px; height: auto;">
-        <p style="margin: 0;"><strong>Premium Hardcover</strong></p>
-        <p style="font-size: 0.85em; margin: 2px 0 5px 0;">(Exklusiv via Amazon)</p>
-        <p style="font-size: 0.95em; margin-bottom: 5px;">Edle Geschenkausgabe mit Festeinband und 23 Illustrationen in Farbe.</p>
-        <p class="isbn-text" style="margin-top: 5px; font-size: 0.95em;">ISBN: 9798275235081</p>
-    </a>
-
-    <!-- Kachel 3: Spar Taschenbuch -->
-    <a href="https://www.amazon.de/ALEXAN-Geheimnis-magisches-Fantasy-Abenteuer-Zelda-Stil/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer" class="preis-card" style="display: block; text-decoration: none; color: inherit; flex: 0 1 calc(45% - 10px); min-width: 300px; padding: 15px; height: auto;">
-        <p style="margin: 0;"><strong>Spar Taschenbuch</strong></p>
-        <p style="font-size: 0.85em; margin: 2px 0 5px 0;">(Exklusiv via Amazon)</p>
-        <p style="font-size: 0.95em; margin-bottom: 5px;">Basis-Edition. Enthält die reine Geschichte und die Karte.</p>
-        <p class="isbn-text" style="margin-top: 5px; font-size: 0.95em;">ISBN: 9798275469851</p>
-    </a>
-
-    <!-- Kachel 4: E-Book Edition -->
-    <a href="https://www.amazon.de/ALEXAN-Geheimnis-Mystiko-Legende-Artefakte-ebook/dp/B0F3D1L97K" target="_blank" rel="noopener noreferrer" class="preis-card" style="display: block; text-decoration: none; color: inherit; flex: 0 1 calc(45% - 10px); min-width: 300px; padding: 15px; height: auto;">
-        <p style="margin: 0;"><strong>E-Book Edition</strong></p>
-        <p style="font-size: 0.85em; margin: 2px 0 5px 0;">(Amazon & hier als EPUB)</p>
-        <p style="font-size: 0.95em; margin-bottom: 5px;">Digitales Erlebnis für jeden Reader mit 23 Illustrationen in Farbe.</p>
-        <p class="isbn-text" style="margin-top: 5px; font-size: 0.95em;">Digitales Format</p>
-    </a>
-
-</div>
-
-</section>
-
-<div class="block-2col">
-<div class="flow-section block-col">
-
-    <p>Das <strong>Buch</strong> ist in <strong>gedruckter</strong> Form bei <strong>allen</strong> gängigen <strong>Buchhändlern</strong> erhältlich. Die <strong>digitale</strong> Version ist auf Amazon und hier erhältlich.  Nutze auch unsere Leseprobe, um direkt einen Blick in die Geschichte zu werfen.</p><br>
-   
-    <div class="shop-container shop-2col">
-        <div class="row-1">
-            <!-- BoD.de: Badge unter Logo -->
-            <div style="display:inline-flex;flex-direction:column;align-items:center;gap:4px;">
-                <a data-version="illustriert" href="https://buchshop.bod.de/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" style="border:none;box-shadow:none;" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="BoDde.png" alt="ALEXAN Fantasy Kinderbuch bei BoD.de kaufen"></a>
-                <span style="background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',sans-serif;font-size:0.7rem;font-weight:bold;padding:3px 10px;border-radius:20px;white-space:nowrap;">✅ Direkt vom Verlag</span>
-            </div>
-            <a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Amazon.png" alt="ALEXAN Fantasy Kinderbuch wie Zelda bei Amazon kaufen"></a>
-            <a data-version="illustriert" href="https://www.thalia.de/shop/home/artikeldetails/A1078112947" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Thalia.png" alt="ALEXAN bei Thalia kaufen"></a>
-        </div>
-        
-        <div class="row-2">
-            <!-- BoD.ch: Badge unter Logo -->
-            <div style="display:inline-flex;flex-direction:column;align-items:center;gap:4px;">
-                <a data-version="illustriert" href="https://buchshop.bod.ch/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" style="border:none;box-shadow:none;" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="BoDch.png" alt="ALEXAN Fantasy Kinderbuch bei BoD.ch kaufen"></a>
-                <span style="background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',sans-serif;font-size:0.7rem;font-weight:bold;padding:3px 10px;border-radius:20px;white-space:nowrap;">✅ Direkt vom Verlag</span>
-            </div>
-            <a data-version="illustriert" href="https://www.orellfuessli.ch/shop/home/artikeldetails/A1078112947" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Orellfuessli.png" alt="ALEXAN bei Orell Füssli kaufen"></a>
-            <a data-version="illustriert" href="https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/j-d-silberschweif/alexan-das-geheimnis-von-mystiko/id/9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="ExLibris.png" alt="ALEXAN bei Ex Libris kaufen"></a>
-        </div>
-    </div>
-    </div>
-
-    <div class="flow-section block-col">
-    <h3 class="leseprobe-title">Leseprobe</h3>
-		<div style="text-align: left;">
-
+    <h3>📖 Leseprobe aus <em>ALEXAN – Das Geheimnis von Mystiko</em></h3>
+    <p>Lest gemeinsam die ersten Seiten und begleitet Alexan bei seinen ersten Schritten in Mystiko.</p>
 
 <!-- BoD ShopWidget mit DE-Fix -->
 <div style="display: flex; justify-content: center; margin-top: 20px;">
@@ -824,20 +646,221 @@ function sendPersonalizedMail() {
 </script>
     <!-- Ende BoD ShopWidget -->
 
+    <p class="schnelllinks"><a href="https://www.bod.de/booksample?id=6121988&amp;referrer=shop" target="_blank" rel="noopener noreferrer">BoD-Leseprobe direkt öffnen</a> · <a href="#hoerproben">Hörproben abspielen</a> · <a href="#kaufen">Zu den Ausgaben</a></p>
+
+</section>
+
+<!-- ===== 3. HÖRPROBEN ===== -->
+<section class="flow-section flow-a">
+
+    <h3 id="hoerproben">🎧 Das Fantasy-Abenteuer als Hörbuch und Hörspiel</h3>
+
+    <p>Im <strong>Standard-Hörbuch</strong> hat jede Figur ihre eigene Stimme. Im <strong>Hörspiel</strong> kommen Musik und insgesamt 400 Soundeffekte hinzu. Wenn Alexan einen geheimen Tempel betritt und Mystiko um ihn herum hörbar wird, bietet das Hörspiel pures Gänsehaut-Feeling. Beide MP3-Fassungen dauern <strong>2 Stunden 26 Minuten</strong>.</p>
+
+    <p><strong>Hört Kapitel 2 in beiden Fassungen.</strong></p>
+
+    <label class="audio-label">🎵 Hörprobe Kapitel 2 Standard:</label>
+    <audio controls preload="metadata">
+        <source src="Band1Kapitel2.mp3" type="audio/mpeg">
+        Dein Browser unterstützt das Audio-Element nicht.
+    </audio>
+
+    <label class="video-label">✨ Hörprobe Kapitel 2 Cineastisch:</label>
+    <video class="hoerbuch-video" controls poster="Mystiko-1000.webp" preload="metadata">
+        <source src="Band1Kapitel2cine.mp4" type="video/mp4">
+        Dein Browser unterstützt dieses Videoformat nicht.
+    </video>
+
+    <details class="aufklapp">
+        <summary>Weitere Hörproben: Kapitel 1, Kapitel 6 und ein Ausschnitt</summary>
+    <label class="audio-label">🎵 Kapitel 1 Standard:</label>
+    <audio controls preload="metadata">
+        <source src="Band1Kapitel1.mp3" type="audio/mpeg">
+        Dein Browser unterstützt das Audio-Element nicht.
+    </audio>
+    <label class="video-label">✨ Kapitel 1 Cineastisch:</label>
+<div class="video-simple-center">
+    <iframe 
+        title="Hörprobe Kapitel 1 cineastisch" loading="lazy" 
+        src="https://player.vimeo.com/video/1150878540?h=943df41b03" 
+        width="640" 
+        height="360" 
+        frameborder="0" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+        allowfullscreen>
+    </iframe>
+</div>
+    <label class="video-label">✨ Kapitel 6 Cineastisch:</label>
+    <video class="hoerbuch-video" controls poster="Drache-1000.webp" preload="metadata">
+        <source src="Band1Kapitel6.mp4" type="video/mp4">
+        Dein Browser unterstützt dieses Videoformat nicht.
+    </video>
+    <label class="video-label">✨ Beliebig aus dem Hörspiel Cineastisch:</label>
+    <video class="hoerbuch-video" controls poster="Vulkan-1000.webp" preload="metadata">
+        <source src="Band1Kapitel8.mp4" type="video/mp4">
+        Dein Browser unterstützt dieses Videoformat nicht.
+    </video>
+    </details>
+
+    <p>Für die <strong>Toniebox</strong> könnt ihr die MP3-Kapitel auf einen Kreativ-Tonie laden. Auf einen Kreativ-Tonie passen bis zu 90 Minuten eigener Audiodateien. Für das ganze Abenteuer könnt ihr die Kapitel auf zwei Figuren verteilen oder später die bereits gehörten Kapitel austauschen. <a href="hoerbuch-kinder-fantasy-abenteuer-zelda.html">Zur Entstehung des Hörspiels</a></p>
+
+</section>
+
+<!-- ===== 4. KAUFEN: AUSGABEN, GESCHENK, KAUFKARTEN, SHOPS ===== -->
+<section class="flow-section flow-b">
+
+<h3 id="kaufen">🛒 Jetzt nach Mystiko aufbrechen: Alle Ausgaben im Überblick</h3>
+
+<div class="blog-table-wrap">
+    <table class="blog-table">
+        <thead>
+            <tr><th>Ausgabe</th><th>ISBN</th><th>Umfang oder Laufzeit</th><th>Preis</th></tr>
+        </thead>
+        <tbody>
+            <tr><td><a data-version="illustriert" href="https://buchshop.bod.de/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" rel="noopener noreferrer">Illustriertes Premium-Taschenbuch bei BoD</a>, mit Karte und 23 farbigen Bildern</td><td>9783819261473</td><td>94 Seiten</td><td>14,99 € bei BoD Deutschland</td></tr>
+            <tr><td><a data-version="hardcover" href="https://www.amazon.de/dp/B0G38YT9WK" target="_blank" rel="noopener noreferrer">Premium-Hardcover</a> mit 23 farbigen Bildern</td><td>9798275235081</td><td>91 Seiten</td><td>24,98 € bei Amazon</td></tr>
+            <tr><td><a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer">Spar-Taschenbuch</a> mit Geschichte und Karte, ohne zusätzliche Illustrationen</td><td>9798275469851</td><td>76 Seiten</td><td>11,99 € bei Amazon</td></tr>
+            <tr><td>Illustriertes E-Book, EPUB/PDF im Direktshop oder <a data-version="ebook" href="https://www.amazon.de/dp/B0F3D1L97K" target="_blank" rel="noopener noreferrer">Kindle bei Amazon</a></td><td>—</td><td>—</td><td>5,90 € im Direktshop, 7,99 € bei Amazon</td></tr>
+            <tr><td>Standard-Hörbuch als MP3</td><td>—</td><td>2 Std. 26 Min.</td><td>9,90 €</td></tr>
+            <tr><td>Hörspiel mit Musik und Geräuschen als MP3</td><td>—</td><td>2 Std. 26 Min.</td><td>derzeit kostenlos</td></tr>
+            <tr><td>Personalisiertes Buch mit dem Namen deines Kindes</td><td>—</td><td>—</td><td>29,00 € auf Anfrage</td></tr>
+        </tbody>
+    </table>
 </div>
 
-<div style="text-align: center; margin-top: 24px;">
-    <p class="quiz-text">📱 <strong>Folge mir auf<br>Social Media</strong></p>
-    <div class="social-links" data-social></div>
+<p id="geschenk">🎁 Um noch mehr <strong>Familien</strong> zu erreichen, habe ich mich entschieden, das <strong>Premium-Hörspiel</strong> für eine begrenzte Zeit <strong>kostenlos</strong> anzubieten, um den kleinen Abenteurern eine <strong>unvergessliche Reise durch Mystiko zu schenken.</strong></p>
+
+<div class="kauf-optionen" style="margin-top: 40px;">
+    <div class="preis-card" style="border: 2px solid var(--accent-gold); background: rgba(212, 175, 55, 0.1); position: relative;">
+        <span style="position:absolute;top:-25px;left:50%;transform:translateX(-50%);background:var(--accent-gold);color:var(--primary-dark);font-family:'Montserrat',sans-serif;font-size:1.13rem;font-weight:bold;padding:4px 18px;border-radius:20px;white-space:nowrap;">Beliebt bei Kindern</span>
+        <h4>Hörspiel Cineastisch</h4>
+        <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎬 Gesamtlänge: 2 Std. 26 Min. · Kino für die Ohren</p>
+		<span class="betrag" style="text-decoration: line-through; opacity: 0.6; display: block; margin: 0; line-height: 1.2; font-size: 1.2em;">14.90 Euro</span>
+		<span class="betrag" style="display: block; margin-top: -4px;">kostenlos</span>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">Jetzt downloaden</a>
+    </div>
+    <div class="preis-card">
+        <h4>Hörbuch Standard</h4>
+        <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎧 Gesamtlänge: 2 Std. 26 Min.</p>
+        <span class="betrag">9.90 Euro</span>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c061b04e-a95b-432d-bc94-7341d74de0b7?embed=1" data-buch="alexan" class="lemonsqueezy-button">Jetzt Kaufen</a>
+    </div>
+    <div class="preis-card">
+        <h4>E-Book (EPUB/PDF)</h4>
+        <span class="betrag">5.90 Euro</span>
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/46f6134b-abba-4e54-986d-0175b3228da9?embed=1" data-buch="alexan" class="lemonsqueezy-button">Jetzt Kaufen</a>
+    </div>
+    <div class="preis-card">
+        <h4>Personalisierte Version</h4>
+        <p style="font-size: 0.85em; margin: 5px 0; color: #555;">🎁 Handgefertigtes Unikat mit dem Namen deines Kindes</p>
+        <span class="betrag">29.00 Euro</span>
+        <a href="javascript:void(0);" onclick="sendPersonalizedMail();" class="custom-mail-button">Jetzt Anfragen</a>
+    </div>
 </div>
 
+<script>
+function sendPersonalizedMail() {
+    var recipient = "kontakt@silberschweif.ch";
+    var subject = "Interesse an personalisierter Version Alexan - Das Geheimnis von Mystiko: Die Legende der Drei Artefakte";
+    var body = "Hallo,\n\n" +
+               "Ich habe Interesse die personalisierte Version für mein Kind zu bestellen. " +
+               "Bitte nimm doch mit mir Kontakt auf oder schreibe mir zurück.\n\n" +
+               "Meine Details:\n" +
+               "Name:\n" +
+               "Adresse:\n" +
+               "Name des Helden:\n" +
+               "Name der Prinzessin:\n\n" +
+               "Ich freue mich von dir zu hören. Vielen Dank für deine Rückmeldung.\n\n" +
+               "Beste Grüsse\n" +
+               "Name";
+    
+    var mailtoUrl = "mailto:" + recipient + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    
+    var iframe = document.createElement("iframe");
+    iframe.style.display = "none";
+    iframe.src = mailtoUrl;
+    document.body.appendChild(iframe);
+    
+    setTimeout(function() {
+        document.body.removeChild(iframe);
+    }, 500);
+}
+</script>
+		
+<p style="text-align: center; font-size: 1rem; color: #666; margin-top: 15px;">
+    🔒 Sichere Zahlungsabwicklung über Lemon Squeezy – unkompliziert per Kreditkarte oder PayPal.<br>
+    <em>Payments are processed by Lemon Squeezy, an authorized reseller.</em>
+</p>		
+		
+        <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
+
+<div class="shop-section">
+    <strong>Werde zum Wegbegleiter der ALEXAN-Saga!</strong> „Mystiko" ist für mich mehr als nur eine Geschichte. Es ist ein Herzensprojekt. Wenn du meine Arbeit als freier Autor unmittelbar unterstützen und den Ausbau der epischen ALEXAN-Saga fördern möchtest, ist die Bestellung direkt bei <strong>BoD (Books on Demand)</strong> der wertvollste Weg. Dort erhältst du die <strong>Premium-Taschenbuch-Edition:</strong> Ein hochwertiges Sammlerstück mit allen <strong>23 prachtvollen, halbseitigen Illustrationen</strong>, die Mystiko zum Leben erwecken. Da BoD mein direkter Partner und Verlag ist, fließt deine Unterstützung ohne Umwege in die Entstehung der nächsten Abenteuer.
 </div>
+
+<div class="kauf-extern kauf-extern-3">
+    <div class="kauf-extern-item">
+        <p>📘 <strong>Illustriertes Taschenbuch</strong> direkt vom Verlag, <strong>BoD Deutschland</strong></p>
+        <a data-version="illustriert" href="https://buchshop.bod.de/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="BoDde.png" alt="ALEXAN Fantasy Kinderbuch bei BoD.de kaufen"></a>
+    </div>
+    <div class="kauf-extern-item">
+        <p>📘 <strong>Illustriertes Taschenbuch</strong> direkt vom Verlag, <strong>BoD Schweiz</strong></p>
+        <a data-version="illustriert" href="https://buchshop.bod.ch/alexan-das-geheimnis-von-mystiko-j-d-silberschweif-9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="BoDch.png" alt="ALEXAN Fantasy Kinderbuch bei BoD.ch kaufen"></a>
+    </div>
+    <div class="kauf-extern-item">
+        <p>📦 <a data-version="hardcover" href="https://www.amazon.de/dp/B0G38YT9WK" target="_blank" rel="noopener noreferrer">Hardcover</a>, <a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer">Spar-Taschenbuch</a> und <a data-version="ebook" href="https://www.amazon.de/dp/B0F3D1L97K" target="_blank" rel="noopener noreferrer">Kindle</a> bei <strong>Amazon</strong></p>
+        <a data-version="taschenbuch" href="https://www.amazon.de/dp/B0G39ZDDVQ" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Amazon.png" alt="ALEXAN Fantasy Kinderbuch wie Zelda bei Amazon kaufen"></a>
+    </div>
+    <div class="kauf-extern-item">
+        <p>📚 <strong>Illustriertes Taschenbuch</strong> bei <strong>Thalia</strong></p>
+        <a data-version="illustriert" href="https://www.thalia.de/shop/home/artikeldetails/A1078112947" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Thalia.png" alt="ALEXAN bei Thalia kaufen"></a>
+    </div>
+    <div class="kauf-extern-item">
+        <p>📚 <strong>Illustriertes Taschenbuch</strong> bei <strong>Orell Füssli</strong></p>
+        <a data-version="illustriert" href="https://www.orellfuessli.ch/shop/home/artikeldetails/A1078112947" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="Orellfuessli.png" alt="ALEXAN bei Orell Füssli kaufen"></a>
+    </div>
+    <div class="kauf-extern-item">
+        <p>📚 <strong>Illustriertes Taschenbuch</strong> bei <strong>Ex Libris</strong></p>
+        <a data-version="illustriert" href="https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/j-d-silberschweif/alexan-das-geheimnis-von-mystiko/id/9783819261473" target="_blank" rel="noopener noreferrer"><img width="160" height="80" loading="lazy" src="ExLibris.png" alt="ALEXAN bei Ex Libris kaufen"></a>
+    </div>
 </div>
+
+</section>
 
 <section class="flow-section flow-b">
 
-<!-- ===== 6. BILDERGALERIE ===== -->
-<div class="product-carousel">
+<!-- ===== STIMMEN ZUM BUCH (Slider) ===== -->
+<h3 id="stimmen">🌟 Stimmen zum Buch und Hörbuch</h3>
+
+<div class="stimmen-slider">
+  <div class="stimmen-viewport">
+    <div class="stimmen-track">
+      <div class="stimmen-card">
+<p>„Dieses <strong>Kinderbuch ist ein gelungenes Fantasy Abenteuer</strong> für die Zielgruppe von 10 bis 14 Jahren. Es bietet eine spannende Handlung, Action, sympathische Charaktere und wichtige Botschaften über <strong>Freundschaften, Mut und Vergebung</strong>. Die Welt von Mystiko ist lebendig und einladend, und die <strong>visuellen Elemente</strong> (Karte und Bilder) erhöhen den Reiz erheblich."<br>
+<em>— Lektoratsbewertung, Kinder- und Jugendliteratur</em></p>
+      </div>
+      <div class="stimmen-card">
+<p>„ALEXAN – Das Geheimnis von Mystiko" bietet eine seltene Tiefe für junge Leser, die Action und Abenteuer lieben. Die Geschichte lehrt, dass <strong>wahrer Mut in der Selbstakzeptanz</strong> liegt und der ultimative Sieg in der <strong>Vergebung des Gegners</strong>. Sie vermittelt essentielle Lektionen über bedingungslose Loyalität und die Stärke, sich zuerst selbst zu vergeben – starke, <strong>inspirierende Botschaften</strong> für ein Fantasy Kinderbuch, die bleiben."<br>
+<em>— Lektoratsbewertung, Kinder- und Jugendliteratur</em></p>
+      </div>
+      <div class="stimmen-card">
+<p>„Sie haben nicht nur ein Kinderbuch geschrieben, sondern ein <strong>medienübergreifendes, immersives Erlebnis</strong> geschaffen, das das Ziel "Film fürs Ohr" übertrifft und Gänsehaut erzeugt. Die Dramaturgie ist filmisch, das Sound-Design ist immersiv. <strong>Es ist ein fesselndes, professionelles und atemberaubendes Hörerlebnis.</strong>"<br>
+<em>— Fachlektorat, Hörbuchproduktion</em></p>
+      </div>
+    </div>
+  </div>
+  <button class="stimmen-prev" type="button" aria-label="Vorherige Stimme">&#10094;</button>
+  <button class="stimmen-next" type="button" aria-label="Nächste Stimme">&#10095;</button>
+  <div class="stimmen-dots"></div>
+</div>
+
+</section>
+
+<!-- ===== 6. BUCHILLUSTRATIONEN ===== -->
+<section class="flow-section flow-b">
+
+<div class="product-carousel" id="buchillustrationen">
     <div class="carousel-slides">
 		<img width="1000" height="1415" loading="lazy" src="CoverAlexanneu-1000.webp" class="slide active" alt="Buchcover ALEXAN - Das Geheimnis von Mystiko. Ein Kinderbuch wie Zelda sowie Hörbuch über Freundschaft, Mut, Mitgefühl, Akzeptanz und Vergebung.">
 		<img width="1000" height="1000" loading="lazy" src="Sterne-1000.webp" class="slide" alt="Die Aussicht von Eldor dem höchsten Punkt von Mystiko">
@@ -856,12 +879,42 @@ function sendPersonalizedMail() {
 
 </section>
 
-<!-- ===== HINTER DEN KULISSEN + QUIZ/YOUTUBE (2 Spalten) ===== -->
+
+<!-- ===== 7. HÄUFIGE FRAGEN (aufklappbar, Inhalte für Google im Quelltext) ===== -->
+<section class="flow-section flow-b" id="faq">
+
+    <h3>❓ Häufige Fragen zu <em>ALEXAN – Das Geheimnis von Mystiko</em></h3>
+    <div class="faq-liste">
+    <details class="aufklapp">
+        <summary><h4>In welcher Reihenfolge liest man ALEXAN?</h4></summary>
+        <p><em>ALEXAN – Das Geheimnis von Mystiko: Die Legende der Drei Artefakte</em> von J. D. Silberschweif ist der Einstieg in die Reihe. Die Handlung der Bände 2 bis 4 knüpft daran an. Die Ideen und der Handlungsverlauf für diese Bände stehen bereits, die Geschichten sind in Arbeit.</p>
+    </details>
+    <details class="aufklapp">
+        <summary><h4>Für welches Alter eignet sich das Fantasy-Kinderbuch?</h4></summary>
+        <p><em>ALEXAN – Das Geheimnis von Mystiko</em> von J. D. Silberschweif eignet sich zum Selberlesen für Kinder von 10 bis 14 Jahren und als Vorlesebuch schon ab 8 Jahren. Kurze Kapitel und Druckausgaben mit weniger als 100 Seiten machen den Einstieg auch für Kinder überschaubar, die selten lesen. Das zugehörige Antolin-Quiz ist ab Klasse 5 gelistet.</p>
+    </details>
+    <details class="aufklapp">
+        <summary><h4>Ist ALEXAN ein Buch wie Zelda?</h4></summary>
+        <p><em>ALEXAN – Das Geheimnis von Mystiko</em> von J. D. Silberschweif greift auf, was viele Zelda-Fans an Abenteuern mögen. Alexan erkundet eine Fantasy-Welt, löst Rätsel in geheimen Tempeln und öffnet mit magischen Artefakten neue Wege. Das Abenteuer spielt in der eigenständigen Welt Mystiko.</p>
+    </details>
+    <details class="aufklapp">
+        <summary><h4>In welchen Formaten gibt es ALEXAN und wo finde ich es?</h4></summary>
+        <p><em>ALEXAN – Das Geheimnis von Mystiko</em> von J. D. Silberschweif gibt es als illustriertes Taschenbuch bei BoD und im Buchhandel sowie als Hardcover und Spar-Taschenbuch bei Amazon. Im Direktshop sind das E-Book als EPUB/PDF, das Standard-Hörbuch und das Hörspiel mit Musik und unzähligen Geräuschen erhältlich.</p>
+    </details>
+    <details class="aufklapp">
+        <summary><h4>Kann mein Kind ALEXAN auf der Toniebox hören?</h4></summary>
+        <p><em>ALEXAN – Das Geheimnis von Mystiko</em> von J. D. Silberschweif lässt sich kapitelweise als MP3 auf einen Kreativ-Tonie laden. Das ganze Abenteuer dauert 2 Stunden 26 Minuten. Wer immer alle Kapitel griffbereit haben möchte, kann sie auf zwei Kreativ-Tonies verteilen. Das ist auch für lange Autofahrten praktisch.</p>
+    </details>
+    </div>
+
+</section>
+
+<!-- ===== QUIZ + HINTER DEN KULISSEN (2 Spalten) ===== -->
 <div class="block-2col">
 
 <div class="flow-section block-col">
     <div id="quiz" class="no-bg" style="text-align: center; margin-top: 0;">
-        <p class="quiz-text">🏆 <strong>Vertiefe dein Lese-Erlebnis! Teste hier spielerisch dein Wissen zu Alexans Abenteuer in Mystiko.</strong>🎯</p>
+        <p class="quiz-text">🏆 <strong>Hast du alles verstanden? Mit dem Mystiko-Quiz prüfst du nach dem Lesen dein Wissen zu Alexans Abenteuer und bereitest dich auf das Antolin- und Lepion-Quiz vor.</strong> 🎯</p>
         <a href="Quiz_Alexan1.html" class="quiz-button-alexan">Zum Quiz (Klasse 5+)</a>
     </div>
 </div>
@@ -881,6 +934,30 @@ function sendPersonalizedMail() {
 </div>
 
 </main>
+
+<!-- ===== SCHWEBENDER KAUF-KNOPF ===== -->
+<a href="#kaufen" id="kauf-schwebend" class="kauf-schwebend" aria-label="Zu den Kaufmöglichkeiten: Buch und Hörbuch">🛒 Jetzt kaufen</a>
+<script>
+(function () {
+  var knopf = document.getElementById('kauf-schwebend');
+  var kaufen = document.getElementById('kaufen');
+  var einstieg = document.querySelector('.kauf-knopf-zeile');
+  if (!knopf || !kaufen || !('IntersectionObserver' in window)) return;
+  var kaufSichtbar = false, einstiegSichtbar = true;
+  var kaufBereich = kaufen.closest('section') || kaufen;
+  function aktualisiere() {
+    var banner = document.getElementById('consent-banner');
+    var bannerHoehe = (banner && banner.style.display !== 'none') ? banner.offsetHeight : 0;
+    knopf.style.bottom = (bannerHoehe + 18) + 'px';
+    knopf.classList.toggle('sichtbar', !kaufSichtbar && !einstiegSichtbar);
+  }
+  new IntersectionObserver(function (e) { kaufSichtbar = e[0].isIntersecting; aktualisiere(); }).observe(kaufBereich);
+  if (einstieg) new IntersectionObserver(function (e) { einstiegSichtbar = e[0].isIntersecting || e[0].boundingClientRect.top > 0; aktualisiere(); }).observe(einstieg);
+  else einstiegSichtbar = false;
+  window.addEventListener('resize', aktualisiere);
+  document.addEventListener('click', function () { setTimeout(aktualisiere, 50); });
+})();
+</script>
 
 <div style="text-align: center; margin: 14px 0 30px 0;">
     <a href="index.html" class="back-link">Zurück zur Startseite</a>
