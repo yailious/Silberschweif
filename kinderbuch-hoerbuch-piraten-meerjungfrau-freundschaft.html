@@ -455,6 +455,11 @@ window.addEventListener('load', function() {
     <h1>Kinder-/Märchenbuch Piraten und Meerjungfrau<br>und Abenteuer am Meer für Kinder ab 6 Jahren</h1>
     <h2 class="fantasy-title">Ayanas Abenteuer: Der Schatz der Freundschaft</h2>
 
+    <div class="kauf-knopf-zeile start-knoepfe">
+        <a href="#kaufen" class="kauf-knopf">🛒 Buch &amp; Hörbuch kaufen</a>
+        <a href="kinderbuch-hoerbuch-maerchen-abenteuer-einhorn.html#geschenk" class="kauf-knopf kauf-knopf--zweit">🎧 Hörspiel zu Band 1 gratis</a>
+    </div>
+
     <h3>🌊 Piraten, eine weise Meerjungfrau und ein magisches Unterwasser-Abenteuer voller Mut, Humor und Herzenswärme!</h3>
 
     <p>Piraten entführen Prinzessin Ayanas Eltern und stehlen den Schatz der Freundschaft. Als Ayana auf hoher See über Bord geht, findet sie unter den Wellen Hilfe bei einer weisen Meerjungfrau und einer Krabbe, die selbst in brenzligen Momenten einen frechen Spruch auf Lager hat. Doch wie soll Ayana ihre Eltern befreien, wenn die Piraten längst auf und davon sind?</p>
@@ -462,8 +467,6 @@ window.addEventListener('load', function() {
     <p><strong>Band 2 der Reihe <em>Ayanas Abenteuer</em> von J. D. Silberschweif · Zum Vorlesen ab 4 und Selberlesen ab 6 bis 7 Jahren</strong></p>
 
     <p>Ein farbig illustriertes Vorlesebuch mit Piraten und einer Meerjungfrau.</p>
-
-    <p class="kauf-knopf-zeile"><a href="#kaufen" class="kauf-knopf">🛒 Buch &amp; Hörbuch kaufen</a></p>
 
     <p class="schnelllinks"><a href="#leseprobe">Leseprobe öffnen</a> · <a href="#hoerproben">Hörprobe abspielen</a> · <a href="#kaufen">Zu den Ausgaben</a></p>
 
@@ -787,8 +790,10 @@ function sendPersonalizedMail() {
     // Position direkt messen: klappt auch bei schnellem Wischen und Sprüngen über die Navigation
     var b = kaufBereich.getBoundingClientRect();
     var kaufSichtbar = b.top < window.innerHeight && b.bottom > 0;
-    var einstiegVorbei = !einstieg || einstieg.getBoundingClientRect().bottom <= 0;
-    knopf.classList.toggle('sichtbar', einstiegVorbei && !kaufSichtbar);
+    // Schon ab dem ersten Bildschirm zeigen, ausser die Knöpfe oben sind gerade selbst zu sehen
+    var e = einstieg ? einstieg.getBoundingClientRect() : null;
+    var einstiegSichtbar = !!e && e.top < window.innerHeight - 60 && e.bottom > 0;
+    knopf.classList.toggle('sichtbar', !einstiegSichtbar && !kaufSichtbar);
   }
   var geplant = false;
   window.addEventListener('scroll', function () {

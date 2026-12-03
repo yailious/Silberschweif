@@ -505,7 +505,7 @@ window.addEventListener('load', function() {
 ">
     <a href="#leseprobe" class="quick-link">📖 Leseprobe</a>
     <a href="#hoerproben" class="quick-link">🎵 Hörprobe</a>
-    <a href="#geschenk" class="quick-link">🎁 Geschenk</a>
+    <a href="#geschenk" class="quick-link">🎁 Download</a>
     <a href="#kaufen" class="quick-link">🛒 Kaufen</a>
     <a href="#quiz" class="quick-link">🏆 Quiz</a>
     <a href="#faq" class="quick-link">❓ Fragen</a>
@@ -523,13 +523,18 @@ window.addEventListener('load', function() {
     <h1>Magisches Fantasy-Abenteuer-Buch für<br>Kinder und Jugendliche im Zelda-Stil</h1>
     <h2 class="fantasy-title">ALEXAN – Das Geheimnis von Mystiko:<br>Die Legende der drei Artefakte</h2>
 
+    <!-- Direkt-Download und Kaufen gleich beim Einstieg (z. B. für Besucher aus Instagram) -->
+    <div class="kauf-knopf-zeile start-knoepfe">
+        <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis start-gratis">🎧 Hörspiel gratis downloaden</a>
+        <a href="#kaufen" class="kauf-knopf kauf-knopf--zweit">🛒 Buch &amp; Hörbuch kaufen</a>
+    </div>
+    <p class="start-hinweis">🎁 Cineastisches Hörspiel als MP3, 2 Std. 26 Min., für begrenzte Zeit kostenlos</p>
+
     <h3>⚔️ Alexan erwacht in einer dunklen Höhle. Er weiß nicht einmal mehr, wie er heißt.</h3>
 
     <p>Draußen erlöschen die Lichter von Mystikos Hauptstadt Celestira, und während sich die Schatten ausbreiten, könnten drei magische Artefakte der Schlüssel zu seiner Vergangenheit sein.</p>
 
     <p><strong>Ein illustriertes Fantasy-Abenteuer ab 10 Jahren mit geheimen Tempeln, kniffligen Rätseln und magischen Prüfungen.</strong> Band 1 von J. D. Silberschweif.</p>
-
-    <p class="kauf-knopf-zeile"><a href="#kaufen" class="kauf-knopf">🛒 Buch &amp; Hörbuch kaufen</a></p>
 
     <p class="schnelllinks"><a href="#leseprobe">Leseprobe öffnen</a> · <a href="#hoerproben">Hörproben abspielen</a> · <a href="#kaufen">Buch bestellen</a></p>
 
@@ -936,7 +941,10 @@ function sendPersonalizedMail() {
 </main>
 
 <!-- ===== SCHWEBENDER KAUF-KNOPF ===== -->
-<a href="#kaufen" id="kauf-schwebend" class="kauf-schwebend" aria-label="Zu den Kaufmöglichkeiten: Buch und Hörbuch">🛒 Jetzt kaufen</a>
+<div id="kauf-schwebend" class="kauf-schwebend kauf-schwebend--duo">
+    <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">🎧 Gratis-Hörspiel</a>
+    <a href="#kaufen" class="schwebend-kauf" aria-label="Zu den Kaufmöglichkeiten: Buch und Hörbuch">🛒 Kaufen</a>
+</div>
 <script>
 (function () {
   var knopf = document.getElementById('kauf-schwebend');
@@ -951,8 +959,10 @@ function sendPersonalizedMail() {
     // Position direkt messen: klappt auch bei schnellem Wischen und Sprüngen über die Navigation
     var b = kaufBereich.getBoundingClientRect();
     var kaufSichtbar = b.top < window.innerHeight && b.bottom > 0;
-    var einstiegVorbei = !einstieg || einstieg.getBoundingClientRect().bottom <= 0;
-    knopf.classList.toggle('sichtbar', einstiegVorbei && !kaufSichtbar);
+    // Schon ab dem ersten Bildschirm zeigen, ausser die Knöpfe oben sind gerade selbst zu sehen
+    var e = einstieg ? einstieg.getBoundingClientRect() : null;
+    var einstiegSichtbar = !!e && e.top < window.innerHeight - 60 && e.bottom > 0;
+    knopf.classList.toggle('sichtbar', !einstiegSichtbar && !kaufSichtbar);
   }
   var geplant = false;
   window.addEventListener('scroll', function () {
