@@ -942,18 +942,26 @@ function sendPersonalizedMail() {
   var knopf = document.getElementById('kauf-schwebend');
   var kaufen = document.getElementById('kaufen');
   var einstieg = document.querySelector('.kauf-knopf-zeile');
-  if (!knopf || !kaufen || !('IntersectionObserver' in window)) return;
-  var kaufSichtbar = false, einstiegSichtbar = true;
+  if (!knopf || !kaufen) return;
   var kaufBereich = kaufen.closest('section') || kaufen;
   function aktualisiere() {
     var banner = document.getElementById('consent-banner');
     var bannerHoehe = (banner && banner.style.display !== 'none') ? banner.offsetHeight : 0;
     knopf.style.bottom = (bannerHoehe + 18) + 'px';
-    knopf.classList.toggle('sichtbar', !kaufSichtbar && !einstiegSichtbar);
+    // Position direkt messen: klappt auch bei schnellem Wischen und Sprüngen über die Navigation
+    var b = kaufBereich.getBoundingClientRect();
+    var kaufSichtbar = b.top < window.innerHeight && b.bottom > 0;
+    var einstiegVorbei = !einstieg || einstieg.getBoundingClientRect().bottom <= 0;
+    knopf.classList.toggle('sichtbar', einstiegVorbei && !kaufSichtbar);
   }
-  new IntersectionObserver(function (e) { kaufSichtbar = e[0].isIntersecting; aktualisiere(); }).observe(kaufBereich);
-  if (einstieg) new IntersectionObserver(function (e) { einstiegSichtbar = e[0].isIntersecting || e[0].boundingClientRect.top > 0; aktualisiere(); }).observe(einstieg);
-  else einstiegSichtbar = false;
+  var geplant = false;
+  window.addEventListener('scroll', function () {
+    if (geplant) return;
+    geplant = true;
+    requestAnimationFrame(function () { geplant = false; aktualisiere(); });
+  }, { passive: true });
+  window.addEventListener('load', aktualisiere);
+  aktualisiere();
   window.addEventListener('resize', aktualisiere);
   document.addEventListener('click', function () { setTimeout(aktualisiere, 50); });
 })();
