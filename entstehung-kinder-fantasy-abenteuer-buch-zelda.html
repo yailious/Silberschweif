@@ -38,6 +38,11 @@
 <!-- Cookie Consent (DSGVO-konform, 2-Layer) -->
 <script>
 function loadGTM() {
+  // GTM nur auf der echten Domain laden (nicht bei localhost, 127.0.0.1, file://)
+  if (location.hostname !== 'silberschweif.ch' && location.hostname !== 'www.silberschweif.ch') {
+    console.log('GTM deaktiviert (Testumgebung)');
+    return;
+  }
   if (document.getElementById('gtm-script')) return;
   var s = document.createElement('script');
   s.id = 'gtm-script';
