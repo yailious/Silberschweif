@@ -3119,8 +3119,12 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 
 /* Kaufbereich: Shop-Logos wieder klar als Links erkennbar (wie früher) */
 .kauf-extern-item a{display:inline-block;border-radius:12px;}
-.kauf-extern-item a img{height:70px;width:auto;border:3px solid #E8890C;border-radius:12px;box-shadow:0 0 8px #E8890C,0 0 16px rgba(255,107,0,.4);transition:transform .3s ease,box-shadow .3s ease;}
-.kauf-extern-item a:hover img,.kauf-extern-item a:focus-visible img{transform:scale(1.06);box-shadow:0 0 12px #E8890C,0 0 24px rgba(255,107,0,.6),0 0 36px rgba(255,69,0,.3);}
+/* Standard (Amazon, Thalia, Spotify ...): heller Goldschein, beim Hover orange */
+.kauf-extern-item a img{height:70px;width:auto;border-radius:12px;filter:drop-shadow(0 0 10px rgba(212,175,55,.7));transition:all .3s ease;}
+.kauf-extern-item a:hover img,.kauf-extern-item a:focus-visible img{transform:scale(1.05);filter:drop-shadow(0 0 10px rgba(255,140,0,.9));}
+/* Nur BoD: kräftiger oranger Rahmen */
+.kauf-extern-item a[href*="buchshop.bod."] img{border:3px solid #E8890C;box-shadow:0 0 8px #E8890C,0 0 16px rgba(255,107,0,.4);}
+.kauf-extern-item a[href*="buchshop.bod."]:hover img,.kauf-extern-item a[href*="buchshop.bod."]:focus-visible img{box-shadow:0 0 12px #E8890C,0 0 24px rgba(255,107,0,.6),0 0 36px rgba(255,69,0,.3);}
 @media (prefers-reduced-motion:reduce){.kauf-extern-item a img{transition:none;}.kauf-extern-item a:hover img{transform:none;}}
 /* Ausgaben-Tabelle: Shop-Links */
 .blog-table td a{color:var(--link-color);text-decoration:underline;text-underline-offset:3px;}
