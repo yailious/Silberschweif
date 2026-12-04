@@ -3,39 +3,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Weiterleitung zu Amazon | J. D. Silberschweif</title>
+<title>Bewerte Ayanas Abenteuer: Der Schatz der Freundschaft | J. D. Silberschweif</title>
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="refresh" content="0; url=https://www.amazon.de/review/create-review/?ie=UTF8&amp;channel=glance-detail&amp;asin=B0GNZFHKQH">
+<link rel="preload" href="/fonts/8vIJ7ww63mVu7gt79mT7.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261203b">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Cookie Consent (DSGVO-konform, 2-Layer) -->
 <script>
-/* Weiterleitung zur Amazon-Bewertung (ayana2).
-   Das Ereignis geht nur in den dataLayer, wenn GTM schon geladen ist.
-   Die Weiterleitung wartet nie darauf. */
-(function () {
-  try {
-    if (window.dataLayer && window.google_tag_manager) {
-      window.dataLayer.push({ event: 'bewertung_klick', buch: 'ayana2' });
-    }
-  } catch (e) { /* nie blockieren */ }
-  /* Zusaetzlich zaehlt GoatCounter den Aufruf (ohne Cookies, ohne Einwilligung).
-     sendBeacon laeuft auch nach dem Seitenwechsel weiter und blockiert nicht.
-     Nur auf der echten Domain, damit lokale Tests nicht mitzaehlen. */
-  try {
-    var h = location.hostname;
-    if ((h === "silberschweif.ch" || h === "www.silberschweif.ch") && navigator.sendBeacon) {
-      navigator.sendBeacon("https://silberschweif.goatcounter.com/count?p=" + encodeURIComponent("/bewertung-ayana2") +
-        "&t=" + encodeURIComponent("Amazon-Bewertung ayana2") + "&r=" + encodeURIComponent(document.referrer) +
-        "&s=" + [screen.width, screen.height, window.devicePixelRatio || 1].join(",") + "&b=0&rnd=" + Math.random().toString(36).slice(2, 7));
-    }
-  } catch (e) { /* nie blockieren */ }
-  location.replace('https://www.amazon.de/review/create-review/?ie=UTF8&channel=glance-detail&asin=B0GNZFHKQH');
-})();
+function loadGTM() {
+  // GTM nur auf der echten Domain laden (nicht bei localhost, 127.0.0.1, file://)
+  if (location.hostname !== 'silberschweif.ch' && location.hostname !== 'www.silberschweif.ch') {
+    console.log('GTM deaktiviert (Testumgebung)');
+    return;
+  }
+  if (document.getElementById('gtm-script')) return;
+  var s = document.createElement('script');
+  s.id = 'gtm-script';
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P3X2MJ86';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+}
+function setCookieConsent(status) {
+  var d = new Date();
+  d.setFullYear(d.getFullYear() + 1);
+  document.cookie = 'cookie_consent=' + status + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+}
+function getCookieConsent() {
+  var match = document.cookie.match(/cookie_consent=([^;]+)/);
+  return match ? match[1] : null;
+}
+function acceptAll() {
+  setCookieConsent('allow');
+  loadGTM();
+  closeBanner();
+  closeModal();
+}
+function denyAll() {
+  setCookieConsent('deny');
+  closeBanner();
+  closeModal();
+}
+function saveSelection() {
+  var cb = document.getElementById('cb-marketing');
+  if (cb && cb.checked) {
+    acceptAll();
+  } else {
+    denyAll();
+  }
+}
+function openSettings() {
+  document.getElementById('consent-settings-modal').style.display = 'flex';
+}
+function closeModal() {
+  var m = document.getElementById('consent-settings-modal');
+  if (m) m.style.display = 'none';
+}
+function closeBanner() {
+  var b = document.getElementById('consent-banner');
+  if (b) b.style.display = 'none';
+}
+window.addEventListener('load', function() {
+  var status = getCookieConsent();
+  if (status === 'allow') { loadGTM(); return; }
+  if (status === 'deny') return;
+  document.getElementById('consent-banner').style.display = 'block';
+});
 </script>
+
 <style>
-body { font-family: Arial, sans-serif; text-align: center; padding: 60px 20px; color: #1a1a2e; background: #fdf8ec; }
-a { color: #8a6d1c; font-weight: bold; }
+.bewertung { max-width: 520px; margin: 0 auto; padding: 30px 20px 10px; text-align: center; }
+.bewertung-cover { display: block; width: 180px; max-width: 50%; height: auto; margin: 0 auto 22px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.bewertung h1 { font-family: 'Montserrat', serif !important; color: var(--primary-dark) !important; font-size: 1.6rem; line-height: 1.3; margin: 0 0 14px; border-bottom: none !important; padding-bottom: 0 !important; text-align: center; }
+.bewertung-sterne { font-size: 1.8rem; letter-spacing: 4px; color: var(--accent-gold); margin: 0 0 10px; }
+.bewertung-text { font-size: 1.1rem; line-height: 1.6; margin: 0 0 26px; }
+a.bewertung-knopf { display: block; width: 100%; box-sizing: border-box; padding: 18px 20px; font-family: 'Montserrat', sans-serif; font-size: 1.25rem; font-weight: 700; text-align: center; text-decoration: none; color: var(--primary-dark); background: var(--accent-gold); border-radius: 14px; box-shadow: 0 6px 18px rgba(212, 175, 55, .5); transition: transform .2s ease, box-shadow .2s ease; }
+a.bewertung-knopf:hover { color: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(212, 175, 55, .65); }
+a.bewertung-knopf:focus-visible { outline: 3px solid var(--primary-dark); outline-offset: 3px; }
+.bewertung-bonus { margin: 26px 0 0; font-size: 0.95rem; }
+@media (prefers-reduced-motion: reduce) { a.bewertung-knopf { transition: none; } }
 </style>
 </head>
 <body>
-<p>Du wirst zu Amazon weitergeleitet. Falls nicht, <a href="https://www.amazon.de/review/create-review/?ie=UTF8&amp;channel=glance-detail&amp;asin=B0GNZFHKQH">hier antippen</a>.</p>
+<a href="#main" class="skip-link">Zum Inhalt springen</a>
+<!-- Cookie Banner (Layer 1) -->
+<div id="consent-banner" class="cb-bar" style="display:none;">
+  <div class="cb-bar-inner">
+    <span class="cb-msg">🍪 Diese Website verwendet Cookies, um dein Einkaufserlebnis zu verbessern.</span>
+    <div class="cb-actions">
+      <button class="cb-btn-ok" onclick="acceptAll()">Okey</button>
+      <button class="cb-btn-settings" onclick="openSettings()">Einstellungen</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie Einstellungen (Layer 2) -->
+<div id="consent-settings-modal" class="cb-modal-overlay" style="display:none;">
+  <div class="cb-modal">
+    <h3 class="cb-modal-title">🍪 Cookie-Einstellungen</h3>
+    <p class="cb-modal-text">Hier kannst du auswählen, welche Cookies du zulassen möchtest.</p>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" checked disabled>
+        <strong>Notwendig</strong>
+      </label>
+      <span class="cb-desc">Für die grundlegende Funktion der Website. Immer aktiv.</span>
+    </div>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" id="cb-marketing" checked>
+        <strong>Marketing & Analyse</strong>
+      </label>
+      <span class="cb-desc">Hilft uns, dein Einkaufserlebnis zu verbessern.</span>
+    </div>
+    <div class="cb-modal-actions">
+      <button class="cb-btn-ok" onclick="saveSelection()">Auswahl speichern</button>
+      <button class="cb-btn-deny" onclick="denyAll()">Alle ablehnen</button>
+    </div>
+    <a class="cb-privacy-link" href="/datenschutz.html">Datenschutzerklärung</a>
+  </div>
+</div>
+
+<div class="main-container">
+    <div id="main" role="main" class="content-wrapper bewertung">
+        <img class="bewertung-cover" src="/Cover_Ayana2-1000.webp" width="1000" height="1414" fetchpriority="high" alt="Cover von Ayanas Abenteuer: Der Schatz der Freundschaft">
+        <h1>Danke, dass du das Buch gelesen hast!</h1>
+        <p class="bewertung-sterne" aria-hidden="true">★★★★★</p>
+        <p class="bewertung-text">Deine Bewertung hilft anderen Familien, das Buch zu finden. Schon ein paar Sätze machen einen grossen Unterschied.</p>
+        <a id="bewertung-knopf" class="bewertung-knopf" href="https://www.amazon.de/review/create-review/?ie=UTF8&amp;channel=glance-detail&amp;asin=B0GNZFHKQH">Jetzt auf Amazon bewerten</a>
+        <p class="bewertung-bonus">Noch kein Hörspiel? <a href="/bonus-ayana2">Hier geht's zum Bonus</a></p>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p class="footer-branding">© 2025 J. D. Silberschweif</p>
+        <nav class="footer-nav">
+            <a href="/blog.html">Blog</a>
+            <a href="/impressum.html">Impressum</a>
+            <a href="/datenschutz.html">Datenschutz</a>
+            <a href="/agb.html">AGB</a>
+            <a href="/kontakt.html">Kontakt</a>
+        </nav>
+        <div class="social-links social-links--footer" data-social></div>
+    </div>
+</footer>
+
+<script>
+/* Klick auf den Amazon-Button melden. Normaler Link: Die Navigation
+   (und damit die Amazon-App auf dem Handy) wird nie verzoegert.
+   stopPropagation verhindert nur, dass site.js den Klick zusaetzlich als
+   shop_klick zaehlt; das Oeffnen des Links bleibt unberuehrt. */
+var knopf = document.getElementById('bewertung-knopf');
+window.addEventListener('click', function (e) {
+  if (!e.target.closest || e.target.closest('#bewertung-knopf') !== knopf) return;
+  e.stopPropagation();
+  try {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'bewertung_klick', buch: 'ayana2' });
+  } catch (err) { /* nie blockieren */ }
+}, true);
+</script>
+<script src="/site.js?v=20261206"></script>
+<script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
