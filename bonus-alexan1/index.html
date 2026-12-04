@@ -97,16 +97,22 @@ window.addEventListener('load', function() {
 </script>
 
 <style>
-.buch-ueberschrift, h1, h2, h3 { font-family: 'Montserrat', serif !important; color: var(--primary-dark) !important; text-align: center; border-bottom: none !important; padding-bottom: 0 !important; }
+.buch-ueberschrift, .bonus-box > h2, .bonus-abschnitt > h2 { font-family: 'Montserrat', serif !important; color: var(--primary-dark) !important; text-align: center; border-bottom: none !important; padding-bottom: 0 !important; }
 .header-line { border: 0; border-top: 3px solid var(--accent-gold) !important; margin: 0 0 30px 0; width: 100%; opacity: 1; }
 .bonus-unterzeile { text-align: center; font-size: 1.3rem; font-weight: bold; color: var(--secondary-dark); margin: 0 0 20px; }
 .bonus-cover { display: block; width: 200px; max-width: 60%; height: auto; margin: 0 auto 25px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
-.bonus-box { max-width: 520px; margin: 10px auto 30px; padding: 26px 22px; text-align: center; border: 2px solid var(--accent-gold); border-radius: 12px; background: rgba(212, 175, 55, 0.1); }
-.bonus-box h2 { margin: 0 0 10px; }
-.bonus-box p { margin: 0 0 20px; }
-.bonus-links { text-align: center; margin: 0 auto 10px; max-width: 520px; }
-.bonus-links h3 { margin: 30px 0 10px; }
-.bonus-links .lese-logos { justify-content: center; }
+.bonus-box { max-width: 680px; margin: 10px auto 30px; padding: 24px 20px; text-align: center; border: 2px solid var(--accent-gold); border-radius: 12px; background: rgba(212, 175, 55, 0.1); }
+.bonus-box > h2 { margin: 0 0 8px; }
+.bonus-box > p { margin: 0 0 18px; }
+.bonus-karten { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.bonus-karte { flex: 1 1 240px; max-width: 300px; background: #fff; border: 1px solid rgba(212, 175, 55, 0.6); border-radius: 10px; padding: 18px 16px 20px; display: flex; flex-direction: column; align-items: center; }
+.bonus-karte h3 { margin: 0 0 6px; font-family: 'Montserrat', serif; color: var(--primary-dark); font-size: 1.1rem; text-align: center; }
+.bonus-karte p { font-size: 0.9em; color: #555; margin: 0 0 16px; flex: 1; }
+.bonus-abschnitt { max-width: 680px; margin: 0 auto 10px; text-align: center; }
+.bonus-abschnitt > h2 { margin: 35px 0 8px; font-size: 1.4rem; }
+.bonus-quiz { text-align: left; margin-top: 15px; }
+.bonus-quiz .quiz-cover { display: none; }
+.bonus-abschnitt .lese-logos { justify-content: center; }
 </style>
 </head>
 <body>
@@ -161,21 +167,38 @@ window.addEventListener('load', function() {
         <img class="bonus-cover" src="/CoverAlexanneu-1000.webp" width="1000" height="1414" alt="Cover von ALEXAN: Das Geheimnis von Mystiko">
 
         <div class="bonus-box">
-            <h2>🎧 Dein Hörspiel zu ALEXAN</h2>
-            <p>Das cineastische Hörspiel zu deinem Buch: 2 Std. 26 Min. Kino für die Ohren, mit Figurenstimmen, Musik und Geräuschen.</p>
-            <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">Hörspiel gratis downloaden</a>
+            <h2>🎧 Dein Hörspiel gratis</h2>
+            <p>Als Dankeschön für deinen Buchkauf schenken wir dir das Hörspiel zu <em>ALEXAN: Das Geheimnis von Mystiko</em>.</p>
+            <div class="bonus-karten">
+            <div class="bonus-karte">
+                <h3>🎬 Hörspiel Cineastisch</h3>
+                <p>2 Std. 26 Min. Kino für die Ohren, mit Figurenstimmen, Musik und Geräuschen.</p>
+                <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">Gratis downloaden</a>
+            </div>
+            </div>
         </div>
 
-        <div class="bonus-links">
-            <h3>📖 Mehr zum Buch</h3>
-            <p>Leseprobe, Hörproben und alle Infos findest du auf der <a href="/fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html">Buchseite von ALEXAN: Das Geheimnis von Mystiko</a>.</p>
-            <h3>🎓 Antolin-Quiz</h3>
-            <p>Nach dem Lesen Fragen beantworten und Antolin-Punkte sammeln:</p>
+        <div class="bonus-abschnitt">
+            <h2>🏆 Quiz zum Buch</h2>
+            <p>Hast du alles verstanden? Übe hier mit unserem Quiz und bereite dich auf das Antolin-Quiz vor.</p>
+            <div id="bonus-quiz" class="bonus-quiz quiz-bg-override">
+                <p style="text-align: center;">Das Quiz wird geladen. Falls nicht, <a href="/Quiz_Alexan1.html">hier zum Quiz</a>.</p>
+            </div>
+        </div>
+
+        <div class="bonus-abschnitt">
+            <h2>🎓 Bereit für Antolin?</h2>
+            <p>Hier geht's zum Antolin-Quiz. Dort beantwortest du Fragen zum Buch und sammelst Antolin-Punkte.</p>
             <div class="antolin-box lese-logos">
                 <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=277418" target="_blank" rel="noopener noreferrer">
                     <img width="160" height="80" loading="lazy" src="/Antolin.png" alt="Zum Antolin-Quiz von ALEXAN: Das Geheimnis von Mystiko">
                 </a>
             </div>
+        </div>
+
+        <div class="bonus-abschnitt">
+            <h2>📖 Mehr zum Buch</h2>
+            <p>Leseprobe, Hörproben und alle Infos findest du auf der <a href="/fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html">Buchseite von ALEXAN: Das Geheimnis von Mystiko</a>.</p>
         </div>
     </div>
 
@@ -198,6 +221,30 @@ window.addEventListener('load', function() {
     </div>
 </footer>
 
+<script>
+/* Quiz aus /Quiz_Alexan1.html uebernehmen: Fragen werden nur dort gepflegt.
+   Uebernommen werden nur Quiz-Bereich, Quiz-Styles und Quiz-Skript
+   (kein zweiter Cookie-Banner, kein zweites Tracking). */
+(function () {
+  var ziel = document.getElementById('bonus-quiz');
+  function absolut(t) { return t.replace(/href="(?!https?:|\/|#|mailto:)/g, 'href="/'); }
+  fetch('/Quiz_Alexan1.html').then(function (r) { return r.text(); }).then(function (text) {
+    var doc = new DOMParser().parseFromString(text, 'text/html');
+    var quiz = doc.getElementById('quiz-container');
+    if (!quiz) return;
+    var css = Array.prototype.map.call(doc.querySelectorAll('head style'), function (s) { return s.textContent; }).join('\n')
+      .replace(/(^|\n)\s*(body|main\.container)\s*\{[^}]*\}/g, '')
+      .replace(/\bh1\./g, '.');
+    var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    var titel = quiz.querySelector('h1');
+    if (titel) { var h2 = doc.createElement('h2'); h2.className = titel.className; h2.innerHTML = titel.innerHTML; titel.replaceWith(h2); }
+    ziel.innerHTML = absolut(quiz.outerHTML);
+    var code = Array.prototype.map.call(doc.querySelectorAll('script:not([src])'), function (s) { return s.textContent; })
+      .filter(function (t) { return t.indexOf('questions') !== -1; })[0];
+    if (code) { var sc = document.createElement('script'); sc.textContent = absolut(code); document.body.appendChild(sc); }
+  }).catch(function () { /* Link zum Quiz bleibt stehen */ });
+})();
+</script>
 <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
 <script src="/site.js?v=20261206"></script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
