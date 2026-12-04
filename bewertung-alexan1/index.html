@@ -5,6 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bewerte ALEXAN: Das Geheimnis von Mystiko | J. D. Silberschweif</title>
 <meta name="robots" content="noindex, nofollow">
+<script>
+/* Bewertungs-Seite (QR-Code im Buch).
+   Ohne UTM-Parameter in der URL: Herkunft buch / qr / bewertung-alexan1 setzen,
+   damit Google Analytics den Besuch nicht als "direkt" zaehlt.
+   Die Parameter werden in die Adresse geschrieben (fuer GA) und gemerkt (fuer site.js).
+   Mit eigenen UTM-Parametern bleiben diese unveraendert. */
+(function () {
+  try {
+    var p = new URLSearchParams(location.search);
+    if (p.get('utm_source') || p.get('utm_medium') || p.get('utm_campaign')) return;
+    var utm = { utm_source: 'buch', utm_medium: 'qr', utm_campaign: 'bewertung-alexan1' };
+    sessionStorage.setItem('sw_utm', JSON.stringify(utm));
+    for (var k in utm) p.set(k, utm[k]);
+    history.replaceState(null, '', location.pathname + '?' + p.toString() + location.hash);
+  } catch (e) { /* privater Modus: ohne Herkunft weiter */ }
+})();
+</script>
 <link rel="preload" href="/fonts/8vIJ7ww63mVu7gt79mT7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v=20261203b">
