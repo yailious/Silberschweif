@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dein Bonus | Ayanas Abenteuer im Zauberwald | J. D. Silberschweif</title>
+<meta name="robots" content="noindex, nofollow">
+<script>
+/* Bonus-Seite fuer Buchkaeufer (QR-Code im Buch).
+   Ohne UTM-Parameter in der URL: Herkunft buch / qr / ayana1 setzen,
+   damit site.js sie an Lemon Squeezy und an die Klick-Ereignisse weitergibt.
+   Die Parameter werden auch in die Adresse geschrieben, damit Google Analytics
+   den Besuch der Quelle "buch" zuordnet. Mit UTM-Parametern (z. B. utm_medium=ebook)
+   bleiben diese unveraendert. */
+(function () {
+  try {
+    var p = new URLSearchParams(location.search);
+    if (p.get('utm_source') || p.get('utm_medium') || p.get('utm_campaign')) return;
+    var utm = { utm_source: 'buch', utm_medium: 'qr', utm_campaign: 'ayana1' };
+    sessionStorage.setItem('sw_utm', JSON.stringify(utm));
+    for (var k in utm) p.set(k, utm[k]);
+    history.replaceState(null, '', location.pathname + '?' + p.toString() + location.hash);
+  } catch (e) { /* privater Modus: ohne Herkunft weiter */ }
+})();
+</script>
+<link rel="preload" href="/fonts/8vIJ7ww63mVu7gt79mT7.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261203b">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Cookie Consent (DSGVO-konform, 2-Layer) -->
+<script>
+function loadGTM() {
+  // GTM nur auf der echten Domain laden (nicht bei localhost, 127.0.0.1, file://)
+  if (location.hostname !== 'silberschweif.ch' && location.hostname !== 'www.silberschweif.ch') {
+    console.log('GTM deaktiviert (Testumgebung)');
+    return;
+  }
+  if (document.getElementById('gtm-script')) return;
+  var s = document.createElement('script');
+  s.id = 'gtm-script';
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P3X2MJ86';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+}
+function setCookieConsent(status) {
+  var d = new Date();
+  d.setFullYear(d.getFullYear() + 1);
+  document.cookie = 'cookie_consent=' + status + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+}
+function getCookieConsent() {
+  var match = document.cookie.match(/cookie_consent=([^;]+)/);
+  return match ? match[1] : null;
+}
+function acceptAll() {
+  setCookieConsent('allow');
+  loadGTM();
+  closeBanner();
+  closeModal();
+}
+function denyAll() {
+  setCookieConsent('deny');
+  closeBanner();
+  closeModal();
+}
+function saveSelection() {
+  var cb = document.getElementById('cb-marketing');
+  if (cb && cb.checked) {
+    acceptAll();
+  } else {
+    denyAll();
+  }
+}
+function openSettings() {
+  document.getElementById('consent-settings-modal').style.display = 'flex';
+}
+function closeModal() {
+  var m = document.getElementById('consent-settings-modal');
+  if (m) m.style.display = 'none';
+}
+function closeBanner() {
+  var b = document.getElementById('consent-banner');
+  if (b) b.style.display = 'none';
+}
+window.addEventListener('load', function() {
+  var status = getCookieConsent();
+  if (status === 'allow') { loadGTM(); return; }
+  if (status === 'deny') return;
+  document.getElementById('consent-banner').style.display = 'block';
+});
+</script>
+
+<style>
+.buch-ueberschrift, h1, h2, h3 { font-family: 'Montserrat', serif !important; color: var(--primary-dark) !important; text-align: center; border-bottom: none !important; padding-bottom: 0 !important; }
+.header-line { border: 0; border-top: 3px solid var(--accent-gold) !important; margin: 0 0 30px 0; width: 100%; opacity: 1; }
+.bonus-unterzeile { text-align: center; font-size: 1.3rem; font-weight: bold; color: var(--secondary-dark); margin: 0 0 20px; }
+.bonus-cover { display: block; width: 200px; max-width: 60%; height: auto; margin: 0 auto 25px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.bonus-box { max-width: 520px; margin: 10px auto 30px; padding: 26px 22px; text-align: center; border: 2px solid var(--accent-gold); border-radius: 12px; background: rgba(212, 175, 55, 0.1); }
+.bonus-box h2 { margin: 0 0 10px; }
+.bonus-box p { margin: 0 0 20px; }
+.bonus-links { text-align: center; margin: 0 auto 10px; max-width: 520px; }
+.bonus-links h3 { margin: 30px 0 10px; }
+.bonus-links .lese-logos { justify-content: center; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Zum Inhalt springen</a>
+<!-- Cookie Banner (Layer 1) -->
+<div id="consent-banner" class="cb-bar" style="display:none;">
+  <div class="cb-bar-inner">
+    <span class="cb-msg">🍪 Diese Website verwendet Cookies, um dein Einkaufserlebnis zu verbessern.</span>
+    <div class="cb-actions">
+      <button class="cb-btn-ok" onclick="acceptAll()">Okey</button>
+      <button class="cb-btn-settings" onclick="openSettings()">Einstellungen</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie Einstellungen (Layer 2) -->
+<div id="consent-settings-modal" class="cb-modal-overlay" style="display:none;">
+  <div class="cb-modal">
+    <h3 class="cb-modal-title">🍪 Cookie-Einstellungen</h3>
+    <p class="cb-modal-text">Hier kannst du auswählen, welche Cookies du zulassen möchtest.</p>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" checked disabled>
+        <strong>Notwendig</strong>
+      </label>
+      <span class="cb-desc">Für die grundlegende Funktion der Website. Immer aktiv.</span>
+    </div>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" id="cb-marketing" checked>
+        <strong>Marketing & Analyse</strong>
+      </label>
+      <span class="cb-desc">Hilft uns, dein Einkaufserlebnis zu verbessern.</span>
+    </div>
+    <div class="cb-modal-actions">
+      <button class="cb-btn-ok" onclick="saveSelection()">Auswahl speichern</button>
+      <button class="cb-btn-deny" onclick="denyAll()">Alle ablehnen</button>
+    </div>
+    <a class="cb-privacy-link" href="/datenschutz.html">Datenschutzerklärung</a>
+  </div>
+</div>
+
+<div class="main-container">
+    <div class="banner-container">
+        <img sizes="(max-width: 1200px) 100vw, 1200px" srcset="/BannerSilberschweif-800.webp 800w, /BannerSilberschweif-1280.webp 1280w, /BannerSilberschweif-2048.webp 2048w" width="2048" height="1152" fetchpriority="high" src="/BannerSilberschweif-2048.webp" alt="J. D. Silberschweif Autor für Kinder Fantasy und Märchen" class="banner-img">
+    </div>
+
+    <div id="main" role="main" class="content-wrapper">
+        <h1 class="buch-ueberschrift">Danke, dass du das Buch gekauft hast!</h1>
+        <hr class="header-line">
+        <p class="bonus-unterzeile">Hier ist dein Bonus 🎁</p>
+        <img class="bonus-cover" src="/Cover_Ayana_NEU-1000.webp" width="1000" height="1415" alt="Cover von Ayanas Abenteuer im Zauberwald">
+
+        <div class="bonus-box">
+            <h2>🎧 Dein Hörspiel zu Ayana</h2>
+            <p>Das cineastische Märchenhörspiel zu deinem Buch: ca. 26 Min. mit Figurenstimmen, Musik und Geräuschen. Perfekt als Gute-Nacht-Geschichte.</p>
+            <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/c235d7c0-933a-40b0-9b45-42ed09f46692?embed=1" data-buch="ayana" class="lemonsqueezy-button-gratis">Hörspiel gratis downloaden</a>
+        </div>
+
+        <div class="bonus-links">
+            <h3>📖 Mehr zum Buch</h3>
+            <p>Leseprobe, Hörproben und alle Infos findest du auf der <a href="/kinderbuch-hoerbuch-maerchen-abenteuer-einhorn.html">Buchseite von Ayanas Abenteuer im Zauberwald</a>.</p>
+            <h3>🎓 Antolin-Quiz</h3>
+            <p>Nach dem Lesen Fragen beantworten und Antolin-Punkte sammeln:</p>
+            <div class="antolin-box lese-logos">
+                <a href="https://antolin.westermann.de/all/bookdetail.jsp?book_id=273660" target="_blank" rel="noopener noreferrer">
+                    <img width="160" height="80" loading="lazy" src="/Antolin.png" alt="Zum Antolin-Quiz von Ayanas Abenteuer im Zauberwald">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin: 30px 0;">
+        <a href="/index.html" class="back-link">Zur Startseite</a>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p class="footer-branding">© 2025 J. D. Silberschweif</p>
+        <nav class="footer-nav">
+            <a href="/blog.html">Blog</a>
+            <a href="/impressum.html">Impressum</a>
+            <a href="/datenschutz.html">Datenschutz</a>
+            <a href="/agb.html">AGB</a>
+            <a href="/kontakt.html">Kontakt</a>
+        </nav>
+        <div class="social-links social-links--footer" data-social></div>
+    </div>
+</footer>
+
+<script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
+<script src="/site.js?v=20261206"></script>
+<script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

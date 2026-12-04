@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weiterleitung zu Amazon | J. D. Silberschweif</title>
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=https://www.amazon.de/review/create-review/?ie=UTF8&amp;channel=glance-detail&amp;asin=B0GNZFHKQH">
+<script>
+/* Weiterleitung zur Amazon-Bewertung (ayana2).
+   Das Ereignis geht nur in den dataLayer, wenn GTM schon geladen ist.
+   Die Weiterleitung wartet nie darauf. */
+(function () {
+  try {
+    if (window.dataLayer && window.google_tag_manager) {
+      window.dataLayer.push({ event: 'bewertung_klick', buch: 'ayana2' });
+    }
+  } catch (e) { /* nie blockieren */ }
+  /* Zusaetzlich zaehlt GoatCounter den Aufruf (ohne Cookies, ohne Einwilligung).
+     sendBeacon laeuft auch nach dem Seitenwechsel weiter und blockiert nicht.
+     Nur auf der echten Domain, damit lokale Tests nicht mitzaehlen. */
+  try {
+    var h = location.hostname;
+    if ((h === "silberschweif.ch" || h === "www.silberschweif.ch") && navigator.sendBeacon) {
+      navigator.sendBeacon("https://silberschweif.goatcounter.com/count?p=" + encodeURIComponent("/bewertung-ayana2") +
+        "&t=" + encodeURIComponent("Amazon-Bewertung ayana2") + "&r=" + encodeURIComponent(document.referrer) +
+        "&s=" + [screen.width, screen.height, window.devicePixelRatio || 1].join(",") + "&b=0&rnd=" + Math.random().toString(36).slice(2, 7));
+    }
+  } catch (e) { /* nie blockieren */ }
+  location.replace('https://www.amazon.de/review/create-review/?ie=UTF8&channel=glance-detail&asin=B0GNZFHKQH');
+})();
+</script>
+<style>
+body { font-family: Arial, sans-serif; text-align: center; padding: 60px 20px; color: #1a1a2e; background: #fdf8ec; }
+a { color: #8a6d1c; font-weight: bold; }
+</style>
+</head>
+<body>
+<p>Du wirst zu Amazon weitergeleitet. Falls nicht, <a href="https://www.amazon.de/review/create-review/?ie=UTF8&amp;channel=glance-detail&amp;asin=B0GNZFHKQH">hier antippen</a>.</p>
+</body>
+</html>

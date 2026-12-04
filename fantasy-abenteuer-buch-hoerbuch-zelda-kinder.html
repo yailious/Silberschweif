@@ -741,6 +741,22 @@ window.addEventListener('load', function() {
     </table>
 </div>
 
+<!-- Willkommen-Box fuer Buchkaeufer: nur sichtbar bei utm_source=buch (alte QR-Codes im Buch) -->
+<div id="buchkaeufer-box" hidden style="max-width: 560px; margin: 30px auto 10px; padding: 22px 20px; text-align: center; border: 3px solid var(--accent-gold); border-radius: 14px; background: rgba(212, 175, 55, 0.18); box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);">
+    <p style="font-size: 1.25rem; font-weight: bold; margin: 0 0 14px; color: var(--primary-dark);">🎉 Willkommen, Buchkäufer! Dein Hörspiel-Bonus wartet hier auf dich</p>
+    <a href="/bonus-alexan1" class="kauf-knopf">🎁 Zu deinem Bonus</a>
+</div>
+<script>
+(function () {
+  var istBuch = false;
+  try {
+    istBuch = new URLSearchParams(location.search).get('utm_source') === 'buch' ||
+      (JSON.parse(sessionStorage.getItem('sw_utm')) || {}).utm_source === 'buch';
+  } catch (e) { /* ohne sessionStorage: Box bleibt verborgen */ }
+  if (istBuch) document.getElementById('buchkaeufer-box').hidden = false;
+})();
+</script>
+
 <p id="geschenk">🎁 Um noch mehr <strong>Familien</strong> zu erreichen, habe ich mich entschieden, das <strong>Premium-Hörspiel</strong> für eine begrenzte Zeit <strong>kostenlos</strong> anzubieten, um den kleinen Abenteurern eine <strong>unvergessliche Reise durch Mystiko zu schenken.</strong></p>
 
 <div class="kauf-optionen" style="margin-top: 40px;">
@@ -751,6 +767,7 @@ window.addEventListener('load', function() {
 		<span class="betrag" style="text-decoration: line-through; opacity: 0.6; display: block; margin: 0; line-height: 1.2; font-size: 1.2em;">14.90 Euro</span>
 		<span class="betrag" style="display: block; margin-top: -4px;">kostenlos</span>
         <a href="https://silberschweif.lemonsqueezy.com/checkout/buy/75f20c57-8b15-4f1c-a602-495902df9f95?embed=1" data-buch="alexan" class="lemonsqueezy-button-gratis">Jetzt downloaden</a>
+        <p style="font-size: 0.85em; margin: 14px 0 0; color: #555; line-height: 1.4;">Du hast das Buch gekauft und dein QR-Code führt hierher? Schreib uns an <a href="mailto:kontakt@silberschweif.ch?subject=H%C3%B6rspiel-Bonus%20ALEXAN">kontakt@silberschweif.ch</a>, dann senden wir dir deinen Hörspiel-Bonus.</p>
     </div>
     <div class="preis-card">
         <h4>Hörbuch Standard</h4>
