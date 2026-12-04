@@ -89,6 +89,16 @@ a.bewertung-knopf:hover { color: var(--primary-dark); transform: translateY(-2px
 a.bewertung-knopf:focus-visible { outline: 3px solid var(--primary-dark); outline-offset: 3px; }
 .bewertung-bonus { margin: 26px 0 0; font-size: 0.95rem; }
 @media (prefers-reduced-motion: reduce) { a.bewertung-knopf { transition: none; } }
+/* Handy: alles inkl. Bonus-Zeile ohne Scrollen sichtbar (z. B. iPhone mit Safari-Leiste) */
+@media (max-width: 600px) {
+  .bewertung { padding: 18px 18px 6px; }
+  .bewertung-cover { width: 120px; margin-bottom: 14px; }
+  .bewertung h1 { font-size: 1.35rem; margin-bottom: 8px; }
+  .bewertung-sterne { font-size: 1.4rem; margin-bottom: 6px; }
+  .bewertung-text { font-size: 1rem; line-height: 1.5; margin-bottom: 18px; }
+  a.bewertung-knopf { padding: 16px 16px; font-size: 1.15rem; }
+  .bewertung-bonus { margin-top: 16px; }
+}
 </style>
 </head>
 <body>
