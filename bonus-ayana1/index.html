@@ -110,8 +110,6 @@ window.addEventListener('load', function() {
 .bonus-karte p { font-size: 0.9em; color: #555; margin: 0 0 16px; flex: 1; }
 .bonus-abschnitt { max-width: 680px; margin: 0 auto 10px; text-align: center; }
 .bonus-abschnitt > h2 { margin: 35px 0 8px; font-size: 1.4rem; }
-.bonus-quiz { text-align: left; margin-top: 15px; }
-.bonus-quiz .quiz-cover { display: none; }
 .bonus-abschnitt .lese-logos { justify-content: center; }
 </style>
 </head>
@@ -185,10 +183,8 @@ window.addEventListener('load', function() {
 
         <div class="bonus-abschnitt">
             <h2>🏆 Quiz zum Buch</h2>
-            <p>Hast du alles verstanden? Übe hier mit unserem Quiz und bereite dich auf das Antolin-Quiz vor.</p>
-            <div id="bonus-quiz" class="bonus-quiz quiz-bg-override">
-                <p style="text-align: center;">Das Quiz wird geladen. Falls nicht, <a href="/Quiz_Ayana1.html">hier zum Quiz</a>.</p>
-            </div>
+            <p>Hast du alles verstanden? Teste dein Wissen mit unserem Quiz und bereite dich auf das Antolin-Quiz vor.</p>
+            <a href="/Quiz_Ayana1.html" class="quiz-button-ayana">Prinzessinnen-Quiz ✨</a>
         </div>
 
         <div class="bonus-abschnitt">
@@ -226,30 +222,6 @@ window.addEventListener('load', function() {
     </div>
 </footer>
 
-<script>
-/* Quiz aus /Quiz_Ayana1.html uebernehmen: Fragen werden nur dort gepflegt.
-   Uebernommen werden nur Quiz-Bereich, Quiz-Styles und Quiz-Skript
-   (kein zweiter Cookie-Banner, kein zweites Tracking). */
-(function () {
-  var ziel = document.getElementById('bonus-quiz');
-  function absolut(t) { return t.replace(/href="(?!https?:|\/|#|mailto:)/g, 'href="/'); }
-  fetch('/Quiz_Ayana1.html').then(function (r) { return r.text(); }).then(function (text) {
-    var doc = new DOMParser().parseFromString(text, 'text/html');
-    var quiz = doc.getElementById('quiz-container');
-    if (!quiz) return;
-    var css = Array.prototype.map.call(doc.querySelectorAll('head style'), function (s) { return s.textContent; }).join('\n')
-      .replace(/(^|\n)\s*(body|main\.container)\s*\{[^}]*\}/g, '')
-      .replace(/\bh1\./g, '.');
-    var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-    var titel = quiz.querySelector('h1');
-    if (titel) { var h2 = doc.createElement('h2'); h2.className = titel.className; h2.innerHTML = titel.innerHTML; titel.replaceWith(h2); }
-    ziel.innerHTML = absolut(quiz.outerHTML);
-    var code = Array.prototype.map.call(doc.querySelectorAll('script:not([src])'), function (s) { return s.textContent; })
-      .filter(function (t) { return t.indexOf('questions') !== -1; })[0];
-    if (code) { var sc = document.createElement('script'); sc.textContent = absolut(code); document.body.appendChild(sc); }
-  }).catch(function () { /* Link zum Quiz bleibt stehen */ });
-})();
-</script>
 <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
 <script src="/site.js?v=20261206"></script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
