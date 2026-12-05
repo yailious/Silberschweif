@@ -128,6 +128,9 @@
     // Hörbuch / Video
     ['spotify', /(^|\.)spotify\.com$/],
     ['youtube', /(^|\.)(youtube\.com|youtu\.be)$/],
+    // Leseförderung (Quiz-Plattformen)
+    ['antolin', /(^|\.)antolin\.westermann\.de$|(^|\.)antolin\.de$/],
+    ['lepion', /(^|\.)lepion\.de$/],
     // weitere Buchshops → 'andere'
     ['andere', /(^|\.)(weltbild|hugendubel|buecher|books|buch7|osiander|lehmanns|morawa|ebook|kobo|tolino|buchhaus|buchhandlung|genialokal|mayersche|libri)\.|^books\.apple\.com$|^play\.google\.com$/]
   ];
@@ -148,7 +151,8 @@
     }
     if (b) return b;
     var pfad = window.location.pathname.toLowerCase();
-    if (/piraten|meerjungfrau/.test(pfad)) return 'ayana2';
+    if (/piraten|meerjungfrau|ayana2/.test(pfad)) return 'ayana2';
+    if (/ayana1/.test(pfad)) return 'ayana';
     if (/einhorn|prinzessin/.test(pfad)) return 'ayana';
     if (/zelda|alexan/.test(pfad)) return 'alexan';
     return 'unbekannt';
@@ -157,6 +161,7 @@
   function versionVon(a, shop) {
     if (shop === 'spotify') return 'hoerbuch';
     if (shop === 'youtube') return 'youtube';
+    if (shop === 'antolin' || shop === 'lepion') return 'quiz';
     // am Link selbst oder an einem umgebenden Element (z. B. BoD-Widget)
     var halter = a.closest('[data-version]');
     if (halter) return halter.getAttribute('data-version');
@@ -168,6 +173,20 @@
     return 'unbekannt';
   }
 
+  function shopMelden(el, shop, version) {
+    var buch = buchVon(el);
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'shop_klick',
+      buch: buch,
+      shop: shop,
+      version: version,
+      quelle: quelle
+    });
+    // zusätzlich an GoatCounter (zählt auch ohne Cookie-Zustimmung)
+    goatEreignis('klick/' + shop + '/' + buch, 'Klick ' + shop + ' (' + buch + ', ' + version + ')');
+  }
+
   function shopKlick(e) {
     if (e.type === 'auxclick' && e.button !== 1) return; // nur Mittelklick
     var a = e.target.closest ? e.target.closest('a[href]') : null;
@@ -176,17 +195,22 @@
     try { host = new URL(a.href, window.location.href).hostname; } catch (err) { return; }
     var shop = shopVon(host);
     if (!shop) return;
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'shop_klick',
-      buch: buchVon(a),
-      shop: shop,
-      version: versionVon(a, shop),
-      quelle: quelle
-    });
+    shopMelden(a, shop, versionVon(a, shop));
   }
   document.addEventListener('click', shopKlick, true);
   document.addEventListener('auxclick', shopKlick, true);
+
+  // Formulare zu externen Plattformen (z. B. Lepion-Suche: kein direkter Buch-Link)
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.tagName !== 'FORM') return;
+    var host;
+    try { host = new URL(f.getAttribute('action') || '', window.location.href).hostname; } catch (err) { return; }
+    if (host === window.location.hostname) return;
+    var shop = shopVon(host);
+    if (!shop) return;
+    shopMelden(f, shop, shop === 'antolin' || shop === 'lepion' ? 'quiz' : 'unbekannt');
+  }, true);
 
   /* ===== 7. VIDEOS UND HÖRPROBEN MELDEN =====
      medien_start = erster Start pro Medium und Seitenaufruf,
