@@ -187,4 +187,96 @@
   }
   document.addEventListener('click', shopKlick, true);
   document.addEventListener('auxclick', shopKlick, true);
+
+  /* ===== 7. VIDEOS UND HÖRPROBEN MELDEN =====
+     medien_start = erster Start pro Medium und Seitenaufruf,
+     medien_ende  = bis zum Schluss abgespielt (einmal pro Seitenaufruf).
+     Parameter: medien_typ (video/hoerprobe), medien_name (Dateiname ohne Endung),
+     buch, quelle. Zusätzlich an GoatCounter (zählt auch ohne Cookie-Zustimmung). */
+  var gemeldet = {};
+
+  function goatEreignis(pfad, titel) {
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: pfad, title: titel, event: true });
+      }
+    } catch (e) { /* nie blockieren */ }
+  }
+
+  function medienMelden(art, typ, name, el) {
+    var schluessel = art + '|' + typ + '|' + name;
+    if (gemeldet[schluessel]) return;
+    gemeldet[schluessel] = true;
+    var buch = el ? buchVon(el) : buchVon(document.body);
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: art,
+      medien_typ: typ,
+      medien_name: name,
+      buch: buch,
+      quelle: quelle
+    });
+    goatEreignis(art.replace('_', '-') + '/' + typ + '/' + name,
+      (art === 'medien_start' ? 'Start ' : 'Ende ') + name + ' (' + buch + ')');
+  }
+
+  function medienName(m) {
+    var src = m.currentSrc || m.src || '';
+    if (!src) {
+      var s = m.querySelector('source[src]');
+      if (s) src = s.getAttribute('src');
+    }
+    var datei = src.split('?')[0].split('/').pop() || 'unbekannt';
+    return datei.replace(/\.[a-z0-9]+$/i, '');
+  }
+
+  function medienEreignis(e) {
+    var m = e.target;
+    if (!m || (m.tagName !== 'VIDEO' && m.tagName !== 'AUDIO')) return;
+    var typ = m.tagName === 'VIDEO' ? 'video' : 'hoerprobe';
+    medienMelden(e.type === 'play' ? 'medien_start' : 'medien_ende', typ, medienName(m), m);
+  }
+  // play/ended steigen nicht auf, darum in der Capture-Phase lauschen
+  document.addEventListener('play', medienEreignis, true);
+  document.addEventListener('ended', medienEreignis, true);
+
+  /* Vimeo-Videos (iframe): Player-API über postMessage, ohne externes Skript */
+  var vimeoFrames = Array.prototype.filter.call(document.querySelectorAll('iframe[src]'), function (f) {
+    return /player\.vimeo\.com\/video\//.test(f.src);
+  });
+  if (vimeoFrames.length) {
+    var vimeoFrameVon = function (quellFenster) {
+      for (var i = 0; i < vimeoFrames.length; i++) {
+        if (vimeoFrames[i].contentWindow === quellFenster) return vimeoFrames[i];
+      }
+      return null;
+    };
+    var vimeoName = function (f) {
+      var id = (f.src.match(/video\/(\d+)/) || [])[1] || 'unbekannt';
+      return 'vimeo-' + id;
+    };
+    var vimeoAnmelden = function (f) {
+      ['play', 'ended', 'finish'].forEach(function (ev) {
+        try {
+          f.contentWindow.postMessage(JSON.stringify({ method: 'addEventListener', value: ev }), 'https://player.vimeo.com');
+        } catch (e) { /* ignorieren */ }
+      });
+    };
+    window.addEventListener('message', function (e) {
+      if (!/^https:\/\/player\.vimeo\.com$/.test(e.origin)) return;
+      var f = vimeoFrameVon(e.source);
+      if (!f) return;
+      var d = e.data;
+      if (typeof d === 'string') { try { d = JSON.parse(d); } catch (err) { return; } }
+      if (!d || !d.event) return;
+      if (d.event === 'ready') { vimeoAnmelden(f); return; }
+      if (d.event === 'play') medienMelden('medien_start', 'video', vimeoName(f), f);
+      if (d.event === 'ended' || d.event === 'finish') medienMelden('medien_ende', 'video', vimeoName(f), f);
+    });
+    // falls der Player schon bereit war, bevor dieses Skript lief
+    vimeoFrames.forEach(function (f) {
+      vimeoAnmelden(f);
+      f.addEventListener('load', function () { vimeoAnmelden(f); });
+    });
+  }
 })();
