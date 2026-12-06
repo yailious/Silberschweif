@@ -52,6 +52,9 @@ window.addEventListener('load', function() {
 </script>
 
 <link rel="canonical" href="https://silberschweif.ch/">
+    <link rel="alternate" hreflang="de" href="https://silberschweif.ch/">
+    <link rel="alternate" hreflang="tr" href="https://silberschweif.ch/tr/">
+    <link rel="alternate" hreflang="x-default" href="https://silberschweif.ch/">
 <!-- Favicons für alle Browser und Auflösungen -->
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -136,7 +139,8 @@ window.addEventListener('load', function() {
   <!-- 1. BANNER – identisch zu allen Unterseiten -->
 <!-- BANNER IN DER MAIN-CONTAINER -->
 <div class="main-container banner-wrapper">
-  <div class="banner-container">
+  <div class="banner-container" style="position: relative;">
+    <div class="sprachwahl" style="position: absolute; top: 12px; right: 12px; z-index: 5; background: rgba(26, 11, 46, 0.8); border: 1px solid var(--accent-gold); border-radius: 20px; padding: 5px 14px; font-family: 'Montserrat', sans-serif; font-size: 0.9rem;"><strong style="color: var(--accent-gold);" aria-current="true">DE</strong> <span style="color: var(--accent-gold);" aria-hidden="true">|</span> <a href="tr/" lang="tr" hreflang="tr" style="color: #fdf5e6; text-decoration: none;" title="Türkçe">TR</a></div>
     <img sizes="(max-width: 1200px) 100vw, 1200px" srcset="BannerSilberschweif-800.webp 800w, BannerSilberschweif-1280.webp 1280w, BannerSilberschweif-2048.webp 2048w" fetchpriority="high" width="2048" height="1152" src="BannerSilberschweif-2048.webp"
          alt="Fantasy Kinderbuch Abenteuer und Märchenbuch von J. D. Silberschweif"
          class="banner-img"
