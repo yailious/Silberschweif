@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <base href="/">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yapay zekâ desteği ve kendi kendine yayıncılıkla fantastik bir çocuk kitabı</title>
+    <meta name="description" content="Fantastik çocuk kitabımı nasıl yazdım, yapay zekâ editörlükte bana nerede yardım etti, nerede yetersiz kaldı ve kitabı kendi kendime nasıl yayımladım.">
+    <link rel="canonical" href="https://silberschweif.ch/tr/yapay-zeka-ile-fantastik-cocuk-kitabi.html">
+    <link rel="alternate" hreflang="tr" href="https://silberschweif.ch/tr/yapay-zeka-ile-fantastik-cocuk-kitabi.html">
+    <link rel="alternate" hreflang="de" href="https://silberschweif.ch/mit-ki-kinder-fantasy-abenteuer-buch-zelda.html">
+    <meta name="robots" content="noindex, follow">
+
+<link rel="preload" as="image" href="BannerSilberschweif-2048.webp" imagesrcset="BannerSilberschweif-800.webp 800w, BannerSilberschweif-1280.webp 1280w, BannerSilberschweif-2048.webp 2048w" imagesizes="(max-width: 1200px) 100vw, 1200px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="fonts/8vIJ7ww63mVu7gt79mT7.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261203b">
+<!-- Favicons für alle Browser und Auflösungen -->
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+<!-- Für Apple-Geräte & Smartphones -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">	
+    
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Yapay zekâ desteği ve kendi kendine yayıncılıkla fantastik bir çocuk kitabı">
+    <meta property="og:description" content="Fantastik çocuk kitabımı nasıl yazdım, yapay zekâ editörlükte bana nerede yardım etti, nerede yetersiz kaldı ve kitabı kendi kendime nasıl yayımladım.">
+    <meta property="og:image" content="https://silberschweif.ch/Meridan.jpg">
+    <meta property="og:url" content="https://silberschweif.ch/tr/yapay-zeka-ile-fantastik-cocuk-kitabi.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="tr_TR">
+    
+    <!-- Twitter/X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yapay zekâ desteği ve kendi kendine yayıncılıkla fantastik bir çocuk kitabı">
+    <meta name="twitter:description" content="Fantastik çocuk kitabımı nasıl yazdım, yapay zekâ editörlükte bana nerede yardım etti, nerede yetersiz kaldı ve kitabı kendi kendime nasıl yayımladım.">
+    <meta name="twitter:image" content="https://silberschweif.ch/Meridan.jpg">
+
+
+<!-- Cookie Consent (DSGVO-konform, 2-Layer) -->
+<script>
+function loadGTM() {
+  // GTM nur auf der echten Domain laden (nicht bei localhost, 127.0.0.1, file://)
+  if (location.hostname !== 'silberschweif.ch' && location.hostname !== 'www.silberschweif.ch') {
+    console.log('GTM deaktiviert (Testumgebung)');
+    return;
+  }
+  if (document.getElementById('gtm-script')) return;
+  var s = document.createElement('script');
+  s.id = 'gtm-script';
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P3X2MJ86';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+}
+function setCookieConsent(status) {
+  var d = new Date();
+  d.setFullYear(d.getFullYear() + 1);
+  document.cookie = 'cookie_consent=' + status + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+}
+function getCookieConsent() {
+  var match = document.cookie.match(/cookie_consent=([^;]+)/);
+  return match ? match[1] : null;
+}
+function acceptAll() {
+  setCookieConsent('allow');
+  loadGTM();
+  closeBanner();
+  closeModal();
+}
+function denyAll() {
+  setCookieConsent('deny');
+  closeBanner();
+  closeModal();
+}
+function saveSelection() {
+  var cb = document.getElementById('cb-marketing');
+  if (cb && cb.checked) {
+    acceptAll();
+  } else {
+    denyAll();
+  }
+}
+function openSettings() {
+  document.getElementById('consent-settings-modal').style.display = 'flex';
+}
+function closeModal() {
+  var m = document.getElementById('consent-settings-modal');
+  if (m) m.style.display = 'none';
+}
+function closeBanner() {
+  var b = document.getElementById('consent-banner');
+  if (b) b.style.display = 'none';
+}
+window.addEventListener('load', function() {
+  var status = getCookieConsent();
+  if (status === 'allow') { loadGTM(); return; }
+  if (status === 'deny') return;
+  document.getElementById('consent-banner').style.display = 'block';
+});
+</script>
+
+</head>
+<body>
+<a href="tr/yapay-zeka-ile-fantastik-cocuk-kitabi.html#main" class="skip-link">İçeriğe geç</a>
+<!-- Cookie Banner (Layer 1) -->
+<div id="consent-banner" class="cb-bar" style="display:none;">
+  <div class="cb-bar-inner">
+    <span class="cb-msg">🍪 Bu web sitesi, alışveriş deneyiminizi iyileştirmek için çerez kullanır.</span>
+    <div class="cb-actions">
+      <button class="cb-btn-ok" onclick="acceptAll()">Tamam</button>
+      <button class="cb-btn-settings" onclick="openSettings()">Ayarlar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie Einstellungen (Layer 2) -->
+<div id="consent-settings-modal" class="cb-modal-overlay" style="display:none;">
+  <div class="cb-modal">
+    <h3 class="cb-modal-title">🍪 Çerez ayarları</h3>
+    <p class="cb-modal-text">Hangi çerezlere izin vermek istediğinizi buradan seçebilirsiniz.</p>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" checked disabled>
+        <strong>Gerekli</strong>
+      </label>
+      <span class="cb-desc">Web sitesinin temel işlevi için. Her zaman etkin.</span>
+    </div>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" id="cb-marketing" checked>
+        <strong>Pazarlama ve analiz</strong>
+      </label>
+      <span class="cb-desc">Alışveriş deneyiminizi iyileştirmemize yardımcı olur.</span>
+    </div>
+    <div class="cb-modal-actions">
+      <button class="cb-btn-ok" onclick="saveSelection()">Seçimi kaydet</button>
+      <button class="cb-btn-deny" onclick="denyAll()">Tümünü reddet</button>
+    </div>
+    <a class="cb-privacy-link" href="https://silberschweif.ch/datenschutz.html">Gizlilik politikası (Almanca)</a>
+  </div>
+</div>
+
+    <div class="main-container">
+        <!-- HEADER BANNER -->
+<div class="banner-container" style="position: relative;">
+    <div class="sprachwahl" style="position: absolute; top: 12px; right: 12px; z-index: 5; background: rgba(26, 11, 46, 0.8); border: 1px solid var(--accent-gold); border-radius: 20px; padding: 5px 14px; font-family: 'Montserrat', sans-serif; font-size: 0.9rem;"><a href="mit-ki-kinder-fantasy-abenteuer-buch-zelda.html" lang="de" hreflang="de" style="color: #fdf5e6; text-decoration: none;">DE</a> <span style="color: var(--accent-gold);" aria-hidden="true">|</span> <strong style="color: var(--accent-gold);" aria-current="true">TR</strong></div>
+    <img sizes="(max-width: 1200px) 100vw, 1200px" srcset="BannerSilberschweif-800.webp 800w, BannerSilberschweif-1280.webp 1280w, BannerSilberschweif-2048.webp 2048w" fetchpriority="high" width="2048" height="1152" src="BannerSilberschweif-2048.webp"
+         alt="J. D. Silberschweif'in fantastik çocuk kitapları ve masal kitapları"
+         class="banner-img"
+         decoding="async">
+  </div>
+
+        <!-- NAVIGATION UNTER DEM BANNER -->
+        <nav class="blog-nav-bar">
+            <a href="tr/zelda-gibi-cocuk-kitabi-nasil-dogdu.html" class="nav-left">&laquo; Önceki yazı</a>
+            <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html" class="nav-center">Kitap sayfası (Almanca)</a>
+            <a href="tr/anime-cizimler-ve-mystiko-haritasi.html" class="nav-right">Sonraki yazı &raquo;</a>
+        </nav>
+
+        <div id="main" role="main" class="content-wrapper">
+            <div class="blog-content">
+					<p style="font-size: 0.85rem; color: #666; margin-bottom: 5px;">⏱️ Okuma süresi: 6 dk.</p>
+                <h1 class="blog-titel" data-icon="🧙‍♂️">Fantastik çocuk kitabımı nasıl yazdım ve kendim yayımladım</h1>
+
+                <section>
+                    <p>
+                        Büyülü bir dünya kafanızda en ince ayrıntısına kadar hazır olabilir. Ama kâğıda döküldüğünde tek bir sahne bir boşluğu ortaya çıkarmaya yeter. Bir karakter tehlikeyi çoktan bildiği hâlde kahramanı neden ancak şimdi uyarıyor? <em lang="de">Alexan: Das Geheimnis von Mystiko</em> (Mystiko'nun Sırrı) kitabını yazarken bu tür soruları çözmem gerekti. <em>The Legend of Zelda</em>'nın keşif tutkusunu taşıyan bir macera anlatmak istiyordum ve bağımsız bir yazar olarak arkamda bir yayınevi ekibi yoktu.
+                    </p>
+                    <p>
+                        Dil modelleri taslaklarımı eleştirel gözle incelememe, mantık hatalarını ve tutarsızlıkları bulmama yardımcı oldu. Hikâyenin tamamı benim kalemimden çıktı. Karakterleri ve gelişimlerini, bilmeceleri ve sürprizleri kendim yazdım. Burada, el yazmasından 10 yaş ve üzeri çocuklar için nasıl bir fantastik çocuk kitabı çıktığını ve onu kitapçılara nasıl ulaştırdığımı anlatıyorum.
+                    </p>
+                </section>
+
+                <section>
+                    <h2><span lang="de">Zelda</span> gibi bir çocuk kitabını bağımsız bir kahramanlık yolculuğu olarak nasıl kurdum</h2>
+                    <p>
+                        Zelda gibi bir çocuk kitabı, bilmece ve keşif sevincini alıp ondan kendine ait bir kahramanlık yolculuğu çıkarabilir. Mystiko'da merkeze, Alexan'ın kendisinin cevaplamak istediği bir soruyu koydum: Hafızasını kaybetmeden önce kimdi? Üç efsanevi eseri ararken geçmişine dair ipuçları da bir araya geliyor. Böylece her aşamanın onun kişisel hikâyesinde bir yeri oluyor.
+                    </p>
+                    <h3>Hızlı tempolu anlatım sahnelerim için ne anlama geliyor</h3>
+                    <p>
+                        Hızlı tempolu anlatımda bir keşif, bir karar ya da bir sınav olayı hızla ileri taşır. Bu yüzden düzeltme yaparken kendime şunu soruyorum: Alexan bir sahnenin sonunda, başında henüz mümkün olmayan neyi biliyor ya da yapabiliyor? Cevap bana hangi betimlemelerin sahne için önemli olduğunu ve nerede kısaltabileceğimi gösteriyor.
+                    </p>
+                    <h3>«Seviye atlama» ilkesi bölümleri birbirine nasıl bağlıyor</h3>
+                    <p>
+                        Bu ilke, her bölümün sonunda Alexan'a hafızasının bir parçasını geri veriyor. Yazarken böylece her bölüm için somut bir görevim oldu. Yeni anı parçası önceki bir soruyu cevaplamalı ve aynı zamanda Alexan'ın sonra neye dikkat edeceğini değiştirmeliydi. Çocuklar da bu ipucuyla, devamını öğrenmeden önce birlikte tahmin yürütebiliyor.
+                    </p>
+                    <figure class="blog-figure-full">
+                        <img width="1000" height="1000" loading="lazy" src="Meridan-1000.webp" alt="Alexan, bilginin koruyucusu Meridan ile karşılaşıyor">
+                        <figcaption>Bilginin koruyucusu Meridan, Alexan'a bir kehaneti anlatıyor.</figcaption>
+                    </figure>
+                </section>
+
+                <section>
+                    <h2>Yapay zekâ, fantastik çocuk kitabımın editörlüğünde ve düzeltisinde bana nasıl yardım etti</h2>
+                    <p>
+                        Yapay zekâ bana dışarıdan ilk eleştirel bakışı sağladı. Kapsamlı bir dış editörlük için bütçem sınırlı olduğundan, kurguya, karakterlere ve dünyaya birkaç dil modeline baktırdım. Örneğin Alexan'ın kararları anlaşılır mı, bir karakterin geçmişi davranışını açıklıyor mu ve Mystiko'nun kuralları birkaç bölüm boyunca birbirini tutuyor mu, gibi sorulara odaklandık.
+                    </p>
+                    <p>
+                        Editörlüğün bu kısmında somut sorular, el yazması hakkında genel bir yargıdan daha çok işe yarıyor. Bir sahneyi sınamak için üç soru:
+                    </p>
+                    <ul>
+                        <li>Karakter bu noktada ne biliyor ve bunu nereden öğrendi?</li>
+                        <li>Tam şimdi harekete geçmesi için ne sebebi var?</li>
+                        <li>Sonraki bir kararın anlaşılır olması için bir ipucunu nereye daha önce yerleştirmeliyim?</li>
+                    </ul>
+                    <p>
+                        Düzeltide yazım, dil bilgisi ve noktalama söz konusu. Dil modelleri göze batan yerleri işaretleyip öneriler sunabiliyor. Bir cümlenin düzeltmeden sonra hâlâ karaktere uyup uymadığını ise çoğu zaman en iyi yüksek sesle okuyunca duyuyorum. Deneme okurlarının geri bildirimleri de bir sahnenin kâğıtta net görünüp okurken yine de soru bıraktığı yerleri fark etmeme yardımcı oldu.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Yapay zekâ yazarken nerede sınırlarına ulaştı</h2>
+                    <p>
+                        Yapay zekâ önerileri yazma tıkanıklıklarında bana yardımcı oldu ve sahnelerin atmosferini düşünmeye teşvik etti. Pek çok öneri o kadar genel kaldı ki karakterin kendine özgü sesi kayboluyordu. Yine de beni yeni fikirlere götürdüler; bu fikirleri kendim geliştirip uyguladım.
+                    </p>
+                    <p>
+                        Özellikle kişisel kararlarda ve duygusal dönüm noktalarında tepkileri kendim yazdım. Bunlar ilgili karaktere ve geçmişine uymalıydı. Yapay zekâ benim için bir düzeltme aracı olarak kaldı. Her sahnenin nasıl olacağını kendim belirledim.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Çocuklara cesaret ve affetme hakkında hangi düşünceleri vermek istedim</h2>
+                    <p>
+                        Bu kitapta cesaret, dostluk, kendini tanıma, kendini kabul etme, affetme ve merhamet temalarını işledim. Bunların parmak sallayarak değil, hikâyenin içinden doğması benim için önemliydi. Alexan'ın yolculuğunda karşılaştığı bazı bilgelikler:
+                    </p>
+                    <ul class="weisheiten-liste">
+                        <li><em>«Gerçek cesaret, kalbin titrese bile korkuna rağmen yürümeye devam ettiğinde ortaya çıkar.»</em></li>
+                        <li><em>«Cesaret, hiç korkmamak değil; tam da o anda bir sonraki adımı atmaya cüret etmektir.»</em></li>
+                        <li><em>«Zor durumdaki biri Riven gibi seni kendinden uzaklaştırsa bile, kaybolduğuna çoktan inanmış olsa da onu bırakmamak için güç bulmalısın.»</em></li>
+                        <li><em>«Gül ne kadar güzel olsa da yine de dikenleri vardır.»</em> Her şeyin iki yüzü vardır: İlk bakışta hoşumuza giden bir şeyin, ancak dikkatle bakınca fark ettiğimiz bir yanı olabilir.</li>
+                        <li><em>«Gerçek zafer, rakibine elini uzattığında kazanılır.»</em></li>
+                        <li><em>«Cesaret ve bilgelik gösterdin, ama merhamet de. Gerçek bir kahraman sadece savaşı değil, karşısındakinin kalbini de kazanır.»</em></li>
+                        <li><em>«Asla pes etme! Ancak o zaman neyin mümkün olduğunu anlarsın.»</em> «Asla pes etme!» beden eğitimi öğretmenimin hep söylediği sözdü. Bu iki kelime çocukluğumdan beri bana eşlik ediyor. İkinci cümleyi Alexan'ın hikâyesi için ekledim.</li>
+                    </ul>
+                    <p>
+                        Çocukların bu düşünceleri Alexan'ın kararlarında bulmasını istedim. Bu yüzden bilmecelere, sınavlara ve karşılaşmalara geniş yer verdim. Mücadeleler ve karanlık anlar da var, ama yaratıcılık, dostluk ve merhamet Alexan'ı yolculuğunda hep ileri taşıyor. Bu sırada kendine daha çok güvenmeyi nasıl öğrendiğini göstermek istedim.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Bu fantastik çocuk kitabı kimler için uygun</h2>
+                    <p>
+                        Mystiko yaklaşık 10 yaşından itibaren, büyülü dünyaları keşfetmeyi, bilmecelerde birlikte düşünmeyi ya da video oyunlarında ipuçlarını birleştirmeyi seven çocuklar için uygun. Zelda hayranları, giderek daha büyük bir sırrı keşfetme duygusunu tanıyabilir. Fantastik hikâye severler kehanetler ve büyülü eserlerle dolu kendine ait bir dünya bulur. Kendiliğinden pek okumayan çocuklar somut bir soruyla başlayabilir: Alexan neden hiçbir şey hatırlamıyor?
+                    </p>
+                    <p>
+                        Kitap öğretmenler için de uygun bir okuma olabilir. Sınıfta değerler üzerine konuşmak isteyenler hikâyede cesaret, dostluk, kendini tanıma, kendini kabul etme, affetme ve merhamet temalarını bulur. Bunlar ders cümlelerinde değil, Alexan'ın kararlarında saklı; birlikte üzerine düşünmek kolay. Kitap ayrıca merak uyandıran bölüm sonlarının bir hikâyeyi nasıl ileri taşıdığını göstermek için de iyi bir örnek. Her bölümün sonunda Alexan'ın hafızasından bir parça geri geliyor. Açık bir soruyu cevaplıyor ve aynı zamanda yenisini doğuruyor. Bu kurguyla tam olarak bunu istedim: Çocuklar bir sonraki anı parçasının ardında ne olduğunu kendileri öğrenmek istedikleri için okumaya devam etsin. Antolin'de 5. sınıftan itibaren yer alan kayıt ve <a href="Quiz_Alexan1.html">Mystiko bilgi yarışması</a> (Almanca) da okumayı derste desteklemeye yardımcı olur.
+                    </p>
+                    <p>
+                        Çocuğunuz, torununuz ya da yeğeniniz için bir kitap arıyorsanız, birkaç sayfayı ya da dinleme örneğini deneyin. Sonra birbirinize Alexan hakkında ne bildiğinizi ve sırada hangi sırrı çözmek istediğinizi sorun. Böylece hikâyenin çocuğun şu anki ilgi alanlarına uyup uymadığını anlarsınız.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Kitabı nasıl tasarladım ve kendim yayımladım</h2>
+                    <p>
+                        Dizgi için Microsoft Office deneyimimi kullandım ve sayfa düzenini kendim tasarladım. Klasik bir yayınevi yolu benim için planlaması zor olduğundan erkenden kendi kendine yayıncılığı seçtim. Dağıtımda iki şey benim için önemliydi: Amazon'da okurlara ulaşmak ve ailelerin kitabı kendi kitapçılarından da sipariş edebilmesini sağlamak.
+                    </p>
+                    <h3>Amazon KDP çevrimiçi satış için bana ne kazandırdı</h3>
+                    <p>
+                        Amazon KDP benim için özellikle erişimi ve kitabı Amazon reklamlarıyla daha görünür kılma imkânı nedeniyle ilginçti. Müşteri hizmetleriyle iyi deneyimlerim oldu. Yazım hataları gibi küçük düzeltmeler mevcut baskıda gönderilebiliyor. Önemli değişiklikler ise yeni bir baskı gerektiriyor; örneğin sayfa sayısı yüzde ondan fazla değiştiğinde. Amazon KDP, el yazması düzeltmeleri ve yeni baskı yayımlamak için ücret almıyor.
+                    </p>
+                    <h3>Kitapçılar için neden BoD'yi seçtim</h3>
+                    <p>
+                        BoD (Books on Demand) sayesinde fantastik çocuk kitabım kitapçılardan da sipariş edilebilir hâle geldi. Bu, kurulum ücretine değdi. Müşteri hizmetlerini yardımsever buldum. BoD'ye göre «Publish» paketi Almanya'da bir defalık 39 Euro, İsviçre'de 49 CHF tutuyor (Aralık 2026 itibarıyla). El yazmasını yayımladıktan sonra düzeltirseniz, bu BoD'de yeni bir baskı olarak işliyor. Bunun için seçilen paketin kurulum ücreti yeniden alınıyor. Değişikliğin kapsamına göre yeni bir ISBN de gerekebilir.
+                    </p>
+                    <figure class="blog-figure-full">
+                        <img width="1000" height="1000" loading="lazy" src="Sonnenschloss-1000.webp" alt="Mystiko'nun başkenti Celestira'ya bakan Alexan, arkadan görünüm">
+                        <figcaption>Alexan, Mystiko'nun başkenti Celestira'ya bakıyor.</figcaption>
+                    </figure>
+                    <h3>Takma adı neden erkenden belirlerdim</h3>
+                    <p>
+                        Bugün olsa ilk yayından önce kalıcı bir takma ad seçerdim. Ben J. D. Silberschweif adıyla yayımlıyorum. Yazar adını sonradan değiştirmek, platforma göre yeni bir baskı gerektirebilir. Buna kapakta, kendi web sitenizde ya da reklamlarda yapılacak pratik değişiklikler de ekleniyor. Özellikle birden fazla baskı ve format olduğunda bu hızla büyük bir iş yüküne dönüşüyor.
+                    </p>
+                    <p>
+                        Çocukluğunuzun çocuk kitaplarından aklınızda hangi değerler kaldı? Bana yazarsanız çok sevinirim. Mystiko'nun perde arkasına göz attığınız için teşekkür ederim.
+                    </p>
+                </section>
+
+                <br>
+                <p style="text-align: center;"><strong>İlk bölümü birlikte keşfedin.</strong></p>
+                <p style="font-size: 1.2rem; text-align: center;">
+                    <a href="tr/index.html#dinleme" style="color: var(--link-color); font-weight: bold; text-decoration: underline;">Dinleme örneklerine (Türkçe açıklamalı)</a>
+                </p>
+
+                <h2 style="font-family: 'Cinzel', serif; font-size: 1.4rem; text-align: center; margin-bottom: 25px; margin-top: 40px;">Diğer yazılarımı da okuyun:</h2>
+                <div class="blog-footer-nav">
+                    <a href="tr/zelda-gibi-cocuk-kitabi-nasil-dogdu.html" class="blog-footer-link">🎮 <strong>Kitabın doğuşu:</strong> Oyun kolundan Zelda gibi bir çocuk kitabına</a>
+                    <a href="tr/anime-cizimler-ve-mystiko-haritasi.html" class="blog-footer-link">🎨 <strong>Yapay zekâ çizimleri:</strong> Büyülü resimler ve Mystiko haritası nasıl oluştu</a>
+                    <a href="tr/zelda-gibi-sesli-oyun.html" class="blog-footer-link">🎵 <strong>Sesli kitabın doğuşu:</strong> Kulaklar için bir sinema filmi</a>
+                    <a href="tr/alexan-devam-kitaplari-2-4.html" class="blog-footer-link">🐉 <strong>Devamı:</strong> Alexan'ın hikâyesi 2. ve 4. ciltler arasında nasıl sürüyor</a>
+                    <a href="tr/ayana-masal-kitabi-prenses-tek-boynuzlu-at.html" class="blog-footer-link">🦄 <strong>Kitabın doğuşu:</strong> Cesur kızlar için büyülü bir masal</a>
+                    <a href="tr/ayana-sesli-masal.html" class="blog-footer-link">🎵 <strong>Sesli kitabın doğuşu:</strong> Kulaklar için bir masal</a>
+                    <a href="tr/ayana-korsan-deniz-kizi-sesli-masal.html" class="blog-footer-link">⚓ <strong>Sesli oyunun doğuşu:</strong> Ayana'nın korsan ve deniz kızı macerası</a>
+                    <a href="tr/kendi-kitabini-yayinlamak.html" class="blog-footer-link">📄 <strong>Kendi kendine yayıncılık:</strong> Çocuk kitabı yayımlamak, Amazon reklamları ve sesli kitap dağıtımı</a>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 14px 0 30px 0;">
+            <a href="tr/index.html" class="back-link">Kitaplara dön</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-branding"><a href="tr/index.html" style="color: var(--accent-gold); text-decoration: underline; text-underline-offset: 4px;">© 2025 J. D. Silberschweif</a></p>
+            <nav class="footer-nav">
+                <a href="tr/yazar-j-d-silberschweif.html">Hakkımda</a>
+                <a href="tr/index.html#blog">Blog</a>
+                <a href="impressum.html" lang="de">Impressum</a>
+                <a href="datenschutz.html">Gizlilik</a>
+                <a href="agb.html" lang="de">AGB</a>
+                <a href="kontakt.html">İletişim</a>
+                <a href="mit-ki-kinder-fantasy-abenteuer-buch-zelda.html" lang="de" hreflang="de">Deutsch</a>
+            </nav>
+            <div class="social-links social-links--footer" data-social></div>
+        </div>
+    </footer>
+<script>
+(function(){
+  function fmtTime(s){ if(!isFinite(s) || s < 0) s = 0; var m = Math.floor(s/60), sec = Math.floor(s%60); return m + ":" + (sec < 10 ? "0" : "") + sec; }
+  var ICON_PLAY  = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+  var ICON_PAUSE = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+  var ICON_FS    = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>';
+
+  // ---------- EIGENER AUDIO-PLAYER ----------
+  function enhanceAudio(){
+    Array.prototype.forEach.call(document.querySelectorAll("audio"), function(audio){
+      if (audio.dataset.cp) return; audio.dataset.cp = "1";
+      audio.removeAttribute("controls");
+      var wrap = document.createElement("div"); wrap.className = "cplayer";
+      audio.parentNode.insertBefore(wrap, audio); wrap.appendChild(audio);
+
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "cplayer-btn"; btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label", "Abspielen");
+      var body = document.createElement("div"); body.className = "cplayer-body";
+      var bar = document.createElement("div"); bar.className = "cplayer-bar";
+      var buffered = document.createElement("div"); buffered.className = "cplayer-buffered";
+      var played = document.createElement("div"); played.className = "cplayer-played";
+      var knob = document.createElement("div"); knob.className = "cplayer-knob";
+      bar.appendChild(buffered); bar.appendChild(played); bar.appendChild(knob);
+      var meta = document.createElement("div"); meta.className = "cplayer-meta";
+      var time = document.createElement("span"); time.className = "cplayer-time"; time.textContent = "0:00 / 0:00";
+      var right = document.createElement("div"); right.className = "cplayer-right";
+      var rate = document.createElement("button"); rate.type = "button"; rate.className = "cplayer-rate"; rate.textContent = "1×"; rate.setAttribute("aria-label", "Wiedergabe-Geschwindigkeit");
+      var mute = document.createElement("button"); mute.type = "button"; mute.className = "cplayer-mute"; mute.innerHTML = "🔊"; mute.setAttribute("aria-label", "Ton stummschalten");
+      right.appendChild(rate); right.appendChild(mute);
+      meta.appendChild(time); meta.appendChild(right);
+      body.appendChild(bar); body.appendChild(meta);
+      wrap.appendChild(btn); wrap.appendChild(body);
+
+      function updProg(){ var p = audio.duration ? (audio.currentTime/audio.duration*100) : 0; played.style.width = p + "%"; knob.style.left = p + "%"; }
+      function updBuf(){ try { if (audio.buffered.length){ var e = audio.buffered.end(audio.buffered.length-1); var p = audio.duration ? (e/audio.duration*100) : 0; buffered.style.width = p + "%"; } } catch(_){} }
+      function updTime(){ time.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration); }
+      function seek(x){ var r = bar.getBoundingClientRect(); var ratio = Math.min(1, Math.max(0, (x-r.left)/r.width)); if (audio.duration) audio.currentTime = ratio*audio.duration; }
+
+      btn.addEventListener("click", function(){ if (audio.paused) audio.play(); else audio.pause(); });
+      audio.addEventListener("play",  function(){ btn.innerHTML = ICON_PAUSE; btn.setAttribute("aria-label","Pause"); });
+      audio.addEventListener("pause", function(){ btn.innerHTML = ICON_PLAY;  btn.setAttribute("aria-label","Abspielen"); });
+      audio.addEventListener("loadedmetadata", updTime);
+      audio.addEventListener("timeupdate", function(){ updProg(); updTime(); });
+      audio.addEventListener("progress", updBuf);
+      audio.addEventListener("ended", function(){ played.style.width = "0%"; knob.style.left = "0%"; });
+
+      var drag = false;
+      bar.addEventListener("mousedown", function(e){ drag = true; seek(e.clientX); });
+      document.addEventListener("mousemove", function(e){ if (drag) seek(e.clientX); });
+      document.addEventListener("mouseup", function(){ drag = false; });
+      bar.addEventListener("click", function(e){ seek(e.clientX); });
+      bar.addEventListener("touchstart", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      bar.addEventListener("touchmove", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      rate.addEventListener("click", function(){ var r = [1,1.25,1.5,0.75]; var i = (r.indexOf(audio.playbackRate)+1)%r.length; if (i < 0) i = 0; audio.playbackRate = r[i]; rate.textContent = r[i] + "×"; });
+      mute.addEventListener("click", function(){ audio.muted = !audio.muted; mute.innerHTML = audio.muted ? "🔇" : "🔊"; });
+    });
+  }
+
+  // ---------- EIGENER VIDEO-PLAYER ----------
+  function enhanceVideo(){
+    Array.prototype.forEach.call(document.querySelectorAll("video.hoerbuch-video"), function(video){
+      if (video.dataset.cp) return; video.dataset.cp = "1";
+      video.removeAttribute("controls"); video.setAttribute("playsinline", "");
+      var wrap = document.createElement("div"); wrap.className = "vplayer paused";
+      video.parentNode.insertBefore(wrap, video); wrap.appendChild(video);
+
+      var overlay = document.createElement("button"); overlay.type = "button"; overlay.className = "vplayer-overlay"; overlay.setAttribute("aria-label", "Video abspielen");
+      overlay.innerHTML = '<span class="vplayer-bigplay">' + ICON_PLAY + '</span>'; wrap.appendChild(overlay);
+
+      var controls = document.createElement("div"); controls.className = "vplayer-controls";
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "vplayer-btn"; btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label", "Abspielen");
+      var bar = document.createElement("div"); bar.className = "cplayer-bar vplayer-bar";
+      var buffered = document.createElement("div"); buffered.className = "cplayer-buffered";
+      var played = document.createElement("div"); played.className = "cplayer-played";
+      var knob = document.createElement("div"); knob.className = "cplayer-knob";
+      bar.appendChild(buffered); bar.appendChild(played); bar.appendChild(knob);
+      var time = document.createElement("span"); time.className = "cplayer-time"; time.textContent = "0:00 / 0:00";
+      var fs = document.createElement("button"); fs.type = "button"; fs.className = "vplayer-btn vplayer-fs"; fs.innerHTML = ICON_FS; fs.setAttribute("aria-label", "Vollbild");
+      controls.appendChild(btn); controls.appendChild(bar); controls.appendChild(time); controls.appendChild(fs);
+      wrap.appendChild(controls);
+
+      function toggle(){ if (video.paused) video.play(); else video.pause(); }
+      function updProg(){ var p = video.duration ? (video.currentTime/video.duration*100) : 0; played.style.width = p + "%"; knob.style.left = p + "%"; }
+      function updBuf(){ try { if (video.buffered.length){ var e = video.buffered.end(video.buffered.length-1); var p = video.duration ? (e/video.duration*100) : 0; buffered.style.width = p + "%"; } } catch(_){} }
+      function updTime(){ time.textContent = fmtTime(video.currentTime) + " / " + fmtTime(video.duration); }
+      function seek(x){ var r = bar.getBoundingClientRect(); var ratio = Math.min(1, Math.max(0, (x-r.left)/r.width)); if (video.duration) video.currentTime = ratio*video.duration; }
+
+      overlay.addEventListener("click", toggle);
+      btn.addEventListener("click", toggle);
+      video.addEventListener("click", toggle);
+      video.addEventListener("play",  function(){ wrap.classList.add("playing"); wrap.classList.remove("paused"); btn.innerHTML = ICON_PAUSE; btn.setAttribute("aria-label","Pause"); });
+      video.addEventListener("pause", function(){ wrap.classList.remove("playing"); wrap.classList.add("paused"); btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label","Abspielen"); });
+      video.addEventListener("loadedmetadata", updTime);
+      video.addEventListener("timeupdate", function(){ updProg(); updTime(); });
+      video.addEventListener("progress", updBuf);
+
+      var drag = false;
+      bar.addEventListener("mousedown", function(e){ drag = true; seek(e.clientX); e.stopPropagation(); });
+      document.addEventListener("mousemove", function(e){ if (drag) seek(e.clientX); });
+      document.addEventListener("mouseup", function(){ drag = false; });
+      bar.addEventListener("click", function(e){ seek(e.clientX); e.stopPropagation(); });
+      bar.addEventListener("touchstart", function(e){ seek(e.touches[0].clientX); e.stopPropagation(); }, {passive:true});
+      bar.addEventListener("touchmove", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      fs.addEventListener("click", function(e){ e.stopPropagation();
+        if (document.fullscreenElement) { document.exitFullscreen(); }
+        else if (wrap.requestFullscreen) { wrap.requestFullscreen(); }
+        else if (video.webkitEnterFullscreen) { video.webkitEnterFullscreen(); }
+      });
+    });
+  }
+  
+  enhanceAudio();
+  enhanceVideo();
+})();
+</script>
+<script src="site.js?v=20261208"></script>
+</body>
+</html>
