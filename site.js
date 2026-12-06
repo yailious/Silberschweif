@@ -250,7 +250,10 @@
       var s = m.querySelector('source[src]');
       if (s) src = s.getAttribute('src');
     }
-    var datei = src.split('?')[0].split('/').pop() || 'unbekannt';
+    var datei = decodeURIComponent(src.split('?')[0].split('/').pop() || 'unbekannt');
+    // klarer Titel für GA4 (Liste unten in diesem Skript), sonst Dateiname
+    var t = window.SB_MEDIENTITEL && window.SB_MEDIENTITEL[datei];
+    if (t) return t[0];
     return datei.replace(/\.[a-z0-9]+$/i, '');
   }
 
@@ -314,7 +317,7 @@
     'Band1Kapitel2.mp3': ['Alexan1 Kapitel2 Standard', A1, C1],
     'Band1Kapitel2cine.mp4': ['Alexan1 Kapitel2 Hörspiel', A1, C1],
     'Band1Kapitel6.mp4': ['Alexan1 Kapitel6 Hörspiel', A1, C1],
-    'Band1Kapitel8.mp4': ['Alexan1 Kapitel8 Hörspiel', A1, C1],
+    'Alexan1Vulkan.mp4': ['Alexan1 Vulkan Hörspiel', A1, C1],
     'Ayana1Cine2.mp3': ['Ayana1 Kapitel2 Hörspiel', Y1, CY1],
     'Ayana1Kapitel3Standard.mp3': ['Ayana1 Kapitel3 Standard', Y1, CY1],
     'Ayana1Cine3.mp4': ['Ayana1 Kapitel3 Hörspiel', Y1, CY1],
@@ -322,6 +325,7 @@
     'Ayana2Cine2.mp3': ['Ayana2 Kapitel2 Hörspiel', Y2, CY2],
     'Ayana2Cine4.mp4': ['Ayana2 Kapitel4 Hörspiel', Y2, CY2]
   };
+  window.SB_MEDIENTITEL = T; // auch für die GA4-Meldung (medien_name)
   function name(el) {
     var s = el.currentSrc || el.src || (el.querySelector('source') || {}).src || '';
     return decodeURIComponent(s.split('?')[0].split('/').pop());
