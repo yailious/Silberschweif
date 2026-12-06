@@ -3195,3 +3195,11 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 @media (max-width:640px){.kauf-schwebend--duo{right:12px;}.kauf-schwebend--duo a{font-size:.88rem;padding:11px 14px;}}
 @media (prefers-reduced-motion:reduce){.kauf-schwebend--duo{transition:none;}.start-gratis,.kauf-schwebend--duo a{animation:none;}}
 @media (max-width:400px){.shop-logos-reihe{gap:16px 14px;}}
+
+/* ===== Blog: zwei Hinweisboxen nebeneinander (Inhalt und Fragen) ===== */
+.blog-hinweis-duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:25px 0;}
+.blog-hinweis-box{background:rgba(45,27,78,.06);border:1px solid var(--accent-gold);border-radius:10px;padding:16px 18px;}
+.blog-content .blog-hinweis-box h3{margin:0 0 10px;font-size:1.05rem;}
+.blog-content .blog-hinweis-box ul{margin:0;}
+.blog-content .blog-hinweis-box li{margin-bottom:6px;}
+@media (max-width:768px){.blog-hinweis-duo{grid-template-columns:1fr;}}
