@@ -3216,3 +3216,9 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 
 /* ===== Gratis-Kachel: kurzer Hinweis zum Lemon-Formular ===== */
 .preis-card p.gratis-info{font-family:'Montserrat',sans-serif;font-size:.78rem;line-height:1.4;color:#555;margin:10px 4px 0;}
+
+/* ===== Gratis-Kachel: Button wie oben, Sprungziel ===== */
+#gratis-download{scroll-margin-top:110px;}
+.preis-card a.gratis-gleich{font-family:'Montserrat',sans-serif;font-size:.95rem;font-weight:700;border-radius:30px;padding:12px 18px;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
