@@ -3213,3 +3213,6 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 .autorenwebseite-checkliste label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;}
 .autorenwebseite-checkliste input[type="checkbox"]{flex:0 0 auto;width:20px;height:20px;margin-top:2px;accent-color:#b8860b;cursor:pointer;}
 .autorenwebseite-checkliste label:has(input:checked){color:#777;text-decoration:line-through;}
+
+/* ===== Gratis-Kachel: kurzer Hinweis zum Lemon-Formular ===== */
+.preis-card p.gratis-info{font-family:'Montserrat',sans-serif;font-size:.78rem;line-height:1.4;color:#555;margin:10px 4px 0;}
