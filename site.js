@@ -310,17 +310,17 @@
   var A1 = 'Alexan: Das Geheimnis von Mystiko', Y1 = 'Ayanas Abenteuer im Zauberwald', Y2 = 'Ayanas Abenteuer: Der Schatz der Freundschaft';
   var C1 = 'CoverAlexanneu-400.webp', CY1 = 'Cover_Ayana_NEU-400.webp', CY2 = 'Cover_Ayana2-400.webp';
   var T = {
-    'Band1Kapitel1.mp3': ['Alexan Band 1, Kapitel 1: Das Erwachen in der Dunkelheit (Hörbuch Standard)', A1, C1],
-    'Band1Kapitel2.mp3': ['Alexan Band 1, Kapitel 2 (Hörbuch Standard)', A1, C1],
-    'Band1Kapitel2cine.mp4': ['Alexan Band 1, Kapitel 2 (Hörspiel cineastisch)', A1, C1],
-    'Band1Kapitel6.mp4': ['Alexan Band 1, Kapitel 6: Der Drache (Hörspiel cineastisch)', A1, C1],
-    'Band1Kapitel8.mp4': ['Alexan Band 1, Kapitel 8: Der Vulkan (Hörspiel cineastisch)', A1, C1],
-    'Ayana1Cine2.mp3': ['Ayana Band 1, Kapitel 2: Verloren und neue Freunde (Hörspiel cineastisch)', Y1, CY1],
-    'Ayana1Kapitel3Standard.mp3': ['Ayana Band 1, Kapitel 3: Mutige Ayana und der Sternen-Hirsch (Hörbuch Standard)', Y1, CY1],
-    'Ayana1Cine3.mp4': ['Ayana Band 1, Kapitel 3: Mutige Ayana und der Sternen-Hirsch (Hörspiel cineastisch)', Y1, CY1],
-    'Ayana2Standard2.mp3': ['Ayana Band 2, Kapitel 2: Neue Freunde (Hörbuch Standard)', Y2, CY2],
-    'Ayana2Cine2.mp3': ['Ayana Band 2, Kapitel 2: Neue Freunde (Hörspiel cineastisch)', Y2, CY2],
-    'Ayana2Cine4.mp4': ['Ayana Band 2, Kapitel 4: Der Krake (Hörspiel cineastisch)', Y2, CY2]
+    'Band1Kapitel1.mp3': ['Alexan1 Kapitel1 Standard', A1, C1],
+    'Band1Kapitel2.mp3': ['Alexan1 Kapitel2 Standard', A1, C1],
+    'Band1Kapitel2cine.mp4': ['Alexan1 Kapitel2 Hörspiel', A1, C1],
+    'Band1Kapitel6.mp4': ['Alexan1 Kapitel6 Hörspiel', A1, C1],
+    'Band1Kapitel8.mp4': ['Alexan1 Kapitel8 Hörspiel', A1, C1],
+    'Ayana1Cine2.mp3': ['Ayana1 Kapitel2 Hörspiel', Y1, CY1],
+    'Ayana1Kapitel3Standard.mp3': ['Ayana1 Kapitel3 Standard', Y1, CY1],
+    'Ayana1Cine3.mp4': ['Ayana1 Kapitel3 Hörspiel', Y1, CY1],
+    'Ayana2Standard2.mp3': ['Ayana2 Kapitel2 Standard', Y2, CY2],
+    'Ayana2Cine2.mp3': ['Ayana2 Kapitel2 Hörspiel', Y2, CY2],
+    'Ayana2Cine4.mp4': ['Ayana2 Kapitel4 Hörspiel', Y2, CY2]
   };
   function name(el) {
     var s = el.currentSrc || el.src || (el.querySelector('source') || {}).src || '';
