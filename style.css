@@ -3203,3 +3203,13 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 .blog-content .blog-hinweis-box ul{margin:0;}
 .blog-content .blog-hinweis-box li{margin-bottom:6px;}
 @media (max-width:768px){.blog-hinweis-duo{grid-template-columns:1fr;}}
+
+/* ===== Blog: einzelne Hinweisbox und Checkliste zum Abhaken ===== */
+.blog-hinweis-einzeln{margin:20px 0 25px;}
+.blog-content .blog-hinweis-box p{margin:0 0 8px;}
+.blog-content ul.autorenwebseite-checkliste{padding-left:0;}
+.blog-content ul.autorenwebseite-checkliste li::before{content:none;}
+.autorenwebseite-checkliste li{margin-bottom:10px;}
+.autorenwebseite-checkliste label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;}
+.autorenwebseite-checkliste input[type="checkbox"]{flex:0 0 auto;width:20px;height:20px;margin-top:2px;accent-color:#b8860b;cursor:pointer;}
+.autorenwebseite-checkliste label:has(input:checked){color:#777;text-decoration:line-through;}
