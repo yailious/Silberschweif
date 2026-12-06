@@ -85,6 +85,11 @@ window.addEventListener('load', function() {
   "sameAs": ["https://www.youtube.com/@J.D.Silberschweif"]
 }
 </script>
+<style>
+  /* Expertenstimmen: 4 nebeneinander, Tablet 2, Handy 1 */
+  @media (min-width: 1000px) { .proof-section .proof-inner { max-width: 1240px; } .proof-section .proof-grid { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 620px) and (max-width: 999px) { .proof-section .proof-grid { grid-template-columns: repeat(2, 1fr); } }
+</style>
 </head>
 <body class="home">
 
@@ -498,6 +503,12 @@ window.addEventListener('load', function() {
           <span class="proof-quote-mark" aria-hidden="true">"</span>
           <p>Musik und Effekte sind kein Gimmick, sondern ein integraler Bestandteil des Storytellings. Ein normales Hörbuch berichtet von Magie, dieses Hörspiel lässt sie aktiv fühlen.</p>
           <cite>Fachlektorat, Hörbuchproduktion (Ayana Band 1)</cite>
+        </div>
+
+        <div class="proof-card">
+          <span class="proof-quote-mark" aria-hidden="true">"</span>
+          <p>Eine packende Abenteuergeschichte mit atemberaubendem Unterwasser-Setting, die Spannung, Humor und emotionale Tiefe perfekt vereint. Besonders Klick-Klack wird schnell zum absoluten Liebling. Durch den Kontrast zwischen Ayanas Freunden und den Piraten vermittelt die Geschichte die Botschaft von Zusammenhalt statt Egoismus, ergänzt durch eine kindgerechte und nachhaltig einprägsame Szene mit einer Schildkröte und Plastikmüll.</p>
+          <cite>Lektoratsbewertung, Kinder- und Jugendliteratur (Ayana Band 2)</cite>
         </div>
 
       </div>
