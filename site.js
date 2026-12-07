@@ -341,3 +341,40 @@
     navigator.mediaSession.metadata = new MediaMetadata({ title: t[0], artist: 'J. D. Silberschweif', album: t[1], artwork: [{ src: bild, sizes: '400x566', type: 'image/webp' }] });
   }, true);
 })();
+
+/* Karte gross anzeigen (Lightbox). Ohne JavaScript öffnet der Link das Bild in einem neuen Fenster. */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a.karte-gross') : null;
+    if (!a) return;
+    e.preventDefault();
+    var img = a.querySelector('img');
+    var box = document.createElement('div');
+    box.className = 'karte-lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', img ? img.alt : 'Karte');
+    var gross = document.createElement('img');
+    gross.src = (img && img.currentSrc) || a.href;
+    gross.alt = img ? img.alt : '';
+    var zu = document.createElement('button');
+    zu.type = 'button';
+    zu.className = 'karte-lightbox-zu';
+    zu.setAttribute('aria-label', 'Schliessen');
+    zu.textContent = '×';
+    box.appendChild(gross);
+    box.appendChild(zu);
+    document.body.appendChild(box);
+    document.body.style.overflow = 'hidden';
+    zu.focus();
+    function schliessen() {
+      box.remove();
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', taste);
+      a.focus();
+    }
+    function taste(ev) { if (ev.key === 'Escape') schliessen(); }
+    box.addEventListener('click', schliessen);
+    document.addEventListener('keydown', taste);
+  });
+})();

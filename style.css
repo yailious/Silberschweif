@@ -3222,3 +3222,16 @@ a.kauf-knopf:focus-visible,a.kauf-schwebend:focus-visible{outline:3px solid var(
 .preis-card a.gratis-gleich{font-family:'Montserrat',sans-serif;font-size:.95rem;font-weight:700;border-radius:30px;padding:12px 18px;}
 html{scroll-behavior:smooth;}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+
+/* ===== Karte von Mystiko (Startseiten DE/TR) mit Lightbox ===== */
+.mystiko-karte{max-width:900px;width:100%;margin:30px auto;padding:0 16px;box-sizing:border-box;text-align:center;}
+.blog-content .mystiko-karte{padding:0;margin:25px auto;}
+.mystiko-karte a.karte-gross{display:block;cursor:zoom-in;}
+.mystiko-karte img{display:block;width:100%;height:auto;border-radius:10px;border:2px solid var(--accent-gold);box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .3s ease,box-shadow .3s ease;}
+.mystiko-karte a.karte-gross:hover img{transform:scale(1.01);box-shadow:0 10px 26px rgba(212,175,55,.35);}
+.mystiko-karte figcaption{font-family:'Montserrat',sans-serif;font-size:1rem;line-height:1.5;margin-top:12px;}
+.karte-lightbox{position:fixed;inset:0;z-index:10000;background:rgba(10,5,20,.92);display:flex;align-items:center;justify-content:center;padding:2vh 2vw;box-sizing:border-box;cursor:zoom-out;}
+.karte-lightbox img{max-width:96vw;max-height:96vh;width:auto;height:auto;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.6);}
+.karte-lightbox-zu{position:absolute;top:12px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid var(--accent-gold);background:rgba(26,11,46,.85);color:#f7e08f;font-size:28px;line-height:1;cursor:pointer;}
+.karte-lightbox-zu:focus-visible{outline:3px solid #f7e08f;outline-offset:2px;}
+#main > .mystiko-karte figcaption{color:#f3e7c9;}
