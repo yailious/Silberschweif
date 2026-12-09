@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <base href="/">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yapay zekâ ile web sitesi yapmak: Kodlama bilmeden yazar sitesi</title>
+    <meta name="description" content="Kodlama bilmeden yapay zekâ ile yazar sitesi nasıl kurdum: GitHub Pages ile ücretsiz barındırma, yazarlar için SEO ve sesli kitabı kendim satma deneyimim.">
+    <link rel="canonical" href="https://silberschweif.ch/tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html">
+    <link rel="alternate" hreflang="tr" href="https://silberschweif.ch/tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html">
+    <link rel="alternate" hreflang="de" href="https://silberschweif.ch/homepage-mit-ki-erstellen-selfpublishing-hoerbuecher.html">
+    <link rel="alternate" hreflang="x-default" href="https://silberschweif.ch/homepage-mit-ki-erstellen-selfpublishing-hoerbuecher.html">
+
+<link rel="preload" as="image" href="BannerSilberschweif-2048.webp" imagesrcset="BannerSilberschweif-800.webp 800w, BannerSilberschweif-1280.webp 1280w, BannerSilberschweif-2048.webp 2048w" imagesizes="(max-width: 1200px) 100vw, 1200px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="fonts/8vIJ7ww63mVu7gt79mT7.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261207c">
+<!-- Favicons für alle Browser und Auflösungen -->
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+<!-- Für Apple-Geräte & Smartphones -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">	
+    
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Yapay zekâ ile web sitesi yapmak: Kodlama bilmeden yazar sitesi">
+    <meta property="og:description" content="Kodlama bilmeden yapay zekâ ile yazar sitesi nasıl kurdum: GitHub Pages ile ücretsiz barındırma, yazarlar için SEO ve sesli kitabı kendim satma deneyimim.">
+    <meta property="og:image" content="https://silberschweif.ch/Karte-Mystiko-Farbe.jpg">
+    <meta property="og:url" content="https://silberschweif.ch/tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="tr_TR">
+    
+    <!-- Twitter/X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yapay zekâ ile web sitesi yapmak: Kodlama bilmeden yazar sitesi">
+    <meta name="twitter:description" content="Kodlama bilmeden yapay zekâ ile yazar sitesi nasıl kurdum: GitHub Pages ile ücretsiz barındırma, yazarlar için SEO ve sesli kitabı kendim satma deneyimim.">
+    <meta name="twitter:image" content="https://silberschweif.ch/Karte-Mystiko-Farbe.jpg">
+
+
+<!-- Cookie Consent (DSGVO-konform, 2-Layer) -->
+<script>
+function loadGTM() {
+  // GTM nur auf der echten Domain laden (nicht bei localhost, 127.0.0.1, file://)
+  if (location.hostname !== 'silberschweif.ch' && location.hostname !== 'www.silberschweif.ch') {
+    console.log('GTM deaktiviert (Testumgebung)');
+    return;
+  }
+  if (document.getElementById('gtm-script')) return;
+  var s = document.createElement('script');
+  s.id = 'gtm-script';
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P3X2MJ86';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+}
+function setCookieConsent(status) {
+  var d = new Date();
+  d.setFullYear(d.getFullYear() + 1);
+  document.cookie = 'cookie_consent=' + status + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+}
+function getCookieConsent() {
+  var match = document.cookie.match(/cookie_consent=([^;]+)/);
+  return match ? match[1] : null;
+}
+function acceptAll() {
+  setCookieConsent('allow');
+  loadGTM();
+  closeBanner();
+  closeModal();
+}
+function denyAll() {
+  setCookieConsent('deny');
+  closeBanner();
+  closeModal();
+}
+function saveSelection() {
+  var cb = document.getElementById('cb-marketing');
+  if (cb && cb.checked) {
+    acceptAll();
+  } else {
+    denyAll();
+  }
+}
+function openSettings() {
+  document.getElementById('consent-settings-modal').style.display = 'flex';
+}
+function closeModal() {
+  var m = document.getElementById('consent-settings-modal');
+  if (m) m.style.display = 'none';
+}
+function closeBanner() {
+  var b = document.getElementById('consent-banner');
+  if (b) b.style.display = 'none';
+}
+window.addEventListener('load', function() {
+  var status = getCookieConsent();
+  if (status === 'allow') { loadGTM(); return; }
+  if (status === 'deny') return;
+  document.getElementById('consent-banner').style.display = 'block';
+});
+</script>
+
+</head>
+<body>
+<a href="tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html#main" class="skip-link">İçeriğe geç</a>
+<!-- Cookie Banner (Layer 1) -->
+<div id="consent-banner" class="cb-bar" style="display:none;">
+  <div class="cb-bar-inner">
+    <span class="cb-msg">🍪 Bu web sitesi, alışveriş deneyiminizi iyileştirmek için çerez kullanır.</span>
+    <div class="cb-actions">
+      <button class="cb-btn-ok" onclick="acceptAll()">Tamam</button>
+      <button class="cb-btn-settings" onclick="openSettings()">Ayarlar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie Einstellungen (Layer 2) -->
+<div id="consent-settings-modal" class="cb-modal-overlay" style="display:none;">
+  <div class="cb-modal">
+    <h3 class="cb-modal-title">🍪 Çerez ayarları</h3>
+    <p class="cb-modal-text">Hangi çerezlere izin vermek istediğinizi buradan seçebilirsiniz.</p>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" checked disabled>
+        <strong>Gerekli</strong>
+      </label>
+      <span class="cb-desc">Web sitesinin temel işlevi için. Her zaman etkin.</span>
+    </div>
+    <div class="cb-option">
+      <label class="cb-label">
+        <input type="checkbox" id="cb-marketing" checked>
+        <strong>Pazarlama ve analiz</strong>
+      </label>
+      <span class="cb-desc">Alışveriş deneyiminizi iyileştirmemize yardımcı olur.</span>
+    </div>
+    <div class="cb-modal-actions">
+      <button class="cb-btn-ok" onclick="saveSelection()">Seçimi kaydet</button>
+      <button class="cb-btn-deny" onclick="denyAll()">Tümünü reddet</button>
+    </div>
+    <a class="cb-privacy-link" href="https://silberschweif.ch/datenschutz.html">Gizlilik politikası (Almanca)</a>
+  </div>
+</div>
+
+    <div class="main-container">
+        <!-- HEADER BANNER -->
+<div class="banner-container" style="position: relative;">
+    <div class="sprachwahl" style="position: absolute; top: 12px; right: 12px; z-index: 5;"><style>.sprachwahl a{display:flex;align-items:center;gap:8px;height:34px;box-sizing:border-box;padding:0 15px 0 6px;border-radius:999px;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%);color:#1a0b2e;font-family:'Montserrat',sans-serif;font-size:.9rem;font-weight:700;line-height:1;letter-spacing:.3px;text-decoration:none;border:1px solid #f7e08f;box-shadow:0 3px 12px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .2s,box-shadow .2s,filter .2s}.sprachwahl a:hover,.sprachwahl a:focus-visible{transform:translateY(-1px);filter:brightness(1.08);box-shadow:0 5px 16px rgba(212,175,55,.55),inset 0 1px 0 rgba(255,255,255,.6)}.sprachwahl svg{display:block;flex-shrink:0}</style><a href="homepage-mit-ki-erstellen-selfpublishing-hoerbuecher.html" lang="de" hreflang="de"><svg width="22" height="22" viewBox="0 0 30 30" aria-hidden="true" focusable="false" style="display:block;flex-shrink:0;"><circle cx="15" cy="15" r="14.5" fill="#DA291C" stroke="#1a0b2e" stroke-width="1.5"/><rect x="12.5" y="7" width="5" height="16" fill="#fff"/><rect x="7" y="12.5" width="16" height="5" fill="#fff"/></svg><span>Deutsch</span></a></div>
+    <img sizes="(max-width: 1200px) 100vw, 1200px" srcset="BannerSilberschweif-800.webp 800w, BannerSilberschweif-1280.webp 1280w, BannerSilberschweif-2048.webp 2048w" fetchpriority="high" width="2048" height="1152" src="BannerSilberschweif-2048.webp"
+         alt="J. D. Silberschweif'in fantastik çocuk kitapları ve masal kitapları"
+         class="banner-img"
+         decoding="async">
+  </div>
+
+        <!-- NAVIGATION UNTER DEM BANNER -->
+        <nav class="blog-nav-bar">
+            <a href="tr/kitap-yayinlatmak-kendi-kitabini-yayinlamak-amazon-kdp.html" class="nav-left">&laquo; Önceki yazı</a>
+            <a href="tr/index.html#blog" class="nav-center">Tüm yazılar</a>
+            <a href="tr/index.html" class="nav-right">Sonraki yazı &raquo;</a>
+        </nav>
+
+        <div id="main" role="main" class="content-wrapper">
+            <div class="blog-content">
+                <p style="font-size: 0.85rem; color: #666; margin-bottom: 5px;">⏱️ Okuma süresi: 22 dk. · 6 Aralık 2026</p>
+                <h1 class="blog-titel" data-icon="💻">Kodlama bilmeden yapay zekâ ile web sitesi yapmak: Yazar olarak yolculuğum</h1>
+
+                <section>
+                    <div class="blog-hinweis-box blog-hinweis-einzeln">
+                        <h3>Bu yazıda</h3>
+                        <ul>
+                            <li><a href="tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html#nasil-basladi">Antolin testinden kendi yazar siteme nasıl ulaştım</a> ve ChatGPT, Gemini ve Claude'a hangi görevleri verdim.</li>
+                            <li><a href="tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html#kurulumum">Windows ve GitHub Pages ile kurulumum nasıl işledi</a>, ne kadara mal oldu ve dinleme örnekleri ile videolar nerede duruyordu.</li>
+                            <li><a href="tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html#yazarlar-icin-seo">Yazarlar için SEO'yu nasıl uyguladım</a>, arama terimlerinden dosya adlarına ve alt metinlere kadar.</li>
+                            <li><a href="tr/yapay-zeka-ile-web-sitesi-yapmak-yazar-sitesi.html#sesli-kitap-satmak">Sesli kitaplarımı nasıl kendim sattım ve sonraki ciltler için okur kazandım</a>, ücretler, e-posta otomasyonu ve ücretsiz sesli oyun dahil.</li>
+                        </ul>
+                    </div>
+                    <p>Kitabını kendi yayımlamak ve pazarlamak isteyen biri Amazon üzerinden satış yapabilir. Ben bunun ötesinde, ebeveynlerin dinleme örneklerini dinleyebileceği, sesli oyunlarımı doğrudan satın alabileceği ve çocuk kitaplarımın arkasındaki dünyalar hakkında daha fazla bilgi edinebileceği bir yer istiyordum. Bu yüzden site oluşturucu kullanmadan ve kodlama bilmeden yapay zekâ ile web sitesi yapmak istedim. Yapıyı adım adım sohbette bana açıklattım.</p>
+                    <p>Yazar sitem silberschweif.ch, kendi aramalarıma göre birçok terimde Google'ın ilk sayfasında çıkıyor. İlk kurulumumun sürekli masrafları makul kaldı. Burada nasıl başladığımı, yapay zekânın hangi görevleri üstlendiğini ve neleri kendim karar verip kontrol etmem gerektiğini gösteriyorum. Kitap, tutarlar ve hukuki noktalar İsviçre ve Almanca konuşulan pazara göre.</p>
+                    <p>Kitaplarımı iki platform üzerinden nasıl yayımladığımı <a href="tr/kitap-yayinlatmak-kendi-kitabini-yayinlamak-amazon-kdp.html">Amazon KDP ve BoD ile kendi kitabını yayınlamak</a> yazımda ayrıntılı olarak anlatıyorum.</p>
+                </section>
+                <section id="nasil-basladi">
+                    <h2>Her şey nasıl başladı: <span lang="de">Antolin</span> testinden kendi web siteme</h2>
+                    <p>İlk web sitem yeğenim için hazırladığım bir testti. O zamanlar web siteleri konusunda hiç deneyimim yoktu ama teknolojiye büyük bir merakım vardı. 16 yaşında ilk bilgisayarımı kendim topladım ve kurdum. O günden beri teknolojinin nasıl çalıştığıyla tutkuyla ilgileniyorum ve iş hayatımda da bir BT uzmanı oldum.</p>
+                    <p>İlk sohbetler anlamakla ilgiliydi. Yapay zekâya bir web sitesinin nasıl kurulduğunu, barındırmanın (hosting) ne demek olduğunu ve hangi dosyaların birlikte çalıştığını sordum. Bu temellerle ChatGPT'de ilk HTML sayfamı oluşturdum.</p>
+                    <p>Test, Zelda gibi fantastik çocuk kitabım <a href="tr/index.html"><span lang="de">ALEXAN</span></a> hakkındaydı. Yeğenim okurken neleri anladığını kontrol edebiliyor ve Antolin testine hazırlanabiliyordu. Antolin, Almanca konuşulan ülkelerde birçok okulun kullandığı bir okuma platformu. Bu tür testleri kitaplarım için kendim hazırladım. Alıştırma sayfasını GitHub'da yayımladım, böylece yeğenim onu annesinin telefonunda açabildi.</p>
+                    <h3><span lang="de">Antolin</span> testlerimi nasıl hazırladım</h3>
+                    <p>Bir Antolin testi için kendi soru setinizi hazırlayıp incelemeye gönderebilirsiniz. Antolin'in düzeltme ekibi taslağı kontrol eder ve kriterlere uyuyorsa yayımlar. Bunu çocuk ve gençlik kitabı yazarlarına tavsiye edebilirim. Birçok okulda çocuklar Antolin kullanıyor ve özellikle testi olan kitapları arıyor.</p>
+                    <p>İzlediğim yol şöyle:</p>
+                    <ol class="blog-ol">
+                        <li>Yapay zekâya Antolin kılavuzunu veriyor ve testin hangi yaş grubu için olduğunu söylüyorum.</li>
+                        <li>İsteyen kendi kitap metnini de verip soru önerileri alabilir. Soruları ve cevapları kendiniz de yazabilir, ardından yapay zekâya kılavuza uyup uymadıklarını kontrol ettirebilirsiniz.</li>
+                        <li>Soruların, cevapların ve çözüm önerilerinin doğru olup olmadığını kitaba bakarak kontrol ediyor, kuralları gözden geçiriyor ve bitmiş taslağı Antolin'e gönderiyorum.</li>
+                    </ol>
+                    <p>Küçük çocuklar için kısa ve kolay anlaşılır sorular ve cevaplarla çalışıyorum. Daha büyük okurlarda gereklilikler test türüne bağlı. Burada üç noktaya dikkat ediyorum.</p>
+                    <ul>
+                        <li>Sorular içerik olarak daha zorlayıcı.</li>
+                        <li>Soru cümleleri daha uzun.</li>
+                        <li>İfadeler Antolin kılavuzundaki kurallara uyuyor.</li>
+                    </ul>
+                    <p>Tam da bu noktada yapay zekâ işimi çok kolaylaştırdı.</p>
+                    <h3>Test neden bir yazar sitesine dönüştü</h3>
+                    <p>Yazar sitesinin asıl çıkış noktası sesli oyunlarımı doğrudan satmaktı. İncelediğim dağıtım seçeneklerinin birçoğunda, müzik ve ses efektleriyle emek verilerek hazırlanmış MP3 versiyonlarım ilgili kurallara uymuyordu. Kurallar platforma ve dağıtım ortağına göre değişiyor. Bu yüzden sesli oyunlarım için kendi satış imkânımı yaratmak istedim.</p>
+                    <p>Gemini'nin ücretsiz sürümüyle ilk çalışan web sitesini kurdum. Emeğin büyük kısmını renk düzenine ve tasarıma harcadım. Hatalar çoğalınca ve bazı istekler karşılanmadan kalınca Claude'a geçtim. Hangi yapay zekâ araçlarının çıktığını, güçlü yanlarının neler olduğunu ve hangi çalışma yöntemlerinin işe yaradığını düzenli olarak takip ediyorum. Programlama görevlerim için Claude'a geçmek işe yaradı.</p>
+                </section>
+                <section id="site-olusturucu-olmadan">
+                    <h2>1. Site oluşturucu olmadan yapay zekâ ile web sitesi yapmak</h2>
+                    <p>Web sitem HTML ve CSS dosyalarından oluşuyor. HTML içeriği ve yapıyı belirler. style.css dosyasında ise örneğin renkler, yazı tipleri ve boşluklar yer alır. Kodu yapay zekâ yazdı. Ben sayfanın nasıl görünmesi ve çalışması gerektiğini anlattım ve sonucu tarayıcıda kontrol ettim.</p>
+                    <p>Wix veya Squarespace gibi site oluşturucularla hızlıca çekici bir web sitesi yapabilirsiniz. Pakete ve özelliklere göre aylık ücretler çıkabilir. Daha sonra başka bir hizmete geçerken ne kadarının dışa aktarılabileceği sağlayıcıya bağlı. Benim yöntemimde HTML ve CSS dosyaları kendi klasörümde duruyor ve gerekirse başka bir barındırma hizmetine taşınabiliyor.</p>
+                    <p>Yapay zekâ ile web sitesi yapmak istiyorsanız, başlangıç için tek bir sayfa yeterli. Testim küçüktü ve somut bir amacı vardı. Onun sayesinde yerel bir dosyanın, birinin telefonda açabileceği bir sayfaya nasıl dönüştüğünü anlayabildim.</p>
+                </section>
+                <section id="kurulumum">
+                    <h2>2. Windows klasörü ve GitHub Pages ile kurulumum</h2>
+                    <p>İlk web sitemin tamamı Windows'ta bir klasörde duruyordu. İçinde tüm HTML sayfaları, ortak style.css, resimler, tarayıcı sekmesi için favicon ve MP3 olarak kısa dinleme örnekleri vardı. GitHub çevrim içi sürümün saklandığı yerdi, GitHub Pages ise dosyaları kendi alan adım altında yayınlıyordu.</p>
+                    <p>Statik bir web sitesini ücretsiz barındırmak istiyorsanız, GitHub Pages ücretsiz pakette herkese açık depolar (repository) için bunu sunuyor. Barındırma için ayrıca bir ücret ödemedim. Bu kurulumda gerekli tek sürekli masraf kendi alan adınız. Uygun fiyatlı standart bir alan adı için uzantıya ve sağlayıcıya göre yılda yaklaşık 5 ila 15 Euro hesaplayabilirsiniz. Yenileme fiyatına dikkat edin, çünkü ilk yıl çoğu zaman daha ucuz. Claude aboneliğim isteğe bağlı olarak eklendi. GitHub Pages, hizmetin bir çevrim içi mağaza ya da ağırlıklı olarak ticari işlemlere yönelik bir site için kullanılmasını hariç tutuyor. Benim satış işlemlerim Lemon Squeezy üzerinden yürüyordu. Barındırmanın uygun olup olmadığında sitenin amacı da önemli.</p>
+                    <h3>Bir değişikliği nasıl yayına aldım</h3>
+                    <p>Bir değişiklikte önce yerel sürümü düzenleyip tarayıcıda kontrol ettim. Ancak ondan sonra GitHub'a yükledim.</p>
+                    <ol class="blog-ol">
+                        <li>İlgili HTML dosyasını ve style.css'i sohbete yükledim. Sonra hangi yeri değiştirmek istediğimi anlattım.</li>
+                        <li>Yapay zekâ düzeltilmiş kodu verdi ve çoğu zaman onu tam olarak nereye yapıştırmam gerektiğini söyledi.</li>
+                        <li>Kodu yerel dosyama yapıştırdım, dosyayı tarayıcıda açtım ve değişikliği kontrol ettim.</li>
+                        <li>Sonuç uygun olunca değişen dosyayı GitHub deposuna kopyaladım. Kısa süre sonra değişiklik yayındaydı.</li>
+                    </ol>
+                    <h3>Dinleme örneklerini ve videoları nasıl ekledim</h3>
+                    <p>Kısa dinleme örneklerini doğrudan GitHub'a koyabildim. Tarayıcı üzerinden yüklemede GitHub dosya başına 25 MiB'a, yani yaklaşık 26 MB'a izin veriyor. MP3 dosyalarını 128 kbit/s ile kaydettim. Kısa konuşma örneklerim için bu yeterliydi ve dosyaları küçük tuttu.</p>
+                    <p>Videolarda yükleme sınırının altında kalmak için çözünürlüğü düşürmem gerekti. İlk bölümün tamamını video olarak koymak, kabul edilebilir bir kalitede mümkün değildi. YouTube üzerinden yerleştirme bende güvenilir şekilde çalışmadı. Bu yüzden bölümü Vimeo'ya yükledim ve videoyu oradan sayfaya yerleştirdim.</p>
+                </section>
+                <section id="yazarlar-icin-seo">
+                    <h2>3. Yazarlar için SEO'yu baştan planlamak</h2>
+                    <p>Yazarlar için SEO, okurların ya da ebeveynlerin ne aradığı ve hangi sayfanın buna uygun cevabı verdiği sorusuyla başlar. Bu, bende daha yayından önce dosya adlarını, başlıkları ve metinleri etkiliyor. Bu kararları sonradan verirsem, bazı durumlarda URL'leri, bağlantıları ve sayfanın bütün bölümlerini yeniden düzenlemem gerekebilir.</p>
+                    <h3>Kitap sayfalarımı Google için böyle kurdum</h3>
+                    <p>Her kitap sayfasının kendi konusu ve bir ana arama terimi var. Buna iki ya da üç uygun yan terim ekleniyor. Ebeveynler örneğin «Zelda gibi fantastik çocuk kitabı», «masal kitabı» ya da «uyku öncesi masal» diye arıyor. Hangi arama teriminin hangi sayfaya ait olduğuna, okurların orada gerçekten ne bulduğuna göre karar veriyorum.</p>
+                    <ul>
+                        <li><strong>Anlamlı dosya adları.</strong> Zelda gibi çocuk kitabımın Almanca sayfasının adı fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html. Böyle bir URL, içeriği alexan.html'den daha iyi anlatıyor. Dosya adlarını erkenden belirleyin. Bir URL'yi sonradan değiştirirseniz iç bağlantıları güncelleyin ve mümkünse kalıcı bir yönlendirme kurun.</li>
+                        <li><strong>HTML başlığındaki bilgiler.</strong> Her sayfa için ayrı bir başlık (title) ve meta açıklama planlıyorum. Bunlara tercih edilen URL için bir canonical etiketi, örneğin WhatsApp ve Facebook'ta paylaşımdaki önizleme için OpenGraph bilgileri ve kitap ile yazar gibi konular için Schema.org'a göre uygun yapılandırılmış veriler ekleniyor. İlk sürümümde bunların bir kısmı eksikti. Yapay zekâ bir analizde bu boşlukları buldu.</li>
+                        <li><strong>Net başlıklar.</strong> Her sayfada ana konu için bir H1, tek tek bölümler için H2 kullanıyorum. Arama terimleri, içeriği doğru anlatıyorlarsa ara başlıklara giriyor.</li>
+                        <li><strong>Resimler için alt metinler.</strong> Anlam taşıyan resimler kısa bir açıklama alıyor, örneğin «Mystiko haritası, çocuklar için fantastik dünya». Sadece süs amaçlı resimlerin alt niteliği boş kalıyor.</li>
+                        <li><strong>Kendi içerikleriniz.</strong> Ana sayfamda yazar olarak çalışmalarımı ve kitaplarımı daha ayrıntılı anlatıyorum. Bence bu metin birçok aramada iyi sıralara çıkmama katkı sağladı. Benim için önemli olan, okurların kitaplar ve nasıl doğdukları hakkında daha fazlasını öğrenmesiydi.</li>
+                        <li><strong>Kendi konularınız için bir blog.</strong> Hikâyelerin doğuşu, sesli oyunlar ya da kendi kendine yayıncılık hakkındaki sorular çoğu zaman bir ürün sayfasından çok bir blog yazısına uyuyor. Yazılarımın, her sayfanın alt kısmında bağlantısı olan kendi genel bakış sayfası var.</li>
+                    </ul>
+                    <h3>Anahtar kelimeleri metne doğru yerleştirmek</h3>
+                    <p>Bir arama terimi, metnin ilgili soruyu cevapladığı yere aittir. Bu yazıda «yapay zekâ ile web sitesi yapmak» ana başlıkta yer alıyor ve daha girişte geçiyor. Kendi yazar sitesini planlayan kişi bunun ardından barındırma, masraflar, SEO ve doğrudan satış hakkında somut cevaplar buluyor.</p>
+                    <ol class="blog-ol">
+                        <li><strong>H1'i ana anahtar kelimeyle kurun.</strong> Ana başlık temel arama terimini söyler ve sayfanın amacını netleştirir.</li>
+                        <li><strong>Ana anahtar kelimeyi ilk paragrafta kullanın.</strong> Giriş, terimi okurların sorusu ya da sorunuyla bağlar.</li>
+                        <li><strong>Yan anahtar kelimeleri uygun yerlere dağıtın.</strong> «Kitap pazarlamak» örneğin kitap sayfalarına, dinleme örneklerine ve bloga uyar. «Sesli kitabı kendin satmak» ise doğrudan satışı anlatan bölüme aittir.</li>
+                        <li><strong>Her anahtar kelimeyi içerikte gerçekten ele alın.</strong> Bir web sitesinin nasıl ücretsiz barındırılacağını anlatmayı vaat eden kişi, sağlayıcıları, koşulları, dosya sınırlarını ve olası ek masrafları da belirtmeli.</li>
+                    </ol>
+                    <p>Başlık (title) için yaklaşık 55 ila 60 karakter hedefliyorum. Meta açıklama için yaklaşık 150 ila 160 karakter pratik bir ölçü. Google'ın bunun için sabit bir karakter sınırı yok. Ne kadarının görüneceği, diğer şeylerin yanında mevcut genişliğe bağlı. Google arama sonuçlarında başka bir başlık ya da sayfa içeriğinden uygun bir kesit de gösterebilir.</p>
+                    <p>Başlıkta ana anahtar kelimeyi mümkün olduğunca öne koyuyorum. Meta açıklamaya uygun yan anahtar kelimeleri de alıyorum. Bir iki cümlede okurların sayfada somut olarak ne öğreneceğini göstermeli. Metni gözden geçirirken, daha kesin ifade okurlara yardımcı oluyorsa genel kelimeleri değiştiriyorum. «Kitap» örneğin «fantastik çocuk kitabı» oluyor, <a href="tr/masal-kitabi-prenses-tek-boynuzlu-at-uyku-oncesi.html">küçük okurlar için masalımda</a> ise «masal kitabı». «Hikâye» «uyku öncesi masal» olabiliyor, ikinci <span lang="de">Ayana</span> cildinde de «macera» «deniz macerası».</p>
+                    <p>Yapay zekâ bu tür fırsatları bazen fark ediyor, ama metni okurken ben başka yerler de buluyorum. Sonraki düzenlememi ve bunun için kullandığım aracı <strong>Claude Code ile web sitemi yeniden kurmam</strong> hakkındaki yazıda anlatacağım.</p>
+                </section>
+                <section id="yapay-zekaya-kurallarim">
+                    <h2>4. Yapay zekâya verdiğim kurallar</h2>
+                    <p>En güvenilir değişiklikleri, yapay zekâya mevcut dosyaları, net kuralları ve küçük bir görev verdiğimde aldım. Mevcut kod temel alınmazsa benzer CSS sınıfları ve biçimlendirmeler birikebilir. Birkaç hafta sonra hangi kuralın hangi sayfada geçerli olduğunu bulmak zorlaşır.</p>
+                    <ol class="blog-ol">
+                        <li><strong>HTML ve style.css'i birlikte verin.</strong> Böylece yapay zekâ hangi başlıkların, sınıfların ve biçimlendirmelerin zaten var olduğunu görür.</li>
+                        <li><strong>Mevcut sınıfları ve kapsayıcıları yeniden kullanın.</strong> Her değişiklikte yapay zekâya bunu hatırlatıyorum. Bu, yapıyı anlaşılır tutar ve çift sınıfları önler.</li>
+                        <li><strong>Yeni öğeler için CSS'i hedefli olarak ekleyin.</strong> Benim iş akışımda yeni kurallar, açıklayıcı bir yorumun arkasına dosyanın sonuna ekleniyor. Mevcut dosya temel olarak kalıyor. Ardından aynı stil dosyasını kullanan sayfaları da kontrol ediyorum.</li>
+                        <li><strong>Resim adlarını, renkleri ve yazı tiplerini tam olarak belirtin.</strong> Dosya adları ve somut renk değerleri, yapay zekâya yanlış varsayımlar için daha az alan bırakır.</li>
+                        <li><strong>Dili ve üslubu belirleyin.</strong> Almanca web sitem için samimi «sen» hitabını, «ss» ile İsviçre yazımını ve «dalın içine» gibi klişeler olmadan ifadeleri istiyorum. Metinlerimde uzun tire kullanmıyorum, çünkü sık uzun tire bana hemen yapay zekâ gibi geliyor.</li>
+                        <li><strong>Önce analiz, sonra uygulama.</strong> Yeni ana sayfada yapay zekâya önce eski sayfayı analiz ettirdim ve bana sorular sormasını istedim. Cevaplardan ayrıntılı bir yapım talimatı çıktı.</li>
+                        <li><strong>Değişiklikleri küçük tutun ve tarayıcıda test edin.</strong> Tek bir iş adımında bir hatanın nereden geldiğini daha hızlı görüyorum.</li>
+                    </ol>
+                    <h3>Yazar sitesinin metinlerini yapay zekâ ile düzenlemek</h3>
+                    <p>Web sitemdeki deneyimler, ifadeler ve konular bana ait. Düşüncelerimi önce serbestçe yazıyorum. Bu taslakta dilbilgisi ve üslup ikinci planda. Yapay zekâ ardından düşünceleri düzenlememe, anlaşılır şekilde ifade etmeme ve uygun ara başlıklar bulmama yardım ediyor.</p>
+                    <p>Ton henüz uymuyorsa «Metni daha profesyonel yap», «daha modern» ya da «daha nesnel» gibi kısa bir talimat veriyorum. Sonucu kendim okuyor, ifadeleri kontrol ediyor ve metni onaylıyorum. Yazar olarak çalışmalarımdan gelen somut deneyimler, metnin bana ve kitaplarıma uymasını sağlıyor.</p>
+                    <h3>Web tasarımı için yapay zekâya nasıl net talimatlar veriyorum</h3>
+                    <p>İstediğim sonucu ne kadar kesin tarif edersem, değişiklik ilk denemede o kadar büyük ihtimalle oluyor. Bir düğmenin daha dikkat çekici olmasını istiyorsam, örneğin istediğim rengi söylüyorum. Bir öğe kaymışsa, neye göre hizalanması gerektiğini ve hatayı hangi ekran boyutunda gördüğümü anlatıyorum.</p>
+                    <p>Bazen ilk öneri doğrudan işe yarıyor. Aksi hâlde istenen sonuçtan neyin hâlâ farklı olduğunu anlatıyorum. Düzenlemelerimde çoğu zaman iki üç tur yetti.</p>
+                </section>
+                <section id="tuzaklar">
+                    <h2>5. Yapay zekâ ile web sitesi yaparken tipik tuzaklar</h2>
+                    <p>En sık yaptığım hatalar tarayıcıdaki testte ortaya çıktı. Bunlar arasında eksik bir çerez bildirimi, yanlış renkler ve ancak telefonda görünen boşluklar vardı.</p>
+                    <div class="blog-table-wrap">
+                        <table class="blog-table">
+                            <thead><tr><th>Fark ettiğim sorun</th><th>Kontrolde bana yardımcı olan</th></tr></thead>
+                            <tbody>
+                                <tr><td>HTML dosyasını çift tıklayarak açtığımda çerez bildirimi görünmüyordu.</td><td>Bazı betikler yerel olarak açılan bir dosyada, barındırılan bir sayfadakinden farklı davranır. Bildirimim ancak GitHub Pages üzerinden yayımlanan sürümü test ettiğimde göründü.</td></tr>
+                                <tr><td>Bir başlık altın rengi olması gerekirken koyuydu.</td><td>.book-title kuralı genel H2 kuralına göre öncelikliydi. Sadece tek bir başlık etkileniyorsa, önce onun sınıfını ve ona ait CSS kurallarını kontrol ediyorum.</td></tr>
+                                <tr><td>Bazı sayfalarda tuhaf boşluklar ya da şeritler vardı.</td><td>Sayfayı masaüstünde ve telefonda kontrol ediyorum. İkisinde farklı hatalar göze çarpıyor.</td></tr>
+                                <tr><td>Gizlilik politikasındaki e-posta adresi artık beklendiği gibi çalışmıyordu.</td><td>Benim durumumda sebep Cloudflare'in otomatik gizlemesiydi. O günden beri değişikliklerden sonra hukuki sayfaları ve iletişim bilgilerini yayımlanan sürümde kontrol ediyorum.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Bir hatada en önemli tavsiyem, yapay zekâya sebebi sormak. Böylece zamanla sayfamın nasıl kurulduğunu anladım. Daha sonra zaman zaman yapay zekânın gözden kaçırdığı hataları buldum ya da ona hangi dosyada ve hangi kuralda araması gerektiğini tam olarak söyleyebildim.</p>
+                </section>
+                <section id="hukuki-sayfalar">
+                    <h2>6. Künye, gizlilik, satış koşulları ve çerez bildirimi</h2>
+                    <p>Bu bölüm İsviçre'deki durumu anlatıyor. Başka ülkelerde farklı kurallar geçerli olabilir. İsviçreli bir yazar sitesinde yükümlülükler, ne sunduğunuza, hangi kişisel verileri işlediğinize ve sitenin kime yönelik olduğuna göre belirlenir. Sadece bir blog, çevrim içi satış ve reklam takibi olan bir sayfa farklı sorular doğurur.</p>
+                    <ul>
+                        <li><strong>Künye ve sipariş süreci.</strong> İsviçre'de elektronik teklifler için Haksız Rekabete Karşı Federal Kanun'un (<span lang="de">UWG</span>) 3. maddesi 1. fıkra s bendindeki gereklilikler geçerli. Bunlara posta ve e-posta adresi dahil, sağlayıcının kimliği ve ulaşılabilirliği hakkında açık bilgiler giriyor. Sözleşmenin kurulması da anlaşılır olmalı, giriş hataları siparişten önce düzeltilebilmeli ve sipariş elektronik olarak onaylanmalı.</li>
+                        <li><strong>Satış koşulları (<span lang="de">AGB</span>).</strong> İsviçreli mağazalar için genel bir satış koşulları zorunluluğu yok. Satış koşulları, bir sesli kitap indirmesinin satın alma ve kullanım şartlarını anlaşılır şekilde yazıya dökmeye yardımcı olur. Harici bir ödeme sayfasında sözleşme tarafının kim olduğunu ve satın alma için hangi şartların geçerli olduğunu görebilmelisiniz.</li>
+                        <li><strong>Gizlilik politikası.</strong> Kişisel veri işliyorsanız İsviçre Veri Koruma Kanunu'nun (<span lang="de">DSG</span>) bilgilendirme yükümlülüklerini dikkate alın. Veri işlemeyi, sayfanın gerçek yapısına göre anlatın, örneğin iletişim formu, ziyaretçi istatistiği, yerleştirilmiş hizmetler ya da bülten kaydı için.</li>
+                        <li><strong>Çerez bildirimi ve takip.</strong> İsviçre Federal Veri Koruma ve Kamuya Açıklık Komiseri (<span lang="de">EDÖB</span>), bilgilendirme ve itiraz imkânlarına ve belirli durumlarda onaya işaret ediyor. Değerlendirmede kullanılan çerezler ya da takip teknikleri, amaçları ve uygulanacak hukuk önemli. AB ülkelerine yönelik bir sitede ek kurallar geçerli olabilir.</li>
+                    </ul>
+                    <p>Web sitemde bildirim blogda da çıkıyor. Kurulumumda Google Tag Manager'ı ancak onaydan sonra yüklüyorum. Bunun yanında çerezsiz ziyaretçi istatistikleri için GoatCounter kullanıyorum. Kendi mağazası için hangi kuralların geçerli olduğundan emin olmayan kişi, somut uygulamayı bir uzmana kontrol ettirebilir.</p>
+                </section>
+                <section id="sesli-kitap-satmak">
+                    <h2>7. Sesli kitabı kendin satmak: Lemon Squeezy deneyimim</h2>
+                    <p>Sesli kitaplarımı ve sesli oyunlarımı Lemon Squeezy üzerinden sattım. Satın alma düğmesini birkaç satırla yazar siteme ekleyebildim. Ödemeyi ve satış işlemlerini Lemon Squeezy <em>Merchant of Record</em> (kayıtlı satıcı) olarak üstlendi. Alıcılara karşı satıcı olarak sağlayıcı görünüyordu. Kendi üzerinden yürüyen işlemler için gereken katma değer vergisini ya da satış vergisini hesaplayıp ödüyordu.</p>
+                    <p>Bunun için ayrı bir ödeme hizmetine ihtiyacım olmadı. Kurulum İngilizceydi, sonrasında ürünleri kolayca yönetebildim. İlk satışlarım için fiyat performans oranı iyiydi, çünkü az siparişte aylık mağaza ücreti ödemem gerekmiyordu. Bu model başka sağlayıcılarda da var.</p>
+                    <h3>Bir e-kitabı kendin satmak ya da sesli kitabı indirme olarak sunmak</h3>
+                    <p>Lemon Squeezy indirilebilir dijital ürünlere yönelikti. Bir e-kitap orada EPUB ya da PDF olarak sunulabiliyordu. Sesli kitaplarım ve sesli oyunlarım için MP3 dosyalarıyla aynı model uygundu. Sağlayıcı dosyaları satın almadan sonra indirmeye hazır hâle getiriyordu.</p>
+                    <p>EPUB ya da PDF olarak e-kitaplar Lemon Squeezy'de «eBooks» vergi kategorisine giriyor. Sesli kitaplar da Lemon Squeezy'de «eBooks» vergi kategorisinde beyan edilebiliyor. Mevcut kategoriler arasında en uygunu bu. Lemon Squeezy vergi kategorisine ve alıcının ülkesine göre satın almada gereken katma değer ya da satış vergisini hesaplıyor.</p>
+                    <h3>Ücretler ucuz bir sesli kitabı nasıl etkiliyor</h3>
+                    <p>Lemon Squeezy'nin standart ücreti sipariş tutarının yüzde 5'i artı satış başına 50 ABD sentiydi. İşleme göre ek ücretler geliyordu, örneğin ABD dışındaki uluslararası ödemeler için 1,5 puan ya da PayPal için 1,5 puan. 9,50 Euro'luk bir sesli kitapta ücret, ödeme yöntemine, vergi matrahına ve döviz kuruna göre satış fiyatının yaklaşık yüzde 10 ila 12'sini tutabiliyor. Kombinasyona göre bu oran daha yüksek de olabilir. Buna ödeme çekme ücretleri de eklenebiliyor.</p>
+                    <p>Klasik bir ödeme hizmeti, bir kart ödemesinin sadece işlenmesi için pakete göre örneğin yaklaşık yüzde 3 artı sabit bir tutar istiyor. İki model farklı görevler üstleniyor. Sadece ödeme işlemede satış vergilerinin sorumluluğu esas olarak satıcıda kalıyor. Başlangıcım için aylık mağaza masrafının olmaması ve vergi işlemleri, satış başına daha yüksek ücretlere değdi. Satışlar artınca ücretleri ve emeği yeniden hesaplamak faydalı.</p>
+                    <p><strong>6 Aralık 2026 itibarıyla.</strong> Stripe'a ait olan Lemon Squeezy, 16 Kasım 2026'dan beri yeni mağaza kabul etmiyor. Duyuruya göre mevcut ödeme işlemleri 31 Mart 2027'de sona eriyor. Geçişi nasıl ele aldığımı, neye mal olduğunu ve bundan sonra e-posta adreslerini nasıl topladığımı <strong>Lemon Squeezy'den Stripe'a</strong> başlıklı sonraki yazıda anlatacağım.</p>
+                    <h3>Web sitesi için hangi sürekli masrafları kabul ettim</h3>
+                    <p>Az satışta aylık ücretler sakin aylarda da ödeniyor. Tek seferlik harcamalar ve satış başına ücretler projem için daha kolay planlanabiliyor. Alan adının yanında bilinçli olarak Claude aboneliğini aldım. Claude Pro aylık ödemede ABD liste fiyatına göre 20 ABD doları. Programlama görevlerim için güçlü modellere erişim ve daha fazla kullanım payı istiyordum. Aboneliği günlük hayatta da kullandığım için benim açımdan değdi.</p>
+                    <h3>Sesli kitap satışlarını Make.com ile otomatik e-postayla bildirtmek</h3>
+                    <p>Her sipariş ya da süreç üzerinden kaydedilen her indirme için gelen kutuma bir mesaj istiyordum. Yapay zekânın yardımıyla bunun için Make.com'da bir otomasyon kurdum. Lemon Squeezy bir siparişte Make'e otomatik bir bildirim, yani webhook gönderiyordu. Senaryo bunun üzerine ürün, müşteri ve tutar bilgisini içeren bir e-posta gönderiyordu.</p>
+                    <p>İlk sipariş e-postasında alıcının şehri ve ülkesi eksikti. Bir API anahtarı ve Make'te ek bir sorguyla bu bilgileri tamamlayabildim. Böylece sipariş bilgileri gelen kutumdaydı ve düzenli kontrol için her gün Lemon Squeezy'ye giriş yapmam gerekmiyordu.</p>
+                    <p>Bu tür süreçleri daha önce de kurmuştum, o zaman çok daha fazla emekle. Bu sefer yapay zekâ bana adım adım bir kılavuz verdi. İlk sipariş e-postaları hemen geldi.</p>
+                    <h3>Ücretsiz bir sesli oyunla e-posta adresi toplamak ve okur kitlesi oluşturmak</h3>
+                    <p>Ücretsiz sesli oyun, ilgilenen ailelere hikâyelerimi tanıma fırsatı veriyor. İndirmek için ilgilenenler e-posta adreslerini bırakıyor. Yeni ciltler üzerinde çalıştığım için, buna kaydolan okurları yeni çıkan kitaplardan doğrudan haberdar etmek istiyorum. Bu yolla her mesaj için reklam satın almadan ya da Amazon ve BoD'un erişimine bağlı kalmadan kitabımı pazarlayabiliyorum.</p>
+                    <p>Sesli oyunun gönderilmesi ile sonraki bir reklam e-postası farklı amaçlara hizmet ediyor. Ücretsiz bir hediye sunuyorsanız, formda adresi ne için kullandığınızı açıklayın ve haberler için onayı ayrıca alın. Reklam e-postaları İsviçre'de esas olarak önceden onay, tanınabilir bir gönderen bilgisi ve kolay bir abonelikten çıkma imkânı gerektiriyor.</p>
+                </section>
+                <section id="kontrol-listesi">
+                    <h2>8. Yazar sitenizin başlangıcı için kontrol listesi</h2>
+                    <p>İlk sürümüm için yerel bir klasöre, somut bir içeriğe ve sayfanın nasıl yayına gireceğine dair bir plana ihtiyacım vardı. Kitap pazarlama ve sesli kitap satışı olan bir yazar sitesi için başka görevler de ekleniyor. Bir maddeyi tamamladığınızda üzerine tıklayın.</p>
+                    <ul class="autorenwebseite-checkliste">
+                      <li><label><input type="checkbox"> HTML sayfaları, CSS, resimler, favicon ve dinleme örnekleri için yerel bir klasör oluşturun.</label></li>
+                      <li><label><input type="checkbox"> Alan adı ve barındırma seçin. GitHub Pages'te sitenizin amacının kullanım şartlarına uyup uymadığını kontrol edin.</label></li>
+                      <li><label><input type="checkbox"> Her sayfa için bir ana anahtar kelime ve uygun yan anahtar kelimeler belirleyin. Dosya adlarını erkenden belirleyin.</label></li>
+                      <li><label><input type="checkbox"> Başlık, meta açıklama, canonical, OpenGraph ve uygun yapılandırılmış verileri ekleyin.</label></li>
+                      <li><label><input type="checkbox"> Bir H1, anlamlı şekilde düzenlenmiş ara başlıklar ve uygun alt metinler kullanın.</label></li>
+                      <li><label><input type="checkbox"> Yapay zekâya ilgili dosyaları verin, mevcut sınıfları kullanın, CSS'i hedefli ekleyin ve değişiklikleri tarayıcıda test edin.</label></li>
+                      <li><label><input type="checkbox"> Künye, gizlilik politikası, satış koşulları ve çerez ayarlarını gerçek işleyişe göre uyarlayın.</label></li>
+                      <li><label><input type="checkbox"> Sesli kitap ya da e-kitap satışı için temel ücretleri, işlem masraflarını, vergi kategorisini ve indirme teslimatını kontrol edin.</label></li>
+                      <li><label><input type="checkbox"> Uygun bir ücretsiz hediye hazırlayın ve haberler için kaydı anlaşılır şekilde tasarlayın.</label></li>
+                    </ul>
+                </section>
+                <section id="sss">
+                    <h2>Yapay zekâ ile yazar sitesi hakkında sık sorulan sorular</h2>
+                    <h3 class="faq-frage">Programlama bilmeden yapay zekâ ile web sitesi yapabilir miyim?</h3>
+                    <p>Programlama bilmeden de yapay zekâ ile web sitesi yapılabilir. Yapay zekâ HTML ve CSS kodunu yazabilir ve hangi dosyaya ait olduğunu açıklayabilir. Sabra ve her adımın sonucunu kontrol etmeye hazır olmaya ihtiyacınız var. Benim testim gibi küçük bir proje iyi bir başlangıç, çünkü değişikliklerinizin ne işe yaradığını hızla görürsünüz.</p>
+                    <h3 class="faq-frage">Kendi yazar sitesinin maliyeti ne kadar?</h3>
+                    <p>Yazar sitenizi ücretsiz barındırır ve ücretsiz bir yapay zekâ kullanırsanız, bu kurulumda sadece kendi alan adınız için ödeme yaparsınız. Uygun fiyatlı standart bir alan adı için yılda yaklaşık 5 ila 15 Euro bir ölçü. Ben ayrıca Claude Pro'yu seçtim. Aylık ödemede ABD liste fiyatı 20 ABD dolarıydı. Sesli kitap satışında sipariş başına ücretler eklendi.</p>
+                    <h3 class="faq-frage">Web sitesi yapmak için en uygun yapay zekâ hangisi?</h3>
+                    <p>Basit bir web sitesi için ChatGPT, Gemini ve Claude söz konusu olabilir. İlk testim ChatGPT'nin ücretsiz sürümüyle, ilk tam yazar sitem Gemini'nin ücretsiz sürümüyle doğdu. İlk adımlar için bu yetti. Ama sitenin tamamındaki değişikliklerde hatalar çoğaldı ve bazı kurallar güvenilir şekilde uygulanmadı. Bu yüzden bir yapay zekâ için ödeme yapmaya hazırdım.</p>
+                    <p>Değerlendirmelerini takip ettiğim yapay zekâ fenomenleri Claude'u programlama görevlerinde özellikle iyi buluyordu. Madem bir abonelik için ödeyecektim, web sitem üzerindeki işi emanet edebileceğim bir model istedim. Bu yüzden Claude Pro'yu seçtim. Benim projemde kuralları en güvenilir şekilde Claude uyguladı.</p>
+                    <p>Bugün üç sağlayıcının da güçlü bir modelle basit bir web sitesi yapabileceğine inanıyorum. Ücretli bir pakette sağlayıcıya göre daha güçlü modeller seçebilir ya da onları daha sık kullanabilirsiniz. Hangi yapay zekânın projenize en iyi uyduğunu, aynı somut görevi kendi dosyalarınızla denediğinizde anlarsınız.</p>
+                    <h3 class="faq-frage">Web sitemi nerede ücretsiz barındırabilirim?</h3>
+                    <p>GitHub Pages, herkese açık bir depodan statik web sitelerini kendi alan adınız altında ücretsiz yayımlayabilir. Tarayıcıdan yüklemede dosya başına 25 MiB sınırı var. Kısa dinleme örneklerim doğrudan depoya sığdı, daha uzun bölüm videosunu Vimeo'dan yerleştirdim. GitHub Pages'in mağazalar ve ağırlıklı olarak ticari siteler için kısıtlamaları var.</p>
+                    <h3 class="faq-frage">Kitabım Amazon'da varken yazar olarak kendi web siteme ihtiyacım var mı?</h3>
+                    <p>Kendi yazar sitesi, özellikle kitabınızı pazarlamak, kendinizi yazar olarak tanıtmak ya da dinleme örnekleri ve kendi indirmelerinizi sunmak istiyorsanız değer. Tek bir kitap sunan biri Amazon ürün sayfasıyla iyi bir başlangıç yapabilir. Kendi web siteniz kararsız alıcılara ek bilgiler verir ve ücretsiz bir hediyeyle okurları sonraki kitaplar için kazanma imkânı yaratır.</p>
+                    <h3 class="faq-frage">Yazar olarak Google'da nasıl bulunurum?</h3>
+                    <p>Bir yazar sitesinin Google'da görünürlüğüne, somut arama sorularını cevaplayan sayfalar yardımcı olur. Arama terimlerini ve dosya adlarını erkenden belirleyin, her sayfa için kendi başlığını ve uygun bir meta açıklama yazın ve terimleri başlıklarda ve metinde uydukları yerlerde kullanın. Kendi blog yazılarınız, bir kitap sayfasında fazla uzayacak soruları cevaplayabilir.</p>
+                    <h3 class="faq-frage">Metinleri benim için yapay zekâ yazabilir mi?</h3>
+                    <p>Bir yapay zekâ yazar siteniz için iyi metinler yazabilir. Ama somut bilgiler olmadan metin çabucak genel kalır. O zaman başka bir yazarın sayfasında da aynen durabilir.</p>
+                    <p>Yapay zekâya mümkün olduğunca çok ilgili bilgi verin. Yazmaya nasıl başladığınızı, kitabınızın fikrinin nasıl doğduğunu, onu kimin için yazdığınızı ve okurları içinde neyin beklediğini anlatın. Anahtar kelimeler ya da serbestçe yazılmış bir taslak temel olarak yeter. Yapay zekâ bundan istediğiniz tonda bir metin oluşturabilir. Ardından metni okuyun ve ifadelerin doğru olup olmadığını ve metnin size benzeyip benzemediğini kontrol edin.</p>
+                    <h3 class="faq-frage">Sesli kitabımı kendim nasıl satabilirim?</h3>
+                    <p>Bir sesli kitabı ya da e-kitabı kendiniz satmak istiyorsanız, bir sipariş ve ödeme sürecine ve indirmeyi sunmanın bir yoluna ihtiyacınız var. MP3, EPUB ya da PDF olsun, dosya satın almadan sonra erişilebilir olmalı. İlk kurulumumda bir satın alma düğmesi Lemon Squeezy'ye yönlendiriyordu. Sağlayıcı ödemeyi ve satış vergilerini <em>Merchant of Record</em> olarak yürütüyordu. 16 Kasım 2026'dan beri Lemon Squeezy yeni mağaza kaydı kabul etmiyor. Bir sağlayıcı seçerken, ödemenin yanında hangi görevleri üstlendiği önemli.</p>
+                    <h3 class="faq-frage">Yazar sitemde çerez bildirimine ihtiyacım var mı?</h3>
+                    <p>Yazar sitenizin çerez bildirimine ihtiyacı olup olmadığı, gerçekten kullanılan çerezlere, takip işlevlerine ve uygulanacak hukuka bağlı. Google Analytics'te, reklam takibinde ve Google Tag Manager üzerinden yüklenen hizmetlerde ne zaman onay gerektiğini kontrol etmelisiniz. Gizlilik politikası hizmetlerin gerçek kullanımını anlaşılır şekilde anlatmalı.</p>
+                    <h3 class="faq-frage">Çocuk kitabımla <span lang="de">Antolin</span>'e nasıl girerim?</h3>
+                    <p>Bir çocuk kitabı için kendi hazırladığınız testi Antolin kılavuzuna göre gönderebilirsiniz. Antolin düzeltme ekibi soru setini yayından önce kontrol eder. Yapay zekâ soru önerebilir ya da taslaklarınızı kılavuza göre kontrol edebilir. Her cevabı kitaba bakarak kontrol edin. Yayımlanan bir test, kitabı Antolin üzerinden öğretmenler ve çocuklar için bulunabilir kılar.</p>
+                </section>
+                <section>
+                    <h2>Yapay zekâ ile web sitemi yaparken öğrendiklerim</h2>
+                    <p>Kendi yazar sitem, kendi kendine yayıncılıkta bana kitaplarım, dinleme örneklerim ve perde arkası hikâyelerim için yer açıyor. Tek bir HTML sayfasıyla başlayarak ve her değişikliği kendim kontrol ederek yapay zekâ ile web sitesi yapmayı öğrendim. Kitabını kendi yayımlamak ve pazarlamak isteyen biri, tam da bu kitap için iyi bir sayfa kurarak başlayabilir.</p>
+                    <p>Yaklaşık bir yıl sonra yapay zekâ ile çalışma şeklim gelişmişti. Web sitesini Claude Code ile nasıl yeniden kurduğumu ayrı bir yazıda anlatacağım. Bir başka yazıda Lemon Squeezy'den Stripe'a geçişimi ve ücretsiz hediyem için bundan sonra e-posta adreslerini nasıl topladığımı anlatacağım.</p>
+                </section>
+                <section>
+                    <h2>Kitaplarım</h2>
+                    <p>Kitap sayfalarım, çocuk kitabı, sesli oyun ve ebeveynler için içeriklerin bir yazar sitesinde nasıl birleştirilebileceğini gösteriyor.</p>
+                    <ul>
+                        <li><strong><a href="tr/index.html"><span lang="de">ALEXAN: Das Geheimnis von Mystiko</span></a></strong> (ALEXAN: Mystiko'nun Sırrı). 10 yaş ve üzeri çocuklar için Zelda gibi fantastik çocuk kitabı, sesli oyunlu.</li>
+                        <li><strong><a href="tr/index.html"><span lang="de">Ayanas Abenteuer im Zauberwald</span></a></strong> (Ayana'nın Büyülü Ormandaki Macerası). 6 yaş ve üzeri çocuklar için masal kitabı, sesli oyunlu.</li>
+                        <li><strong><a href="tr/index.html"><span lang="de">Ayanas Abenteuer: Der Schatz der Freundschaft</span></a></strong> (Ayana'nın Macerası: Dostluk Hazinesi). 6 yaş ve üzeri çocuklar için masal kitabı, sesli oyunlu.</li>
+                    </ul>
+                    <p>Başlangıç için bir kitap seçin ve onun için ilk sayfayı oluşturun. En önemli arama terimini not edin, kısa ve kendinize ait bir giriş yazın ve varsa bir dinleme örneği ekleyin. Sonra sayfayı masaüstünde ve telefonda açın ve kitabı, dinleme örneğini ve satın alma imkânını hemen bulup bulamadığınızı kontrol edin.</p>
+                </section>
+
+                <h2 style="font-family: 'Cinzel', serif; font-size: 1.4rem; text-align: center; margin-bottom: 25px; margin-top: 40px;">Diğer yazılarımı da okuyun:</h2>
+                <div class="blog-footer-nav">
+                    <a href="tr/zelda-gibi-fantastik-cocuk-kitabi-okuma-aliskanligi.html" class="blog-footer-link">🎮 <strong>Kitabın doğuşu:</strong> Oyun kolundan Zelda gibi bir çocuk kitabına</a>
+                    <a href="tr/yapay-zeka-ile-kitap-yazmak-fantastik-cocuk-kitabi.html" class="blog-footer-link">🧙‍♂️ <strong>Perde arkası:</strong> Modern araçlarla fantastik bir çocuk kitabı</a>
+                    <a href="tr/anime-resimler-fantastik-cocuk-kitabi-zelda.html" class="blog-footer-link">🎨 <strong>Yapay zekâ çizimleri:</strong> Büyülü resimler ve Mystiko haritası nasıl oluştu</a>
+                    <a href="tr/cocuklar-icin-sesli-kitap-fantastik-macera-zelda.html" class="blog-footer-link">🎵 <strong>Sesli kitabın doğuşu:</strong> Kulaklar için bir sinema filmi</a>
+                    <a href="tr/fantastik-cocuk-kitabi-zelda-avatar-yuzuklerin-efendisi.html" class="blog-footer-link">🐉 <strong>Devamı:</strong> Alexan'ın hikâyesi 2. ve 4. ciltler arasında nasıl sürüyor</a>
+                    <a href="tr/masal-kitabi-prenses-tek-boynuzlu-at-uyku-oncesi.html" class="blog-footer-link">🦄 <strong>Kitabın doğuşu:</strong> Cesur kızlar için büyülü bir masal</a>
+                    <a href="tr/cocuklar-icin-sesli-masal-prenses-tek-boynuzlu-at.html" class="blog-footer-link">🎵 <strong>Sesli kitabın doğuşu:</strong> Kulaklar için bir masal</a>
+                    <a href="tr/deniz-kizi-masali-korsan-sesli-masal-dostluk.html" class="blog-footer-link">⚓ <strong>Sesli oyunun doğuşu:</strong> Ayana'nın korsan ve deniz kızı macerası</a>
+                    <a href="tr/kitap-yayinlatmak-kendi-kitabini-yayinlamak-amazon-kdp.html" class="blog-footer-link">📄 <strong>Kendi kendine yayıncılık:</strong> Çocuk kitabı yayımlamak, Amazon reklamları ve sesli kitap dağıtımı</a>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 14px 0 30px 0;">
+            <a href="tr/index.html" class="back-link">Kitaplara dön</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-branding"><a href="tr/index.html" style="color: var(--accent-gold); text-decoration: underline; text-underline-offset: 4px;">© 2025 J. D. Silberschweif</a></p>
+            <nav class="footer-nav">
+                <a href="tr/fantastik-cocuk-kitabi-masal-kitabi-yazari-silberschweif.html">Hakkımda</a>
+                <a href="tr/index.html#blog">Blog</a>
+                <a href="impressum.html" lang="de">Impressum</a>
+                <a href="datenschutz.html">Gizlilik</a>
+                <a href="agb.html" lang="de">AGB</a>
+                <a href="kontakt.html">İletişim</a>
+                <a href="homepage-mit-ki-erstellen-selfpublishing-hoerbuecher.html" lang="de" hreflang="de">Deutsch</a>
+            </nav>
+            <div class="social-links social-links--footer" data-social></div>
+        </div>
+    </footer>
+<script>
+(function(){
+  function fmtTime(s){ if(!isFinite(s) || s < 0) s = 0; var m = Math.floor(s/60), sec = Math.floor(s%60); return m + ":" + (sec < 10 ? "0" : "") + sec; }
+  var ICON_PLAY  = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+  var ICON_PAUSE = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+  var ICON_FS    = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>';
+
+  // ---------- EIGENER AUDIO-PLAYER ----------
+  function enhanceAudio(){
+    Array.prototype.forEach.call(document.querySelectorAll("audio"), function(audio){
+      if (audio.dataset.cp) return; audio.dataset.cp = "1";
+      audio.removeAttribute("controls");
+      var wrap = document.createElement("div"); wrap.className = "cplayer";
+      audio.parentNode.insertBefore(wrap, audio); wrap.appendChild(audio);
+
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "cplayer-btn"; btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label", "Abspielen");
+      var body = document.createElement("div"); body.className = "cplayer-body";
+      var bar = document.createElement("div"); bar.className = "cplayer-bar";
+      var buffered = document.createElement("div"); buffered.className = "cplayer-buffered";
+      var played = document.createElement("div"); played.className = "cplayer-played";
+      var knob = document.createElement("div"); knob.className = "cplayer-knob";
+      bar.appendChild(buffered); bar.appendChild(played); bar.appendChild(knob);
+      var meta = document.createElement("div"); meta.className = "cplayer-meta";
+      var time = document.createElement("span"); time.className = "cplayer-time"; time.textContent = "0:00 / 0:00";
+      var right = document.createElement("div"); right.className = "cplayer-right";
+      var rate = document.createElement("button"); rate.type = "button"; rate.className = "cplayer-rate"; rate.textContent = "1×"; rate.setAttribute("aria-label", "Wiedergabe-Geschwindigkeit");
+      var mute = document.createElement("button"); mute.type = "button"; mute.className = "cplayer-mute"; mute.innerHTML = "🔊"; mute.setAttribute("aria-label", "Ton stummschalten");
+      right.appendChild(rate); right.appendChild(mute);
+      meta.appendChild(time); meta.appendChild(right);
+      body.appendChild(bar); body.appendChild(meta);
+      wrap.appendChild(btn); wrap.appendChild(body);
+
+      function updProg(){ var p = audio.duration ? (audio.currentTime/audio.duration*100) : 0; played.style.width = p + "%"; knob.style.left = p + "%"; }
+      function updBuf(){ try { if (audio.buffered.length){ var e = audio.buffered.end(audio.buffered.length-1); var p = audio.duration ? (e/audio.duration*100) : 0; buffered.style.width = p + "%"; } } catch(_){} }
+      function updTime(){ time.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration); }
+      function seek(x){ var r = bar.getBoundingClientRect(); var ratio = Math.min(1, Math.max(0, (x-r.left)/r.width)); if (audio.duration) audio.currentTime = ratio*audio.duration; }
+
+      btn.addEventListener("click", function(){ if (audio.paused) audio.play(); else audio.pause(); });
+      audio.addEventListener("play",  function(){ btn.innerHTML = ICON_PAUSE; btn.setAttribute("aria-label","Pause"); });
+      audio.addEventListener("pause", function(){ btn.innerHTML = ICON_PLAY;  btn.setAttribute("aria-label","Abspielen"); });
+      audio.addEventListener("loadedmetadata", updTime);
+      audio.addEventListener("timeupdate", function(){ updProg(); updTime(); });
+      audio.addEventListener("progress", updBuf);
+      audio.addEventListener("ended", function(){ played.style.width = "0%"; knob.style.left = "0%"; });
+
+      var drag = false;
+      bar.addEventListener("mousedown", function(e){ drag = true; seek(e.clientX); });
+      document.addEventListener("mousemove", function(e){ if (drag) seek(e.clientX); });
+      document.addEventListener("mouseup", function(){ drag = false; });
+      bar.addEventListener("click", function(e){ seek(e.clientX); });
+      bar.addEventListener("touchstart", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      bar.addEventListener("touchmove", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      rate.addEventListener("click", function(){ var r = [1,1.25,1.5,0.75]; var i = (r.indexOf(audio.playbackRate)+1)%r.length; if (i < 0) i = 0; audio.playbackRate = r[i]; rate.textContent = r[i] + "×"; });
+      mute.addEventListener("click", function(){ audio.muted = !audio.muted; mute.innerHTML = audio.muted ? "🔇" : "🔊"; });
+    });
+  }
+
+  // ---------- EIGENER VIDEO-PLAYER ----------
+  function enhanceVideo(){
+    Array.prototype.forEach.call(document.querySelectorAll("video.hoerbuch-video"), function(video){
+      if (video.dataset.cp) return; video.dataset.cp = "1";
+      video.removeAttribute("controls"); video.setAttribute("playsinline", "");
+      var wrap = document.createElement("div"); wrap.className = "vplayer paused";
+      video.parentNode.insertBefore(wrap, video); wrap.appendChild(video);
+
+      var overlay = document.createElement("button"); overlay.type = "button"; overlay.className = "vplayer-overlay"; overlay.setAttribute("aria-label", "Video abspielen");
+      overlay.innerHTML = '<span class="vplayer-bigplay">' + ICON_PLAY + '</span>'; wrap.appendChild(overlay);
+
+      var controls = document.createElement("div"); controls.className = "vplayer-controls";
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "vplayer-btn"; btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label", "Abspielen");
+      var bar = document.createElement("div"); bar.className = "cplayer-bar vplayer-bar";
+      var buffered = document.createElement("div"); buffered.className = "cplayer-buffered";
+      var played = document.createElement("div"); played.className = "cplayer-played";
+      var knob = document.createElement("div"); knob.className = "cplayer-knob";
+      bar.appendChild(buffered); bar.appendChild(played); bar.appendChild(knob);
+      var time = document.createElement("span"); time.className = "cplayer-time"; time.textContent = "0:00 / 0:00";
+      var fs = document.createElement("button"); fs.type = "button"; fs.className = "vplayer-btn vplayer-fs"; fs.innerHTML = ICON_FS; fs.setAttribute("aria-label", "Vollbild");
+      controls.appendChild(btn); controls.appendChild(bar); controls.appendChild(time); controls.appendChild(fs);
+      wrap.appendChild(controls);
+
+      function toggle(){ if (video.paused) video.play(); else video.pause(); }
+      function updProg(){ var p = video.duration ? (video.currentTime/video.duration*100) : 0; played.style.width = p + "%"; knob.style.left = p + "%"; }
+      function updBuf(){ try { if (video.buffered.length){ var e = video.buffered.end(video.buffered.length-1); var p = video.duration ? (e/video.duration*100) : 0; buffered.style.width = p + "%"; } } catch(_){} }
+      function updTime(){ time.textContent = fmtTime(video.currentTime) + " / " + fmtTime(video.duration); }
+      function seek(x){ var r = bar.getBoundingClientRect(); var ratio = Math.min(1, Math.max(0, (x-r.left)/r.width)); if (video.duration) video.currentTime = ratio*video.duration; }
+
+      overlay.addEventListener("click", toggle);
+      btn.addEventListener("click", toggle);
+      video.addEventListener("click", toggle);
+      video.addEventListener("play",  function(){ wrap.classList.add("playing"); wrap.classList.remove("paused"); btn.innerHTML = ICON_PAUSE; btn.setAttribute("aria-label","Pause"); });
+      video.addEventListener("pause", function(){ wrap.classList.remove("playing"); wrap.classList.add("paused"); btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label","Abspielen"); });
+      video.addEventListener("loadedmetadata", updTime);
+      video.addEventListener("timeupdate", function(){ updProg(); updTime(); });
+      video.addEventListener("progress", updBuf);
+
+      var drag = false;
+      bar.addEventListener("mousedown", function(e){ drag = true; seek(e.clientX); e.stopPropagation(); });
+      document.addEventListener("mousemove", function(e){ if (drag) seek(e.clientX); });
+      document.addEventListener("mouseup", function(){ drag = false; });
+      bar.addEventListener("click", function(e){ seek(e.clientX); e.stopPropagation(); });
+      bar.addEventListener("touchstart", function(e){ seek(e.touches[0].clientX); e.stopPropagation(); }, {passive:true});
+      bar.addEventListener("touchmove", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      fs.addEventListener("click", function(e){ e.stopPropagation();
+        if (document.fullscreenElement) { document.exitFullscreen(); }
+        else if (wrap.requestFullscreen) { wrap.requestFullscreen(); }
+        else if (video.webkitEnterFullscreen) { video.webkitEnterFullscreen(); }
+      });
+    });
+  }
+  
+  enhanceAudio();
+  enhanceVideo();
+})();
+</script>
+<script src="site.js?v=20261212"></script>
+<script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
