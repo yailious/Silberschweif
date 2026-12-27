@@ -3335,3 +3335,6 @@ a.kauf-knopf:not(.kauf-knopf--zweit):hover,a.kauf-schwebend:hover{filter:brightn
 @media (prefers-reduced-motion:reduce){.shop-logos-reihe a[href*="buchshop.bod."] img,.quiz-button-ayana,.quiz-button-alexan{animation:none}}
 .quiz-button-ayana:hover,.quiz-button-ayana:focus-visible{background:linear-gradient(45deg,#d81b60,#8e24aa) !important;box-shadow:0 0 0 2px #f48fb1,0 6px 20px rgba(233,30,99,.45) !important;color:#fff !important;text-shadow:none !important;animation:none}
 .quiz-button-alexan:hover,.quiz-button-alexan:focus-visible{background:linear-gradient(45deg,#2e7d32,#66bb6a) !important;box-shadow:0 0 0 2px #a5d6a7,0 6px 20px rgba(46,125,50,.45) !important;color:#fff !important;text-shadow:none !important;animation:none}
+
+/* Zurück-Knöpfe ohne weissen Schimmer */
+a.back-link::after{content:none !important;animation:none !important}
