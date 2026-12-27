@@ -3339,3 +3339,10 @@ a.back-link::after{content:none !important;animation:none !important}
 
 /* BoD-Logo: beim Darüberfahren wieder der ursprüngliche kräftige Orange-Glow */
 .shop-logos-reihe a[href*="buchshop.bod."]:hover img,.shop-logos-reihe a[href*="buchshop.bod."]:focus-visible img{animation:none !important;box-shadow:0 0 12px #E8890C,0 0 24px rgba(255,107,0,.6),0 0 36px rgba(255,69,0,.3) !important}
+
+/* Bewertungsseiten (QR): Zauber-Gelb für die Sterne, Goldverlauf für den Knopf */
+.bewertung-sterne{color:#ffd23f !important;text-shadow:0 0 6px rgba(255,214,64,.9),0 0 14px rgba(255,170,0,.55);animation:magie-funkeln 3s ease-in-out infinite}
+a.bewertung-knopf{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;border:1px solid #f7e08f;color:#1a0b2e !important;box-shadow:0 6px 18px rgba(212,175,55,.5),inset 0 1px 0 rgba(255,255,255,.55) !important;position:relative;overflow:hidden}
+a.bewertung-knopf::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:magie-glanz-sanft 6s ease-in-out infinite;pointer-events:none}
+a.bewertung-knopf:hover{filter:brightness(1.07);box-shadow:0 8px 24px rgba(212,175,55,.7),inset 0 1px 0 rgba(255,255,255,.6) !important}
+@media (prefers-reduced-motion:reduce){.bewertung-sterne,a.bewertung-knopf::after{animation:none}}
