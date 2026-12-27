@@ -3336,3 +3336,6 @@ a.back-link::after{content:none !important;animation:none !important}
 /* Schwebender Kaufen-Knopf unten rechts: Goldrand und violetter Zauberverlauf, damit er sich abhebt */
 .kauf-schwebend--duo a.schwebend-kauf{background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;color:#f7e08f !important;border:2px solid #d4af37 !important;box-shadow:0 4px 16px rgba(0,0,0,.35),0 0 12px rgba(212,175,55,.45),inset 0 0 10px rgba(190,160,255,.2) !important}
 .kauf-schwebend--duo a.schwebend-kauf:hover,.kauf-schwebend--duo a.schwebend-kauf:focus-visible{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;color:#1a0b2e !important;border-color:#f7e08f !important;box-shadow:0 6px 18px rgba(212,175,55,.6) !important}
+
+/* BoD-Logo: beim Darüberfahren wieder der ursprüngliche kräftige Orange-Glow */
+.shop-logos-reihe a[href*="buchshop.bod."]:hover img,.shop-logos-reihe a[href*="buchshop.bod."]:focus-visible img{animation:none !important;box-shadow:0 0 12px #E8890C,0 0 24px rgba(255,107,0,.6),0 0 36px rgba(255,69,0,.3) !important}
