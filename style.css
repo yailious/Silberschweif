@@ -3270,3 +3270,7 @@ body:not(.home) .content-wrapper{box-shadow:0 0 18px rgba(212,175,55,.16)}
   a.back-link,a.back-link::after,.amzn-stars,
   a.kauf-knopf::after,.lemonsqueezy-button::after,.lemonsqueezy-button-gratis::after,.cta-button::after,.quiz-button-ayana::after,.quiz-button-alexan::after,.quiz-next-button::after,.custom-mail-button::after,.blog-liste a::after{animation:none}
 }
+
+/* Slider: Einblenden nur beim Bildwechsel, nicht beim Laden (sonst bleibt das Cover teils halb durchsichtig) */
+.carousel-slides .slide.active{animation:none;opacity:1}
+.product-carousel.gewechselt .carousel-slides .slide.active{animation:slideFade .5s ease}
