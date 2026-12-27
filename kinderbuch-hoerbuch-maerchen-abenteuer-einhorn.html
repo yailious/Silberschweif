@@ -9,7 +9,7 @@
 <link rel="preload" href="Wald_breit.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="preload" href="fonts/8vIJ7ww63mVu7gt79mT7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261227f">
+<link rel="stylesheet" href="style.css?v=20261227g">
 <!-- Favicons für alle Browser und Auflösungen -->
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -559,12 +559,6 @@ window.addEventListener('load', function() {
 
     <!-- BoD ShopWidget mit DE-Fix -->
     <div style="display: flex; justify-content: center; margin-top: 20px;">
-        <style>
-            #bodShopWidget_5997582_print .shopWidget-price,
-            #bodShopWidget_5997582_print .shopWidget-currency {
-                display: none !important;
-            }
-        </style>
         <div id="bodShopWidget_5997582_print" data-version="bod" class="bodShopWidget"></div>
     </div>
     <script type="text/javascript">
@@ -628,6 +622,11 @@ window.addEventListener('load', function() {
       imgs.forEach(function(i){if(i.dataset.fb)return;i.dataset.fb='1';function f(){if(i.src.indexOf('Cover_Ayana_NEU-400.webp')<0)i.src='Cover_Ayana_NEU-400.webp';}
         i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f();});
       if(imgs.length||n++>60)clearInterval(t);},250);})();
+    </script>
+    <script>
+    /* BoD liefert über den Widget-Schlüssel den Schweizer Preis: deutschen Euro-Preis anzeigen */
+    (function(){var n=0,t=setInterval(function(){var p=document.getElementById('shopWidget-price_5997582_print'),c=document.getElementById('shopWidget-currency_5997582_print');
+      if(p&&p.textContent.trim()){p.textContent='14,50';if(c)c.textContent='€';clearInterval(t);}else if(n++>80)clearInterval(t);},150);})();
     </script>
     <!-- Ende BoD ShopWidget -->
 
