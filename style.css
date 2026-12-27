@@ -3235,3 +3235,38 @@ html{scroll-behavior:smooth;}
 .karte-lightbox-zu{position:absolute;top:12px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid var(--accent-gold);background:rgba(26,11,46,.85);color:#f7e08f;font-size:28px;line-height:1;cursor:pointer;}
 .karte-lightbox-zu:focus-visible{outline:3px solid #f7e08f;outline-offset:2px;}
 #main > .mystiko-karte figcaption{color:#f3e7c9;}
+
+/* ============================================================
+   =====  MAGIE (Dezember 2026, bewusst dezent)  ==============
+   ============================================================ */
+@keyframes magie-glow{0%,100%{box-shadow:0 0 8px rgba(212,175,55,.4),inset 0 1px 0 rgba(255,255,255,.55)}50%{box-shadow:0 0 22px rgba(247,224,143,.85),inset 0 1px 0 rgba(255,255,255,.55)}}
+@keyframes magie-glanz{0%{left:-60%}55%,100%{left:130%}}
+/* langsamer Schimmer: kurzer Lichtstreifen, danach lange Pause */
+@keyframes magie-glanz-sanft{0%{left:-60%}16%,100%{left:130%}}
+@keyframes magie-funkeln{0%,100%{text-shadow:0 0 4px rgba(212,175,55,.35)}50%{text-shadow:0 0 9px rgba(247,224,143,.8)}}
+
+/* 1. Alle Zurück-Knöpfe: wie der magische Knopf der Shorts-Seite */
+a.back-link{position:relative;overflow:hidden;display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.9rem;color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%);border:1px solid #f7e08f;border-radius:999px;padding:8px 18px;text-decoration:none;box-shadow:0 0 10px rgba(212,175,55,.45),inset 0 1px 0 rgba(255,255,255,.55);animation:magie-glow 2.6s ease-in-out infinite;transition:transform .2s,filter .2s}
+a.back-link::before{content:"✨\00a0"}
+a.back-link::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:magie-glanz 3.2s ease-in-out infinite;pointer-events:none}
+a.back-link:hover,a.back-link:focus-visible{transform:translateY(-1px) scale(1.03);filter:brightness(1.08);background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%)}
+
+/* 2. Kauf-, Hörspiel-, Quiz-, Mail- und CTA-Knöpfe: nur ein feiner, seltener Lichtschimmer */
+a.kauf-knopf,.lemonsqueezy-button,.lemonsqueezy-button-gratis,.cta-button,.quiz-button-ayana,.quiz-button-alexan,.quiz-next-button,.custom-mail-button,.blog-liste a{position:relative;overflow:hidden}
+a.kauf-knopf::after,.lemonsqueezy-button::after,.lemonsqueezy-button-gratis::after,.cta-button::after,.quiz-button-ayana::after,.quiz-button-alexan::after,.quiz-next-button::after,.custom-mail-button::after,.blog-liste a::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:magie-glanz-sanft 6s ease-in-out infinite;pointer-events:none}
+.quiz-next-button:disabled::after{animation:none;display:none}
+/* Blog-Links (vorheriger / nächster Beitrag): sanftes goldenes Leuchten beim Darüberfahren */
+.blog-footer-link:hover,.blog-footer-link:focus-visible{box-shadow:0 0 14px rgba(212,175,55,.4)}
+
+/* 3. Bewertungssterne: leichtes Funkeln */
+.amzn-stars{animation:magie-funkeln 3.5s ease-in-out infinite}
+.stern.aktiv,.stern:hover,.stern.hover{text-shadow:0 0 8px rgba(247,224,143,.75)}
+
+/* 4. Rahmen: goldene Rahmen mit einem Hauch Leuchten */
+body:not(.home) .content-wrapper{box-shadow:0 0 18px rgba(212,175,55,.16)}
+.product-carousel{box-shadow:0 10px 30px rgba(0,0,0,.2),0 0 16px rgba(212,175,55,.22)}
+
+@media (prefers-reduced-motion:reduce){
+  a.back-link,a.back-link::after,.amzn-stars,
+  a.kauf-knopf::after,.lemonsqueezy-button::after,.lemonsqueezy-button-gratis::after,.cta-button::after,.quiz-button-ayana::after,.quiz-button-alexan::after,.quiz-next-button::after,.custom-mail-button::after,.blog-liste a::after{animation:none}
+}
