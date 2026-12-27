@@ -105,6 +105,11 @@ a.magie-btn:hover,a.magie-btn:focus-visible{transform:translateY(-1px) scale(1.0
 .hero-buttons a.hero-btn-primary:hover,.hero-buttons a.hero-btn-secondary:hover,.hero-buttons a.hero-btn-primary:focus-visible,.hero-buttons a.hero-btn-secondary:focus-visible{transform:scale(1.03);color:#fff !important;border-color:#e0d4ff;background:linear-gradient(135deg,#5a35a8 0%,#331c66 55%,#4a2d8a 100%);box-shadow:0 0 26px rgba(170,130,255,.75),inset 0 0 16px rgba(210,190,255,.3)}
 @keyframes zauber-glow{0%,100%{box-shadow:0 0 10px rgba(150,110,255,.35),inset 0 0 14px rgba(190,160,255,.2)}50%{box-shadow:0 0 24px rgba(170,130,255,.7),inset 0 0 16px rgba(210,190,255,.3)}}
 @media (prefers-reduced-motion:reduce){.hero-buttons a.hero-btn-primary,.hero-buttons a.hero-btn-secondary,.hero-buttons a.hero-btn-primary::after,.hero-buttons a.hero-btn-secondary::after{animation:none}}
+/* Reel unter dem ALEXAN-Cover */
+.index-reel{margin:28px 0 0;width:100%;max-width:300px}
+.index-reel video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;border:1px solid rgba(212,175,55,.75);box-shadow:0 6px 20px rgba(0,0,0,.3),0 0 16px rgba(212,175,55,.35)}
+.index-reel figcaption{margin-top:10px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.95rem;color:var(--primary-dark);text-align:center}
+@media (max-width:768px){.index-reel{max-width:250px;margin-top:20px}}
 </style>
 </head>
 <body class="home">
@@ -471,6 +476,13 @@ a.magie-btn:hover,a.magie-btn:focus-visible{transform:translateY(-1px) scale(1.0
       <div class="book-card reveal">
         <div class="book-left">
           <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html" class="book-cover-link" tabindex="-1" aria-hidden="true"><img width="1000" height="1415" loading="lazy" src="CoverAlexanneu-1000.webp" alt="ALEXAN - Fantasy Kinderbuch wie Zelda" class="book-cover-static"></a>
+          <figure class="index-reel">
+            <video controls playsinline preload="none" poster="alexan-reel-reise-durch-mystiko.webp" width="720" height="1280">
+              <source src="alexan-reel-reise-durch-mystiko.mp4" type="video/mp4">
+              Dein Browser unterstützt dieses Videoformat nicht.
+            </video>
+            <figcaption>🎬 Eine Reise durch Mystiko</figcaption>
+          </figure>
         </div>
         <div class="book-right">
           <p class="book-badge">Fantasy · Ab 10 Jahren · Zelda-Stil</p>
