@@ -3251,8 +3251,8 @@ a.back-link::after{content:"";position:absolute;top:0;left:-60%;width:40%;height
 a.back-link:hover,a.back-link:focus-visible{transform:translateY(-1px) scale(1.03);filter:brightness(1.08);background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%)}
 
 /* 2. Kauf-, Hörspiel-, Quiz-, Mail- und CTA-Knöpfe: nur ein feiner, seltener Lichtschimmer */
-a.kauf-knopf,.lemonsqueezy-button,.lemonsqueezy-button-gratis,.cta-button,.quiz-button-ayana,.quiz-button-alexan,.quiz-next-button,.custom-mail-button,.blog-liste a{position:relative;overflow:hidden}
-a.kauf-knopf::after,.lemonsqueezy-button::after,.lemonsqueezy-button-gratis::after,.cta-button::after,.quiz-button-ayana::after,.quiz-button-alexan::after,.quiz-next-button::after,.custom-mail-button::after,.blog-liste a::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:magie-glanz-sanft 6s ease-in-out infinite;pointer-events:none}
+a.kauf-knopf,.lemonsqueezy-button,.lemonsqueezy-button-gratis,.cta-button,.quiz-next-button,.custom-mail-button{position:relative;overflow:hidden}
+a.kauf-knopf::after,.lemonsqueezy-button::after,.lemonsqueezy-button-gratis::after,.cta-button::after,.quiz-next-button::after,.custom-mail-button::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:magie-glanz-sanft 6s ease-in-out infinite;pointer-events:none}
 .quiz-next-button:disabled::after{animation:none;display:none}
 /* Blog-Links (vorheriger / nächster Beitrag): sanftes goldenes Leuchten beim Darüberfahren */
 .blog-footer-link:hover,.blog-footer-link:focus-visible{box-shadow:0 0 14px rgba(212,175,55,.4)}
@@ -3303,3 +3303,35 @@ a.kauf-knopf:not(.kauf-knopf--zweit):hover,a.kauf-schwebend:hover{filter:brightn
 .bodShopWidget .coverContour{border:none !important;border-radius:4px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
 .bodShopWidget a.shopWidget-shopLink{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;color:#1a0b2e !important;border:1px solid #f7e08f !important;border-radius:999px !important;box-shadow:0 4px 12px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.55) !important;font-family:'Montserrat',sans-serif !important;font-weight:700 !important;transition:filter .2s,transform .2s}
 .bodShopWidget a.shopWidget-shopLink:hover{filter:brightness(1.07);transform:translateY(-1px)}
+
+/* ============================================================
+   =====  MAGIE TEIL 3: stärker, wo gewünscht  ================
+   ============================================================ */
+/* Logo-Karten: wieder kräftiger Goldschein, BoD hebt sich mit warmem Orange ab */
+.shop-logos-reihe a img,.antolin-box img,.lepion-suche button img{border:1px solid rgba(212,175,55,.75) !important;filter:drop-shadow(0 0 10px rgba(212,175,55,.75)) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6) !important}
+.shop-logos-reihe a:hover img,.shop-logos-reihe a:focus-visible img,.antolin-box a:hover img,.lepion-suche button:hover img,.lepion-suche button:focus-visible img{transform:translateY(-3px) scale(1.05);filter:drop-shadow(0 0 14px rgba(247,224,143,1)) !important}
+@keyframes bod-leuchten{0%,100%{box-shadow:0 0 8px rgba(232,137,12,.75),0 0 16px rgba(255,107,0,.35)}50%{box-shadow:0 0 14px rgba(232,137,12,.95),0 0 28px rgba(255,107,0,.55)}}
+.shop-logos-reihe a[href*="buchshop.bod."] img{border:3px solid transparent !important;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#ffd36b,#E8890C 50%,#c45a00) border-box !important;filter:none !important;animation:bod-leuchten 2.8s ease-in-out infinite}
+.shop-logos-reihe a[href*="buchshop.bod."]:hover img,.shop-logos-reihe a[href*="buchshop.bod."]:focus-visible img{filter:brightness(1.04) !important;transform:translateY(-3px) scale(1.06)}
+
+/* Bewertungssterne: leuchtendes Zauber-Gelb statt Gold */
+.stern.aktiv,.stern:hover,.stern.hover{color:#ffd23f !important;text-shadow:0 0 6px rgba(255,214,64,.9),0 0 14px rgba(255,170,0,.55) !important}
+.amzn-stars{color:#ffc928 !important}
+@keyframes magie-funkeln{0%,100%{text-shadow:0 0 4px rgba(255,214,64,.55)}50%{text-shadow:0 0 10px rgba(255,214,64,.95),0 0 16px rgba(255,170,0,.4)}}
+
+/* BoD-Widget-Knopf: wieder schwarz, aber edel mit goldenem Rand */
+.bodShopWidget a.shopWidget-shopLink{background:linear-gradient(180deg,#3a3a3a 0%,#111 55%,#000 100%) !important;color:#fff !important;border:1px solid rgba(212,175,55,.8) !important;box-shadow:0 4px 12px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.18) !important}
+.bodShopWidget a.shopWidget-shopLink:hover{box-shadow:0 0 14px rgba(212,175,55,.55),inset 0 1px 0 rgba(255,255,255,.2) !important;filter:none}
+
+/* Sprungleiste: violetter Zauberverlauf mit sanftem Leuchten */
+#sticky-nav a.quick-link{background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;border:1px solid rgba(212,175,55,.75) !important;color:#f3d77a !important;box-shadow:0 0 8px rgba(150,110,255,.35),inset 0 0 10px rgba(190,160,255,.18) !important;text-shadow:0 0 6px rgba(247,224,143,.35)}
+#sticky-nav a.quick-link:hover,#sticky-nav a.nav-active{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;color:#1a0b2e !important;border-color:#f7e08f !important;text-shadow:none;box-shadow:0 0 14px rgba(212,175,55,.6),inset 0 1px 0 rgba(255,255,255,.5) !important}
+
+/* Quiz- und Blog-Knöpfe: Zauberverlauf mit Goldrand statt flachem Violett */
+.quiz-button-ayana,.quiz-button-alexan{background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;border:2px solid transparent !important;background-clip:padding-box !important;box-shadow:0 0 0 2px #d4af37,0 0 16px rgba(150,110,255,.45),inset 0 0 14px rgba(190,160,255,.22) !important;color:#f7e08f !important;text-shadow:0 0 8px rgba(247,224,143,.45) !important;animation:zauber-glow-ring 3.2s ease-in-out infinite}
+@keyframes zauber-glow-ring{0%,100%{box-shadow:0 0 0 2px #d4af37,0 0 10px rgba(150,110,255,.35),inset 0 0 14px rgba(190,160,255,.2)}50%{box-shadow:0 0 0 2px #f7e08f,0 0 22px rgba(170,130,255,.65),inset 0 0 16px rgba(210,190,255,.3)}}
+.blog-liste a{background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;border:1px solid rgba(212,175,55,.75);color:#f3d77a !important;box-shadow:0 0 8px rgba(150,110,255,.3),inset 0 0 10px rgba(190,160,255,.18);transition:all .25s ease}
+.blog-liste a:hover,.blog-liste a:focus-visible{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;color:#1a0b2e !important;border-color:#f7e08f;box-shadow:0 0 14px rgba(212,175,55,.55)}
+@media (prefers-reduced-motion:reduce){.shop-logos-reihe a[href*="buchshop.bod."] img,.quiz-button-ayana,.quiz-button-alexan{animation:none}}
+.quiz-button-ayana:hover,.quiz-button-ayana:focus-visible{background:linear-gradient(45deg,#d81b60,#8e24aa) !important;box-shadow:0 0 0 2px #f48fb1,0 6px 20px rgba(233,30,99,.45) !important;color:#fff !important;text-shadow:none !important;animation:none}
+.quiz-button-alexan:hover,.quiz-button-alexan:focus-visible{background:linear-gradient(45deg,#2e7d32,#66bb6a) !important;box-shadow:0 0 0 2px #a5d6a7,0 6px 20px rgba(46,125,50,.45) !important;color:#fff !important;text-shadow:none !important;animation:none}
