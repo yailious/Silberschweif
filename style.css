@@ -3247,7 +3247,6 @@ html{scroll-behavior:smooth;}
 
 /* 1. Alle Zurück-Knöpfe: wie der magische Knopf der Shorts-Seite */
 a.back-link{position:relative;overflow:hidden;display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.9rem;color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%);border:1px solid #f7e08f;border-radius:999px;padding:8px 18px;text-decoration:none;box-shadow:0 0 10px rgba(212,175,55,.45),inset 0 1px 0 rgba(255,255,255,.55);animation:magie-glow 2.6s ease-in-out infinite;transition:transform .2s,filter .2s}
-a.back-link::before{content:"✨\00a0"}
 a.back-link::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:magie-glanz 3.2s ease-in-out infinite;pointer-events:none}
 a.back-link:hover,a.back-link:focus-visible{transform:translateY(-1px) scale(1.03);filter:brightness(1.08);background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%)}
 
@@ -3274,3 +3273,33 @@ body:not(.home) .content-wrapper{box-shadow:0 0 18px rgba(212,175,55,.16)}
 /* Slider: Einblenden nur beim Bildwechsel, nicht beim Laden (sonst bleibt das Cover teils halb durchsichtig) */
 .carousel-slides .slide.active{animation:none;opacity:1}
 .product-carousel.gewechselt .carousel-slides .slide.active{animation:slideFade .5s ease}
+
+/* ============================================================
+   =====  MAGIE TEIL 2: Knöpfe, Logos, BoD-Widget (dezent)  ===
+   ============================================================ */
+/* Goldene Knöpfe (Buch kaufen, Zu Band 1/2, schwebend Kaufen) und das Abzeichen «Beliebt bei Kindern» */
+a.kauf-knopf:not(.kauf-knopf--zweit),a.kauf-schwebend,.beliebt-badge{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;border:1px solid #f7e08f;color:#1a0b2e !important;box-shadow:0 4px 14px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.55)}
+a.kauf-knopf:not(.kauf-knopf--zweit):hover,a.kauf-schwebend:hover{filter:brightness(1.07);box-shadow:0 6px 18px rgba(212,175,55,.55),inset 0 1px 0 rgba(255,255,255,.6)}
+.beliebt-badge{text-shadow:0 1px 0 rgba(255,255,255,.35)}
+
+/* Zweiter Knopf (Umriss): goldener Verlaufsrahmen mit leichtem Schein */
+.start-knoepfe a.kauf-knopf--zweit{border:2px solid transparent !important;background:linear-gradient(#fffaf0,#fffaf0) padding-box,linear-gradient(135deg,#f7e08f,#d4af37,#b8860b) border-box !important;color:#1a0b2e !important;box-shadow:0 0 10px rgba(212,175,55,.22),inset 0 0 8px rgba(212,175,55,.1) !important}
+.start-knoepfe a.kauf-knopf--zweit:hover,.start-knoepfe a.kauf-knopf--zweit:focus-visible{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) padding-box,linear-gradient(135deg,#f7e08f,#d4af37,#b8860b) border-box !important;box-shadow:0 6px 18px rgba(212,175,55,.5) !important;transform:translateY(-2px)}
+
+/* Oranger Gratis-Knopf: warmer Verlauf mit Glanzkante, das Pulsieren bleibt */
+.lemonsqueezy-button-gratis{background:linear-gradient(135deg,#ffd36b 0%,#ffb51c 50%,#f39200 100%) !important;border:1px solid #ffe29a}
+.lemonsqueezy-button-gratis:hover{filter:brightness(1.06)}
+
+/* Sprungleiste oben (Leseprobe, Hörprobe ...): feiner Verlauf, Gold beim Darüberfahren und beim aktiven Abschnitt */
+#sticky-nav a.quick-link{background:linear-gradient(180deg,#3a2463 0%,#22113d 100%);border-color:rgba(212,175,55,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+#sticky-nav a.quick-link:hover,#sticky-nav a.nav-active{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;color:#1a0b2e !important;border-color:#f7e08f;box-shadow:0 0 12px rgba(212,175,55,.5),inset 0 1px 0 rgba(255,255,255,.5)}
+
+/* Logo-Karten (Shops, Antolin, Lepion): alle gleich, feiner Goldrand, sanftes Schweben beim Darüberfahren */
+.shop-logos-reihe a img,.shop-logos-reihe a[href*="buchshop.bod."] img,.antolin-box img,.lepion-suche button img{border:1px solid rgba(212,175,55,.55) !important;filter:none !important;box-shadow:0 2px 10px rgba(0,0,0,.07),0 0 12px rgba(212,175,55,.28) !important;transition:transform .3s ease,box-shadow .3s ease}
+.shop-logos-reihe a:hover img,.shop-logos-reihe a:focus-visible img,.shop-logos-reihe a[href*="buchshop.bod."]:hover img,.antolin-box a:hover img,.lepion-suche button:hover img,.lepion-suche button:focus-visible img{transform:translateY(-3px) scale(1.04);filter:none !important;box-shadow:0 8px 20px rgba(0,0,0,.12),0 0 20px rgba(212,175,55,.6) !important}
+
+/* BoD-Widget: goldener Rahmen statt schwarz, goldener Knopf statt schwarz */
+.bodShopWidget .shopWidget{border:1px solid rgba(212,175,55,.7) !important;border-radius:14px !important;box-shadow:0 0 14px rgba(212,175,55,.22) !important;overflow:hidden}
+.bodShopWidget .coverContour{border:none !important;border-radius:4px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+.bodShopWidget a.shopWidget-shopLink{background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;color:#1a0b2e !important;border:1px solid #f7e08f !important;border-radius:999px !important;box-shadow:0 4px 12px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.55) !important;font-family:'Montserrat',sans-serif !important;font-weight:700 !important;transition:filter .2s,transform .2s}
+.bodShopWidget a.shopWidget-shopLink:hover{filter:brightness(1.07);transform:translateY(-1px)}
