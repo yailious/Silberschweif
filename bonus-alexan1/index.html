@@ -111,6 +111,16 @@ window.addEventListener('load', function() {
 .bonus-abschnitt { max-width: 680px; margin: 0 auto 10px; text-align: center; }
 .bonus-abschnitt > h2 { margin: 35px 0 8px; font-size: 1.4rem; }
 .bonus-abschnitt .lese-logos { justify-content: center; }
+.hero-section,.fakten-bar{width:100%}
+.main-container{min-height:0}
+body{background-color:#000}
+.inhalt-wrap{width:100%;background-color:var(--primary-dark);display:flex;flex-direction:column;align-items:center;padding-bottom:30px}
+a.magie-btn{position:relative;overflow:hidden;display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.9rem;color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%);border:1px solid #f7e08f;border-radius:999px;padding:8px 18px;text-decoration:none;box-shadow:0 0 10px rgba(212,175,55,.45),inset 0 1px 0 rgba(255,255,255,.55);animation:magie-glow 2.6s ease-in-out infinite;transition:transform .2s,filter .2s}
+a.magie-btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:magie-glanz 3.2s ease-in-out infinite}
+a.magie-btn:hover,a.magie-btn:focus-visible{transform:translateY(-1px) scale(1.03);filter:brightness(1.08);color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%)}
+@keyframes magie-glow{0%,100%{box-shadow:0 0 8px rgba(212,175,55,.4),inset 0 1px 0 rgba(255,255,255,.55)}50%{box-shadow:0 0 22px rgba(247,224,143,.85),inset 0 1px 0 rgba(255,255,255,.55)}}
+@keyframes magie-glanz{0%{left:-60%}55%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){a.magie-btn,a.magie-btn::after{animation:none}}
 </style>
 </head>
 <body>
@@ -158,13 +168,242 @@ window.addEventListener('load', function() {
         <img sizes="(max-width: 1200px) 100vw, 1200px" srcset="/BannerSilberschweif-800.webp 800w, /BannerSilberschweif-1280.webp 1280w, /BannerSilberschweif-2048.webp 2048w" width="2048" height="1152" fetchpriority="high" src="/BannerSilberschweif-2048.webp" alt="J. D. Silberschweif Autor für Kinder Fantasy und Märchen" class="banner-img">
     </div>
 
+</div>
+
+<section class="hero-section">
+<svg class="hero-stars" aria-hidden="true" viewBox="0 0 1200 350" preserveAspectRatio="xMidYMid slice">
+  <circle cx="600" cy="15"  r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="450" cy="35"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="750" cy="35"  r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="300" cy="20"  r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="20"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="40"  r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="40" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+
+  <circle cx="280" cy="100" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="340" cy="130" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="390" cy="80"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="820" cy="90"  r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="870" cy="140" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="930" cy="70"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+
+  <circle cx="250" cy="190" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="310" cy="230" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="890" cy="200" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="950" cy="230" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="450" cy="180" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="750" cy="180" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+
+  <circle cx="230" cy="270" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="480" cy="265" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="720" cy="265" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="275" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="600" cy="255" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+
+  <circle cx="150" cy="330" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="380" cy="325" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="580" cy="335" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="820" cy="325" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="335" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+
+  <circle cx="50"   cy="50"  r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="50"   cy="150" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="50"   cy="250" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="1150" cy="50"  r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="1150" cy="150" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1150" cy="280" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.8s" repeatCount="indefinite"/></circle>
+  
+  <circle cx="180"  cy="120" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="1020" cy="120" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="420"  cy="50"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="780"  cy="50"  r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="200"  cy="300" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="180" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="120"  cy="220" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1080" cy="220" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="350"  cy="300" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="850"  cy="300" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="500"  cy="110" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="700"  cy="110" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <!-- zusätzliche Sterne (verdoppelt) -->
+  <circle cx="699" cy="181" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="827" cy="182" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="345" cy="334" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="308" cy="48" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="541" cy="105" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="1156" cy="273" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="67" cy="101" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="620" cy="16" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="842" cy="288" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="514" cy="309" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="21" cy="171" r="0.9" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="289" cy="119" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="968" cy="210" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="96" cy="303" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="266" cy="150" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="427" cy="189" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="426" cy="216" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="519" cy="280" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="917" cy="216" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="14" cy="120" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="989" cy="206" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="714" cy="55" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="558" cy="265" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="154" cy="161" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="850" cy="178" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="538" cy="319" r="0.9" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="732" cy="214" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="278" cy="85" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="761" cy="89" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="1062" cy="97" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="770" cy="92" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="38" cy="93" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="923" cy="99" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="53" cy="277" r="0.9" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="842" cy="77" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="660" cy="152" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="493" cy="115" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="471" cy="32" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="687" cy="302" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="60" cy="141" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="814" cy="211" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="29" cy="278" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="201" cy="21" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="196" cy="235" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+  <circle cx="175" cy="285" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="825" cy="137" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="491" cy="17" r="0.9" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+</svg>
+<svg class="hero-stars-mobile" aria-hidden="true" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
+  <circle cx="40"  cy="25"  r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="130" cy="40"  r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="210" cy="20"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="300" cy="35"  r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="370" cy="28"  r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="60"  cy="95"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="110" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="250" cy="90"  r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="340" cy="105" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="30"  cy="165" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="120" cy="180" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="220" cy="160" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="310" cy="175" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="380" cy="168" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="70"  cy="235" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="160" cy="250" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="260" cy="230" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="350" cy="245" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="40"  cy="305" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="320" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="230" cy="300" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="320" cy="315" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="380" cy="308" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="60"  cy="375" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="390" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="250" cy="370" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="340" cy="385" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="30"  cy="445" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="120" cy="460" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="220" cy="440" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="310" cy="455" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="380" cy="448" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="70"  cy="515" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="160" cy="530" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="260" cy="510" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="350" cy="525" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="40"  cy="585" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="600" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="230" cy="580" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="320" cy="595" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="380" cy="588" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="60"  cy="655" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="670" r="1"   fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="250" cy="650" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="340" cy="665" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <!-- zusätzliche Sterne (verdoppelt) -->
+  <circle cx="208" cy="136" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="38" cy="201" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="257" cy="574" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="280" cy="87" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="122" cy="397" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="26" cy="366" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="249" cy="134" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="95" cy="321" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="293" cy="554" r="0.9" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="294" cy="449" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="250" cy="654" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="378" cy="556" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="387" cy="46" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="371" cy="193" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="225" cy="151" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="248" cy="506" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="55" cy="627" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="342" cy="277" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="216" cy="626" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="166" cy="221" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="292" cy="517" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="112" cy="182" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="387" cy="185" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="146" cy="405" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="52" cy="519" r="1.4" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="45" cy="137" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="392" cy="241" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="144" cy="314" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="16" cy="396" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="134" cy="429" r="1.6" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="365" cy="654" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="19" cy="223" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="309" cy="326" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="353" cy="29" r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="115" cy="596" r="1.3" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="4" cy="439" r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.6s" repeatCount="indefinite"/></circle>
+  <circle cx="306" cy="583" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="349" cy="212" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <circle cx="333" cy="459" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.3s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="366" cy="623" r="1.8" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="99" cy="241" r="1.0" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="398" cy="277" r="0.9" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="128" cy="666" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="202" cy="137" r="1.1" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="173" cy="206" r="1.7" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.6s" repeatCount="indefinite"/></circle>
+</svg>
+    <div class="hero-content">
+      <p class="hero-label">Dein Bonus<span class="hero-label-sep"> · </span><span class="hero-label-name">J.&nbsp;D.&nbsp;Silberschweif</span></p>
+      <h1 class="hero-h1">Danke, dass du<br>das Buch gekauft hast!</h1>
+      <p class="hero-h2">Hier ist dein Bonus 🎁</p>
+      <div class="hero-gratis">
+        <p class="hero-gratis-text">🎁 Als Dankeschön für deinen Buchkauf schenke ich dir beide Hörversionen:</p>
+        <div class="hero-gratis-buttons">
+          <a href="#bonus" class="hero-gratis-btn magie-btn">🎧 Zu deinen Hörspielen</a>
+        </div>
+      </div>
+      <p class="hero-trust">✓ Antolin &amp; Lepion zertifiziert &nbsp;·&nbsp; ✓ Als Toniebox-Hörspiel geeignet &nbsp;·&nbsp; ✓ Buch, E-Book &amp; Hörspiel verfügbar</p>
+    </div>
+  </section>
+
+  <div class="fakten-bar">
+    <div class="fakten-grid">
+      <div class="fakt">
+        <span class="fakt-zahl">★ 4.7 – 5.0</span>
+        <span class="fakt-label">Amazon-Sternebewertungen aller Bücher</span>
+      </div>
+      <div class="fakt">
+        <span class="fakt-zahl">400+ Samples</span>
+        <span class="fakt-label">Soundeffekte &amp; Musik im cineastischen Hörspiel</span>
+      </div>
+      <div class="fakt">
+        <span class="fakt-zahl">Antolin &amp; Lepion</span>
+        <span class="fakt-label">Pädagogisch geprüft und empfohlen</span>
+      </div>
+    </div>
+  </div>
+
+<div class="inhalt-wrap">
+<div class="main-container">
     <div id="main" role="main" class="content-wrapper">
-        <h1 class="buch-ueberschrift">Danke, dass du das Buch gekauft hast!</h1>
-        <hr class="header-line">
-        <p class="bonus-unterzeile">Hier ist dein Bonus 🎁</p>
         <img class="bonus-cover" src="/CoverAlexanneu-1000.webp" width="1000" height="1414" alt="Cover von ALEXAN: Das Geheimnis von Mystiko">
 
-        <div class="bonus-box">
+        <div class="bonus-box" id="bonus">
             <h2>🎧 Beide Hörversionen gratis für dich</h2>
             <p>Als Dankeschön für deinen Buchkauf schenke ich dir beide Fassungen zu <em>ALEXAN: Das Geheimnis von Mystiko</em>.</p>
             <p><strong>So funktioniert der Download:</strong> Er läuft über Lemon Squeezy, meinen Partner für digitale Downloads. Nach dem Klick öffnet sich ein Standardformular, das auch für Käufe verwendet wird. Gib deine E-Mail-Adresse ein und tippe auf «Bestellung abschicken», es bleibt trotzdem kostenlos. Die E-Mail-Adresse braucht es, weil du eine Bestätigung mit deinem Download-Link bekommst. So kannst du die Dateien auch später bequem am PC herunterladen, wenn du es nicht aufs Handy laden möchtest.</p>
@@ -209,6 +448,8 @@ window.addEventListener('load', function() {
         <a href="/index.html" class="back-link">Zur Startseite</a>
     </div>
 </div>
+
+</div><!-- /inhalt-wrap -->
 
 <footer class="site-footer">
     <div class="footer-inner">
