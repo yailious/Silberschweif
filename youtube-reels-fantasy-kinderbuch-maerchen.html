@@ -167,6 +167,17 @@ window.addEventListener('load', function() {
 .short-rahmen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .short-karte figcaption{margin-top:10px;font-weight:700}
 .short-link{display:block;margin-top:4px;font-size:.85rem;font-weight:400}
+.hero-section,.fakten-bar{width:100%}
+.main-container{min-height:0}
+body{background-color:#000}
+.inhalt-wrap{width:100%;background-color:var(--primary-dark);display:flex;flex-direction:column;align-items:center;padding-bottom:30px}
+a.magie-btn{position:relative;overflow:hidden;display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.9rem;color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%);border:1px solid #f7e08f;border-radius:999px;padding:8px 18px;text-decoration:none;box-shadow:0 0 10px rgba(212,175,55,.45),inset 0 1px 0 rgba(255,255,255,.55);animation:magie-glow 2.6s ease-in-out infinite;transition:transform .2s,filter .2s}
+a.magie-btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:magie-glanz 3.2s ease-in-out infinite}
+a.magie-btn:hover,a.magie-btn:focus-visible{transform:translateY(-1px) scale(1.03);filter:brightness(1.08);color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%)}
+@keyframes magie-glow{0%,100%{box-shadow:0 0 8px rgba(212,175,55,.4),inset 0 1px 0 rgba(255,255,255,.55)}50%{box-shadow:0 0 22px rgba(247,224,143,.85),inset 0 1px 0 rgba(255,255,255,.55)}}
+@keyframes magie-glanz{0%{left:-60%}55%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){a.magie-btn,a.magie-btn::after{animation:none}}
+.blog-nav-bar{justify-content:center}
 .shorts-hinweis{font-size:.85rem;color:#666;text-align:center}
 </style>
 </head>
@@ -221,7 +232,9 @@ window.addEventListener('load', function() {
 
         <!-- NAVIGATION UNTER DEM BANNER -->
         <!-- Reihenfolge: 1. entstehung (DIESE SEITE) | 2. mit-ki | 3. anime-bilder | 4. hoerbuch -->
-        <section class="hero-section">
+            </div>
+
+<section class="hero-section">
 <svg class="hero-stars" aria-hidden="true" viewBox="0 0 1200 350" preserveAspectRatio="xMidYMid slice">
   <circle cx="600" cy="15"  r="1.2" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" begin="0s" repeatCount="indefinite"/></circle>
   <circle cx="450" cy="35"  r="1.5" fill="white"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
@@ -332,11 +345,39 @@ window.addEventListener('load', function() {
         <a href="#alexan" class="hero-btn-primary">ALEXAN – Fantasy-Abenteuer</a>
         <a href="#ayana" class="hero-btn-secondary">Ayana – Märchen &amp; Abenteuer</a>
       </div>
+      <div class="hero-gratis">
+        <p class="hero-gratis-text">🎁 Die Kino-Hörspiele gibt es für kurze Zeit gratis:</p>
+        <div class="hero-gratis-buttons">
+          <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html#geschenk" class="hero-gratis-btn magie-btn">🎧 ALEXAN-Hörspiel gratis</a>
+          <a href="kinderbuch-hoerbuch-maerchen-abenteuer-einhorn.html#geschenk" class="hero-gratis-btn magie-btn">🎧 Ayana-Hörspiel gratis</a>
+        </div>
+      </div>
+      <p class="hero-trust">✓ Antolin &amp; Lepion zertifiziert &nbsp;·&nbsp; ✓ Als Toniebox-Hörspiel geeignet &nbsp;·&nbsp; ✓ Buch, E-Book &amp; Hörspiel verfügbar</p>
     </div>
   </section>
 
+  <div class="fakten-bar">
+    <div class="fakten-grid">
+      <div class="fakt">
+        <span class="fakt-zahl">★ 4.7 – 5.0</span>
+        <span class="fakt-label">Amazon-Sternebewertungen aller Bücher</span>
+      </div>
+      <div class="fakt">
+        <span class="fakt-zahl">400+ Samples</span>
+        <span class="fakt-label">Soundeffekte &amp; Musik im cineastischen Hörspiel</span>
+      </div>
+      <div class="fakt">
+        <span class="fakt-zahl">Antolin &amp; Lepion</span>
+        <span class="fakt-label">Pädagogisch geprüft und empfohlen</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="inhalt-wrap">
+    <div class="main-container">
+
         <nav class="blog-nav-bar">
-            <a href="index.html" class="nav-center">Zurück zur Startseite</a>
+            <a href="index.html" class="nav-center magie-btn">✨ Zurück zur Startseite</a>
         </nav>
 
         <div id="main" role="main" class="content-wrapper">
@@ -430,6 +471,7 @@ window.addEventListener('load', function() {
         </div>
     </div>
 
+    </div><!-- /inhalt-wrap -->
     <footer class="site-footer">
         <div class="footer-inner">
             <p class="footer-branding"><a href="/" style="color: var(--accent-gold); text-decoration: underline; text-underline-offset: 4px;">© 2025 J. D. Silberschweif</a></p>
