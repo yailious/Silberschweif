@@ -3360,3 +3360,8 @@ a.bewertung-knopf:hover{filter:brightness(1.07);box-shadow:0 8px 24px rgba(212,1
 .cta-button::after{content:"" !important;position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(220,205,255,.45),transparent) !important;transform:skewX(-20deg);animation:magie-glanz 2s ease-in-out infinite !important;pointer-events:none}
 .cta-button:hover,.cta-button:focus-visible{transform:scale(1.03);color:#fff !important;border-color:#e0d4ff !important;background:linear-gradient(135deg,#5a35a8 0%,#331c66 55%,#4a2d8a 100%) !important;box-shadow:0 0 26px rgba(170,130,255,.75),inset 0 0 16px rgba(210,190,255,.3);animation:none}
 @media (prefers-reduced-motion:reduce){.book-badge,.cta-button,.cta-button::after{animation:none !important}}
+
+/* Versprechen an Leser und Eltern (Blog) und Handarbeit bei den Hörproben */
+.mensch-versprechen{margin:22px 0;padding:14px 18px;background:rgba(212,175,55,.10);border-left:4px solid #d4af37;border-radius:0 10px 10px 0;font-style:italic}
+.mensch-versprechen strong{font-style:normal;color:var(--primary-dark,#2e1a47)}
+.hoerproben-handarbeit{text-align:center;font-weight:600;color:var(--primary-dark,#2e1a47);margin:18px auto 6px;max-width:560px}
