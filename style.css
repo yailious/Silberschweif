@@ -3357,6 +3357,6 @@ a.bewertung-knopf:hover{filter:brightness(1.07);box-shadow:0 8px 24px rgba(212,1
 
 /* "Zum ..."-Buttons im violetten Zauber-Stil wie die Hero-Buttons (ohne Schimmer) */
 .cta-button{color:#fff !important;background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;border:2px solid rgba(196,170,255,.85) !important;border-radius:10px !important;box-shadow:0 0 14px rgba(150,110,255,.45),inset 0 0 14px rgba(190,160,255,.22);text-shadow:0 0 8px rgba(210,190,255,.6) !important;animation:titel-zauber-glow 3s ease-in-out infinite;transition:transform .2s,background .2s,box-shadow .2s}
-.cta-button::after{content:none !important;animation:none !important}
+.cta-button::after{content:"" !important;position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(220,205,255,.45),transparent) !important;transform:skewX(-20deg);animation:magie-glanz 2s ease-in-out infinite !important;pointer-events:none}
 .cta-button:hover,.cta-button:focus-visible{transform:scale(1.03);color:#fff !important;border-color:#e0d4ff !important;background:linear-gradient(135deg,#5a35a8 0%,#331c66 55%,#4a2d8a 100%) !important;box-shadow:0 0 26px rgba(170,130,255,.75),inset 0 0 16px rgba(210,190,255,.3);animation:none}
-@media (prefers-reduced-motion:reduce){.book-badge,.cta-button{animation:none}}
+@media (prefers-reduced-motion:reduce){.book-badge,.cta-button,.cta-button::after{animation:none !important}}
