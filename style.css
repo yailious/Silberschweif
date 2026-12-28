@@ -3351,3 +3351,12 @@ a.bewertung-knopf:hover{filter:brightness(1.07);box-shadow:0 8px 24px rgba(212,1
 .section-title{color:#fff !important;background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;border:2px solid rgba(196,170,255,.85) !important;border-radius:10px !important;padding:14px 18px !important;box-shadow:0 0 14px rgba(150,110,255,.45),inset 0 0 14px rgba(190,160,255,.22);text-shadow:0 0 8px rgba(210,190,255,.6) !important;animation:titel-zauber-glow 3s ease-in-out infinite}
 @keyframes titel-zauber-glow{0%,100%{box-shadow:0 0 10px rgba(150,110,255,.35),inset 0 0 14px rgba(190,160,255,.2)}50%{box-shadow:0 0 24px rgba(170,130,255,.7),inset 0 0 16px rgba(210,190,255,.3)}}
 @media (prefers-reduced-motion:reduce){.section-title{animation:none}}
+
+/* Buch-Badges wie die Zurück-Buttons (gold, ohne Schimmer) */
+.book-badge{font-family:'Montserrat',sans-serif;font-weight:700;color:#1a0b2e !important;background:linear-gradient(135deg,#f7e08f 0%,#d4af37 45%,#b8860b 100%) !important;border:1px solid #f7e08f;border-radius:999px;padding:5px 14px;box-shadow:0 0 10px rgba(212,175,55,.45),inset 0 1px 0 rgba(255,255,255,.55);animation:magie-glow 2.6s ease-in-out infinite}
+
+/* "Zum ..."-Buttons im violetten Zauber-Stil wie die Hero-Buttons (ohne Schimmer) */
+.cta-button{color:#fff !important;background:linear-gradient(135deg,#4b2a8c 0%,#2a1652 55%,#3b2470 100%) !important;border:2px solid rgba(196,170,255,.85) !important;border-radius:10px !important;box-shadow:0 0 14px rgba(150,110,255,.45),inset 0 0 14px rgba(190,160,255,.22);text-shadow:0 0 8px rgba(210,190,255,.6) !important;animation:titel-zauber-glow 3s ease-in-out infinite;transition:transform .2s,background .2s,box-shadow .2s}
+.cta-button::after{content:none !important;animation:none !important}
+.cta-button:hover,.cta-button:focus-visible{transform:scale(1.03);color:#fff !important;border-color:#e0d4ff !important;background:linear-gradient(135deg,#5a35a8 0%,#331c66 55%,#4a2d8a 100%) !important;box-shadow:0 0 26px rgba(170,130,255,.75),inset 0 0 16px rgba(210,190,255,.3);animation:none}
+@media (prefers-reduced-motion:reduce){.book-badge,.cta-button{animation:none}}
