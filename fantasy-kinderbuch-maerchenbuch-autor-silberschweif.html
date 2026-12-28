@@ -253,6 +253,12 @@ window.addEventListener('load', function() {
                   Schon in jungen Jahren verschlang J. D. Silberschweif Helden-Comics sowie die Klassiker der franko-belgischen Comic-Kunst: Die Abenteuer-Vibes von Spirou sowie der Humor von Gaston prägen noch heute seinen Erzählstil. Seine künstlerischen Wurzeln liegen in den grossen Epen unserer Zeit: Die epische und märchenhafte Atmosphäre von Star Wars und Der Herr der Ringe schärften seinen Blick für cineastisches Storytelling und Heldenreisen. Besonders die Magie von <strong>Zelda</strong> (Ocarina of Time) hat ihn tief beeinflusst. Wer ein <strong>Kinderbuch wie Zelda</strong> sucht oder die Ästhetik eines <strong>Zelda Manga</strong> schätzt, wird seine Buchserien lieben.
                 </p>
 
+                <figure class="autor-clip">
+                  <video class="autor-clip-video" muted playsinline preload="none" poster="autor-feder-clip.webp" width="720" height="1280" aria-label="Eine goldene Feder schreibt in ein offenes Buch">
+                    <source src="autor-feder-clip.mp4" type="video/mp4">
+                  </video>
+                </figure>
+
                 <h2>✍️ Von einem Menschen für Kinder geschrieben</h2>
                 <p>
                   J. D. Silberschweif denkt sich seine Welten, Figuren und Abenteuer selbst aus und schreibt auch das Drehbuch für jedes Hörspiel. Alle Geräusche und die Musik setzt er von Hand, Szene für Szene. Allein in ALEXAN stecken über 400 Geräusche und Musikstücke, passend zu jeder Szene und Emotion akribisch ausgesucht. So wird aus jedem Buch ein Hörspiel, das wie Kino für die Ohren klingt.
@@ -291,5 +297,15 @@ window.addEventListener('load', function() {
 
 <script src="site.js?v=20261212"></script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+.autor-clip{margin:36px auto 8px;max-width:280px}
+.autor-clip-video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radius:12px;border:1px solid rgba(212,175,55,.75);box-shadow:0 6px 20px rgba(0,0,0,.3),0 0 16px rgba(212,175,55,.35)}
+@media (max-width:768px){.autor-clip{max-width:230px}}
+</style>
+<script>
+(function(){var v=document.querySelector(".autor-clip-video");if(!v)return;
+if(!("IntersectionObserver" in window)){v.play().catch(function(){});return;}
+var io=new IntersectionObserver(function(e){if(e[0].isIntersecting&&e[0].intersectionRatio>=0.6){io.disconnect();v.play().catch(function(){});}},{threshold:[0.6]});io.observe(v);})();
+</script>
 </body>
 </html>
