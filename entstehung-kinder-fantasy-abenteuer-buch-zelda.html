@@ -172,9 +172,15 @@ window.addEventListener('load', function() {
                     <p>
                         Aus dieser Frage wurde <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html"><em>Alexan – Das Geheimnis von Mystiko: Die Legende der Drei Artefakte</em></a>. Das Fantasy-Kinderbuch richtet sich an Kinder ab 10 Jahren, die gern Rätsel lösen, magische Welten entdecken oder bei Videospielen am liebsten jeden unbekannten Weg ausprobieren. Und mein Neffe? Der bekam in Mystiko die Hauptrolle.
                     </p>
-                    <p>
-                        <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html#leseprobe"><strong>Hier geht es zum Kinderbuch für Zelda-Fans ab 10, mit Leseprobe und Hörproben.</strong></a>
-                    </p>
+                    <div class="buch-teaser">
+                        <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html" class="buch-teaser-cover"><img width="400" height="566" loading="lazy" src="CoverAlexanneu-400.webp" alt="Cover von Alexan – Das Geheimnis von Mystiko, Fantasy-Kinderbuch für Zelda-Fans ab 10"></a>
+                        <div class="buch-teaser-text">
+                            <p class="buch-teaser-label">Das Kinderbuch für Zelda-Fans ab 10</p>
+                            <p class="buch-teaser-titel">Alexan – Das Geheimnis von Mystiko</p>
+                            <p>Rätsel, Magie und eine Heldenreise durch Mystiko. Als Buch, E-Book und Hörspiel.</p>
+                            <a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html#leseprobe" class="cta-button">📖 Zur Leseprobe und den Hörproben</a>
+                        </div>
+                    </div>
                 </section>
 
                 <section>
@@ -188,10 +194,12 @@ window.addEventListener('load', function() {
                     <p>
                         Ich wollte ihm und anderen Kindern, die gern spielen, einen Zugang zum Lesen eröffnen. Die Geschichte sollte sich für meinen Neffen so packend anfühlen wie ein Zelda-Manga. Aus den ersten 15 Seiten wurde eine Heldenreise von über 90 Seiten. Damit daraus ein Abenteuer wurde, das ihm persönlich etwas bedeutet, gab ich dem Helden seinen Namen. Die gesamte Geschichte stammt aus meiner Feder. Ich habe die Figuren und ihre Entwicklung ebenso selbst geschrieben wie die Rätsel und Wendungen.
                     </p>
-
-                    <figure class="blog-figure-full">
-                        <img width="1000" height="1000" loading="lazy" src="Karte-Mystiko-Schwarzweiss-1000.webp" alt="Karte von Mystiko aus Alexan – Das Geheimnis von Mystiko">
-                        <figcaption>Die Karte von Mystiko zeigt das Königreich, in dem Alexans Reise beginnt.</figcaption>
+                    <figure class="blog-reel">
+                        <video class="hoerbuch-video" controls playsinline preload="none" poster="alexan-reel-reise-durch-mystiko-greif2.webp" width="720" height="1280">
+                            <source src="alexan-reel-reise-durch-mystiko-v2.mp4" type="video/mp4">
+                            Dein Browser unterstützt dieses Videoformat nicht.
+                        </video>
+                        <figcaption>🎬 Eine Reise durch Mystiko<br><a href="fantasy-abenteuer-buch-hoerbuch-zelda-kinder.html">Mehr zum Buch</a></figcaption>
                     </figure>
                 </section>
 
@@ -215,6 +223,11 @@ window.addEventListener('load', function() {
                     <p>
                         Kinder können <em>Alexan – Das Geheimnis von Mystiko</em> ohne Zelda-Vorkenntnisse lesen. Die Geschichte spielt im Königreich Mystiko, mit eigenen Figuren und einer eigenständigen Handlung. Wer Zelda kennt, erkennt vielleicht die Freude am Entdecken und Knobeln wieder. Wer die Zelda-Manga mag, findet hier einen illustrierten Fantasy-Roman mit einer bildhaften Erzählweise.
                     </p>
+
+                    <figure class="blog-figure-full">
+                        <img width="1000" height="1000" loading="lazy" src="Karte-Mystiko-Schwarzweiss-1000.webp" alt="Karte von Mystiko aus Alexan – Das Geheimnis von Mystiko">
+                        <figcaption>Die Karte von Mystiko zeigt das Königreich, in dem Alexans Reise beginnt.</figcaption>
+                    </figure>
                 </section>
 
                 <section>
@@ -345,5 +358,82 @@ window.addEventListener('load', function() {
     </footer>
 <script src="site.js?v=20270101"></script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+.buch-teaser{display:flex;gap:22px;align-items:center;margin:26px 0 10px;padding:20px;border:2px solid #d4af37;border-radius:14px;background:rgba(212,175,55,.10);box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.buch-teaser-cover{flex:0 0 150px;display:block;border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:transform .2s}
+.buch-teaser-cover:hover,.buch-teaser-cover:focus-visible{transform:scale(1.04)}
+.buch-teaser-cover img{display:block;width:100%;height:auto}
+.buch-teaser-text{flex:1;min-width:0}
+.buch-teaser-text p{margin:0 0 10px}
+.buch-teaser-label{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#b8860b}
+.buch-teaser-titel{font-family:Cinzel,serif;font-size:1.3rem;font-weight:700;color:var(--primary-dark,#2e1a47)}
+.buch-teaser .cta-button{display:inline-block;margin-top:6px;text-decoration:none}
+.blog-reel{margin:28px auto 8px;max-width:320px}
+.blog-reel video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000}
+.blog-reel .vplayer{max-width:none;margin:0;border:1px solid rgba(212,175,55,.75);box-shadow:0 6px 20px rgba(0,0,0,.3),0 0 16px rgba(212,175,55,.35)}
+.blog-reel figcaption{margin-top:10px;text-align:center;font-weight:700}
+@media (max-width:600px){.buch-teaser{flex-direction:column;text-align:center}.buch-teaser-cover{flex-basis:auto;width:160px}.blog-reel{max-width:260px}}
+</style>
+<script>
+/* Eigener Video-Player wie auf den Buchseiten */
+(function(){
+  function fmtTime(s){ if(!isFinite(s) || s < 0) s = 0; var m = Math.floor(s/60), sec = Math.floor(s%60); return m + ":" + (sec < 10 ? "0" : "") + sec; }
+  var ICON_PLAY  = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+  var ICON_PAUSE = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+  var ICON_FS    = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>';
+  function enhanceVideo(){
+    Array.prototype.forEach.call(document.querySelectorAll("video.hoerbuch-video"), function(video){
+      if (video.dataset.cp) return; video.dataset.cp = "1";
+      video.removeAttribute("controls"); video.setAttribute("playsinline", "");
+      var wrap = document.createElement("div"); wrap.className = "vplayer paused";
+      video.parentNode.insertBefore(wrap, video); wrap.appendChild(video);
+
+      var overlay = document.createElement("button"); overlay.type = "button"; overlay.className = "vplayer-overlay"; overlay.setAttribute("aria-label", "Video abspielen");
+      overlay.innerHTML = '<span class="vplayer-bigplay">' + ICON_PLAY + '</span>'; wrap.appendChild(overlay);
+
+      var controls = document.createElement("div"); controls.className = "vplayer-controls";
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "vplayer-btn"; btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label", "Abspielen");
+      var bar = document.createElement("div"); bar.className = "cplayer-bar vplayer-bar";
+      var buffered = document.createElement("div"); buffered.className = "cplayer-buffered";
+      var played = document.createElement("div"); played.className = "cplayer-played";
+      var knob = document.createElement("div"); knob.className = "cplayer-knob";
+      bar.appendChild(buffered); bar.appendChild(played); bar.appendChild(knob);
+      var time = document.createElement("span"); time.className = "cplayer-time"; time.textContent = "0:00 / 0:00";
+      var fs = document.createElement("button"); fs.type = "button"; fs.className = "vplayer-btn vplayer-fs"; fs.innerHTML = ICON_FS; fs.setAttribute("aria-label", "Vollbild");
+      controls.appendChild(btn); controls.appendChild(bar); controls.appendChild(time); controls.appendChild(fs);
+      wrap.appendChild(controls);
+
+      function toggle(){ if (video.paused) video.play(); else video.pause(); }
+      function updProg(){ var p = video.duration ? (video.currentTime/video.duration*100) : 0; played.style.width = p + "%"; knob.style.left = p + "%"; }
+      function updBuf(){ try { if (video.buffered.length){ var e = video.buffered.end(video.buffered.length-1); var p = video.duration ? (e/video.duration*100) : 0; buffered.style.width = p + "%"; } } catch(_){} }
+      function updTime(){ time.textContent = fmtTime(video.currentTime) + " / " + fmtTime(video.duration); }
+      function seek(x){ var r = bar.getBoundingClientRect(); var ratio = Math.min(1, Math.max(0, (x-r.left)/r.width)); if (video.duration) video.currentTime = ratio*video.duration; }
+
+      overlay.addEventListener("click", toggle);
+      btn.addEventListener("click", toggle);
+      video.addEventListener("click", toggle);
+      video.addEventListener("play",  function(){ wrap.classList.add("playing"); wrap.classList.remove("paused"); btn.innerHTML = ICON_PAUSE; btn.setAttribute("aria-label","Pause"); });
+      video.addEventListener("pause", function(){ wrap.classList.remove("playing"); wrap.classList.add("paused"); btn.innerHTML = ICON_PLAY; btn.setAttribute("aria-label","Abspielen"); });
+      video.addEventListener("loadedmetadata", updTime);
+      video.addEventListener("timeupdate", function(){ updProg(); updTime(); });
+      video.addEventListener("progress", updBuf);
+
+      var drag = false;
+      bar.addEventListener("mousedown", function(e){ drag = true; seek(e.clientX); e.stopPropagation(); });
+      document.addEventListener("mousemove", function(e){ if (drag) seek(e.clientX); });
+      document.addEventListener("mouseup", function(){ drag = false; });
+      bar.addEventListener("click", function(e){ seek(e.clientX); e.stopPropagation(); });
+      bar.addEventListener("touchstart", function(e){ seek(e.touches[0].clientX); e.stopPropagation(); }, {passive:true});
+      bar.addEventListener("touchmove", function(e){ seek(e.touches[0].clientX); }, {passive:true});
+      fs.addEventListener("click", function(e){ e.stopPropagation();
+        if (document.fullscreenElement) { document.exitFullscreen(); }
+        else if (wrap.requestFullscreen) { wrap.requestFullscreen(); }
+        else if (video.webkitEnterFullscreen) { video.webkitEnterFullscreen(); }
+      });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", enhanceVideo); else enhanceVideo();
+})();
+</script>
 </body>
 </html>
