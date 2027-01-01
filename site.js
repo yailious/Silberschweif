@@ -95,6 +95,10 @@
       quelle: quelle,
       typ: gratis ? 'gratis' : 'kauf'
     });
+    // zusätzlich an GoatCounter (zählt auch ohne Cookie-Zustimmung)
+    var lemonBuch = a.getAttribute('data-buch') || buchVon(a);
+    goatEreignis('klick/lemon-' + (gratis ? 'gratis' : 'kauf') + '/' + lemonBuch,
+      (gratis ? 'Gratis-Download ' : 'Kauf Lemon ') + '(' + lemonBuch + ')');
 
     /* ===== 5. GRATIS-BUTTONS ALS POPUP ÖFFNEN =====
        lemon.js öffnet das Popup nur für .lemonsqueezy-button. Die Gratis-Buttons

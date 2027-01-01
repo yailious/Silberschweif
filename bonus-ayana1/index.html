@@ -111,6 +111,8 @@ window.addEventListener('load', function() {
 .bonus-abschnitt { max-width: 680px; margin: 0 auto 10px; text-align: center; }
 .bonus-abschnitt > h2 { margin: 35px 0 8px; font-size: 1.4rem; }
 .bonus-abschnitt .lese-logos { justify-content: center; }
+.bonus-bewertung a.bewertung-knopf { position: relative; overflow: hidden; display: inline-block; margin-top: 4px; padding: 14px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; border-radius: 14px; transition: transform .2s ease, box-shadow .2s ease; }
+.bonus-bewertung a.bewertung-knopf:hover, .bonus-bewertung a.bewertung-knopf:focus-visible { transform: translateY(-2px); }
 .hero-section,.fakten-bar{width:100%}
 .main-container{min-height:0}
 body{background-color:#000}
@@ -422,6 +424,12 @@ a.magie-btn:hover,a.magie-btn:focus-visible{transform:translateY(-1px) scale(1.0
             </div>
         </div>
 
+        <div class="bonus-abschnitt bonus-bewertung">
+            <h2>⭐ Hat dir die Geschichte gefallen?</h2>
+            <p>Eine kurze Bewertung auf Amazon hilft mir sehr. So finden auch andere Familien zu meinen Büchern. Dein Bonus oben gehört dir natürlich so oder so.</p>
+            <a href="/bewertung-ayana1/" class="bewertung-knopf">Buch bewerten</a>
+        </div>
+
         <div class="bonus-abschnitt">
             <h2>🏆 Quiz zum Buch</h2>
             <p>Hast du alles verstanden? Teste dein Wissen mit meinem Quiz und bereite dich auf das Antolin-Quiz vor.</p>
@@ -467,7 +475,7 @@ a.magie-btn:hover,a.magie-btn:focus-visible{transform:translateY(-1px) scale(1.0
 </footer>
 
 <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
-<script src="/site.js?v=20261208"></script>
+<script src="/site.js?v=20270101"></script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
