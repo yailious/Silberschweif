@@ -170,6 +170,7 @@
     var halter = a.closest('[data-version]');
     if (halter) return halter.getAttribute('data-version');
     var t = ((a.textContent || '') + ' ' + a.href).toLowerCase();
+    if (/booksample|leseprobe|look-inside/.test(t)) return 'leseprobe';
     if (/e-?book|epub|kindle/.test(t)) return 'ebook';
     if (/hardcover|gebunden|festeinband/.test(t)) return 'hardcover';
     if (/taschenbuch|paperback/.test(t)) return 'taschenbuch';

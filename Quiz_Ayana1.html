@@ -306,6 +306,7 @@ function showResult() {
     let correctCount = 0;
     questions.forEach((q, i) => { if(userAnswers[i] === q.correct) correctCount++; });
     const percent = Math.round((correctCount / questions.length) * 100);
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'quiz-ende/ayana1', title: 'Quiz beendet ayana1 (' + percent + ' %)', event: true }); } catch (e) {}
 
     let resultHtml = `<h2 style="color: #8e24aa;">Dein Ergebnis:</h2>
                       <h3 style="color:#000000;">${correctCount} von ${questions.length} richtig (${percent}%)</h3>`;
@@ -346,6 +347,6 @@ nextBtn.addEventListener("click", () => {
 showQuestion(currentQuestion);
 </script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="site.js?v=20270101"></script>
+<script src="site.js?v=20270101b"></script>
 </body>
 </html>

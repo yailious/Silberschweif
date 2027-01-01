@@ -196,10 +196,11 @@ window.addEventListener('click', function (e) {
   try {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: 'bewertung_klick', buch: 'alexan1' });
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'klick/amazon-bewertung/alexan1', title: 'Amazon-Bewertung geöffnet (alexan1)', event: true });
   } catch (err) { /* nie blockieren */ }
 }, true);
 </script>
-<script src="/site.js?v=20270101"></script>
+<script src="/site.js?v=20270101b"></script>
 <script data-goatcounter="https://silberschweif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
